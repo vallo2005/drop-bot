@@ -4813,7 +4813,7 @@
     "saldo": true
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 69.0,
     "saldo": true
@@ -5663,7 +5663,7 @@
     "saldo": true
    },
    "caniche-logo-sweater-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Busy Knit Sweater Navy",
     "prezzo": 50.0,
     "saldo": true
@@ -15403,7 +15403,7 @@
     "saldo": true
    },
    "speck-dark-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Scarf",
     "prezzo": 34.0,
     "saldo": true
@@ -16721,10 +16721,10 @@
  "quota_saldi": {
   "https://5mc2.com": 263,
   "https://8rb4.com": 108,
-  "https://coldcultureworldwide.com": 207,
+  "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 87,
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 17:01:16"
+ "ultimo_controllo": "2026-11-30 17:31:20"
 }
