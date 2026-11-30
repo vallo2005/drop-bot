@@ -338,7 +338,7 @@
     "saldo": true
    },
    "beach-shorts-fuzzy-peach": {
-    "disp": true,
+    "disp": false,
     "nome": "Beach Shorts",
     "prezzo": 11.4,
     "saldo": true
@@ -9234,7 +9234,7 @@
     "saldo": true
    },
    "double-navy-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 32.0,
     "saldo": true
@@ -16575,5 +16575,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 14:40:03"
+ "ultimo_controllo": "2026-11-30 15:45:34"
 }
