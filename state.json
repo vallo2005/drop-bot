@@ -3444,7 +3444,7 @@
     "saldo": true
    },
    "cold-beanie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD BEANIE RED",
     "prezzo": 25.0,
     "saldo": true
@@ -4952,7 +4952,7 @@
     "saldo": true
    },
    "kolin-fawn-baby-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Kolin Fawn Baby Tee",
     "prezzo": 24.5,
     "saldo": true
@@ -7224,7 +7224,7 @@
     "saldo": true
    },
    "bani-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Bani Blue Pants",
     "prezzo": 76.0,
     "saldo": true
@@ -11064,7 +11064,7 @@
     "saldo": true
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 68.0,
     "saldo": true
@@ -16575,5 +16575,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 13:13:10"
+ "ultimo_controllo": "2026-11-30 14:40:03"
 }
