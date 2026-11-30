@@ -147,7 +147,7 @@
     "saldo": true
    },
    "6-panel-low-profile-hat-pitch-black": {
-    "disp": true,
+    "disp": false,
     "nome": "6 Panel low profile hat",
     "prezzo": 14.8,
     "saldo": true
@@ -16732,5 +16732,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 21:21:00"
+ "ultimo_controllo": "2026-11-30 21:31:18"
 }
