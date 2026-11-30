@@ -40,8 +40,26 @@ def get_json(url, tentativi=3):
     raise err
 
 
+CHAT = {"id": None}
+
+
+def trova_chat(token):
+    """Se il chat id non è impostato, lo prende dall'ultima persona che ha scritto /start al bot."""
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates", timeout=20) as r:
+            upd = json.loads(r.read().decode()).get("result", [])
+        for u in reversed(upd):
+            msg = u.get("message") or {}
+            if msg.get("chat", {}).get("type") == "private":
+                return str(msg["chat"]["id"])
+    except Exception as e:
+        print("Non trovo il chat id:", e, file=sys.stderr)
+    return None
+
+
 def telegram(testo):
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    token = os.environ.get("TELEGRAM_TOKEN")
+    chat = os.environ.get("TELEGRAM_CHAT_ID") or CHAT["id"]
     if not token or not chat:
         print("---- AVVISO (Telegram non configurato) ----\n" + testo + "\n")
         return
@@ -345,6 +363,13 @@ def main():
             stato = json.load(f)
     errori = stato.setdefault("errori", {})
     avvisi = []
+    token = os.environ.get("TELEGRAM_TOKEN")
+    if token and not os.environ.get("TELEGRAM_CHAT_ID"):
+        CHAT["id"] = stato.get("chat_id") or trova_chat(token)
+        if CHAT["id"]:
+            stato["chat_id"] = CHAT["id"]
+        else:
+            print("Scrivi /start al bot su Telegram, poi rilancia.", file=sys.stderr)
 
     lavori = [("capo", c) for c in config.get("capi", [])] + [("marca", m) for m in config.get("marche", [])]
     for tipo, voce in lavori:
