@@ -2593,151 +2593,151 @@
    "84-tee": {
     "disp": true,
     "nome": "\"84\" TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "8rb4-blonde-knit": {
     "disp": true,
     "nome": "BLONDE KNIT",
-    "prezzo": 45.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "8rb4-fire-beanie": {
     "disp": true,
     "nome": "FLAMES BEANIE",
-    "prezzo": 10.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "8rb4-jacquard-knit": {
     "disp": true,
     "nome": "JACQUARD KNIT APRICOT",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "8rb4-jorts": {
     "disp": true,
     "nome": "OLD-SCHOOL JORTS BLACK",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "8rb4-look-mom-i-can-fly": {
     "disp": true,
     "nome": "\"I CAN FLY\" TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "8rb4-retro-knit-1": {
     "disp": true,
     "nome": "ABSTRACT KNIT BEIGE",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "8rb4-spider-beanie": {
     "disp": true,
     "nome": "SPIDER BEANIE",
-    "prezzo": 10.0,
+    "prezzo": 19.0,
     "saldo": true
    },
    "8rb4-star-belt": {
     "disp": true,
     "nome": "STAR BELT",
-    "prezzo": 25.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "8rb4-star-ring": {
     "disp": true,
     "nome": "GALAXY RING",
-    "prezzo": 10.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "8rb4-werte-knit": {
     "disp": true,
     "nome": "WERTE KNIT",
-    "prezzo": 40.0,
+    "prezzo": 49.0,
     "saldo": true
    },
    "abstract-knit-black": {
     "disp": true,
     "nome": "ABSTRACT KNIT BLACK",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "afterthought-tee": {
     "disp": true,
     "nome": "AFTERTHOUGHT TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "all-eyes-on-you-tee": {
     "disp": true,
     "nome": "\"ALL EYES ON YOU\" TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "ash-wash-jeans": {
     "disp": true,
     "nome": "ASH WASH JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "bad-agent-tee": {
     "disp": true,
     "nome": "BAD AGENT TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "bad-agent-tee-black": {
     "disp": true,
     "nome": "BAD AGENT TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "baggy-jeans": {
     "disp": true,
     "nome": "DIRT JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "baseball-jacket": {
     "disp": true,
     "nome": "BASEBALL JACKET NAVY",
-    "prezzo": 30.0,
-    "saldo": true
+    "prezzo": 55.0,
+    "saldo": false
    },
    "baseball-jacket-black": {
     "disp": true,
     "nome": "BASEBALL JACKET BLACK",
-    "prezzo": 30.0,
-    "saldo": true
+    "prezzo": 55.0,
+    "saldo": false
    },
    "benz-tee": {
     "disp": true,
     "nome": "BENZ TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "brazil-tee": {
     "disp": true,
     "nome": "BRASÍLIA TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "break-knit": {
     "disp": true,
     "nome": "BREAK KNIT GREY",
-    "prezzo": 35.0,
+    "prezzo": 45.0,
     "saldo": true
    },
    "buzzer-tee": {
     "disp": true,
     "nome": "BUZZER TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "camo-jeans": {
     "disp": true,
     "nome": "CAMO JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "chair-tee": {
@@ -2749,116 +2749,116 @@
    "chairs-tee": {
     "disp": true,
     "nome": "CHAIRS TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "chilli-tee": {
     "disp": true,
     "nome": "CHILLI TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "classic-indigo-jeans": {
     "disp": true,
     "nome": "CLASSIC INDIGO JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "crepe-tee": {
     "disp": true,
     "nome": "CREPE TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "crocodile-belt": {
     "disp": true,
     "nome": "Crocodile Belt",
-    "prezzo": 30.0,
-    "saldo": true
+    "prezzo": 50.0,
+    "saldo": false
    },
    "crocodille-belt": {
     "disp": true,
     "nome": "SHERIFF BELT",
-    "prezzo": 25.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "dazed-tee": {
     "disp": true,
     "nome": "DAZED TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "denim-jacket": {
     "disp": true,
     "nome": "SELVEDGE JACKET",
-    "prezzo": 70.0,
+    "prezzo": 80.0,
     "saldo": true
    },
    "double-knee-jorts": {
     "disp": true,
     "nome": "DOUBLE KNEE JORTS",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "dreamchaser-tee": {
     "disp": true,
     "nome": "DREAMCHASER TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "dreamchaser-tee-black": {
     "disp": true,
     "nome": "DREAMCHASER TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "dreamwalk-tee": {
     "disp": true,
     "nome": "DREAMWALKER TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "eames-tee": {
     "disp": true,
     "nome": "EAMES TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "emblem-knit-blue": {
     "disp": true,
     "nome": "EMBLEM KNIT BLUE",
-    "prezzo": 55.0,
-    "saldo": true
+    "prezzo": 80.0,
+    "saldo": false
    },
    "emblem-knit-brown": {
     "disp": true,
     "nome": "EMBLEM KNIT BROWN",
-    "prezzo": 45.0,
-    "saldo": true
+    "prezzo": 80.0,
+    "saldo": false
    },
    "emblem-knit-grey": {
     "disp": true,
     "nome": "EMBLEM KNIT GREY",
-    "prezzo": 55.0,
-    "saldo": true
+    "prezzo": 80.0,
+    "saldo": false
    },
    "exhibit-tee": {
     "disp": true,
     "nome": "EXHIBIT TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "faith-graphic-tee-black": {
     "disp": true,
     "nome": "FAITH TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "faith-tee": {
     "disp": true,
     "nome": "FAITH TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "fam-ring": {
     "disp": true,
@@ -2869,386 +2869,386 @@
    "fam-tee": {
     "disp": true,
     "nome": "FAM TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "fam-tee-black": {
     "disp": true,
     "nome": "FAM TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "galaxy-ring": {
     "disp": true,
     "nome": "STAR RING",
-    "prezzo": 15.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "grafitti-tee": {
     "disp": true,
     "nome": "GRAFITTI TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "harbor-loose-jeans": {
     "disp": true,
     "nome": "HARBOR LOOSE JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "hitmarker-tee": {
     "disp": true,
     "nome": "HITMARKER TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "horsehide-jorts": {
     "disp": true,
     "nome": "HORSEHIDE JORTS NAVY",
-    "prezzo": 25.0,
+    "prezzo": 40.0,
     "saldo": true
    },
    "horsehide-jorts-light-blue": {
     "disp": true,
     "nome": "HORSEHIDE JORTS LIGHT BLUE",
-    "prezzo": 25.0,
+    "prezzo": 40.0,
     "saldo": true
    },
    "hurricane-knit-black": {
     "disp": false,
     "nome": "HURRICANE KNIT BLACK",
-    "prezzo": 45.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "hurricane-knit-blue": {
     "disp": false,
     "nome": "HURRICANE KNIT BLUE",
-    "prezzo": 45.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "hypertrain-tee": {
     "disp": true,
     "nome": "HYPERTRAIN TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "jacquard-knit-ash-grey": {
     "disp": true,
     "nome": "JACQUARD KNIT ASH GREY",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "jacquard-knit-black": {
     "disp": true,
     "nome": "JACQUARD KNIT BLACK",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 58.0,
+    "saldo": false
    },
    "lemons-tee": {
     "disp": true,
     "nome": "LEMONS TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "mf-doom-ring": {
     "disp": true,
     "nome": "MF DOOM RING",
-    "prezzo": 10.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "midnight-loose-jeans": {
     "disp": true,
     "nome": "MIDNIGHT LOOSE\tJEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "mocha-loose-jeans": {
     "disp": true,
     "nome": "MOCHA LOOSE JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "mohair-knit-blue": {
     "disp": true,
     "nome": "MOHAIR KNIT SKY BLUE",
-    "prezzo": 25.0,
+    "prezzo": 40.0,
     "saldo": true
    },
    "mohair-knit-grey": {
     "disp": true,
     "nome": "MOHAIR KNIT GREY",
-    "prezzo": 45.0,
+    "prezzo": 40.0,
     "saldo": true
    },
    "moss-wash-jeans": {
     "disp": true,
     "nome": "MOSS WASH JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "nrns-graphic-tee": {
     "disp": true,
     "nome": "NRNS TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "number-black-8-eight-pool-billiard-ball-gear-ring-jewelry-adjustable-for-man-personality-charm-cocktail-party-accessories-gifts": {
     "disp": true,
     "nome": "8 BALL RING",
-    "prezzo": 10.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "old-school-jorts-blue": {
     "disp": true,
     "nome": "OLD-SCHOOL JORTS BLUE",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "patchwork-fleece-black": {
     "disp": false,
     "nome": "PATCHWORK FLEECE BROWN",
-    "prezzo": 70.0,
-    "saldo": true
+    "prezzo": 125.0,
+    "saldo": false
    },
    "patchwork-jacket": {
     "disp": true,
     "nome": "PATCHWORK FLEECE BLACK",
-    "prezzo": 70.0,
-    "saldo": true
+    "prezzo": 125.0,
+    "saldo": false
    },
    "pistol-tee": {
     "disp": true,
     "nome": "PISTOL TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "pistol-tee-black": {
     "disp": true,
     "nome": "PISTOL TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "plain-tee": {
     "disp": true,
     "nome": "PLAIN TEE WHITE",
-    "prezzo": 28.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "plain-tee-1": {
     "disp": true,
     "nome": "PLAIN TEE BLACK",
-    "prezzo": 28.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "plum-wash-jeans": {
     "disp": true,
     "nome": "PLUM WASH JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "progress-fleece-black": {
     "disp": true,
     "nome": "PROGRESS FLEECE BLACK",
-    "prezzo": 60.0,
-    "saldo": true
+    "prezzo": 100.0,
+    "saldo": false
    },
    "progress-fleece-white": {
     "disp": true,
     "nome": "PROGRESS FLEECE WHITE",
-    "prezzo": 60.0,
-    "saldo": true
+    "prezzo": 100.0,
+    "saldo": false
    },
    "progress-x-8rb4-fleece-jacket": {
     "disp": true,
     "nome": "PROGRESS FLEECE GREY",
-    "prezzo": 60.0,
-    "saldo": true
+    "prezzo": 100.0,
+    "saldo": false
    },
    "ripped-baggy-jeans": {
     "disp": true,
     "nome": "RIPPED BAGGY JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "roman-tee": {
     "disp": true,
     "nome": "ROMAN TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "rose-wash-jeans": {
     "disp": true,
     "nome": "ROSE WASH JEANS",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "secret-tee": {
     "disp": true,
     "nome": "SECRET TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "secret-tee-black": {
     "disp": true,
     "nome": "SECRET TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "selvedge-jeans": {
     "disp": true,
     "nome": "SELVEDGE JEANS",
-    "prezzo": 65.0,
-    "saldo": true
+    "prezzo": 90.0,
+    "saldo": false
    },
    "shade-tee": {
     "disp": true,
     "nome": "SHADE TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "sharp-knit": {
     "disp": true,
     "nome": "SHARP KNIT",
-    "prezzo": 55.0,
-    "saldo": true
+    "prezzo": 80.0,
+    "saldo": false
    },
    "signature-jorts": {
     "disp": true,
     "nome": "SIGNATURE JORTS",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "silhouette-beanie": {
     "disp": true,
     "nome": "SILHOUETTE BEANIE",
-    "prezzo": 15.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "silhouette-tee-black": {
     "disp": true,
     "nome": "SILHOUETTE TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "silhuettes-tee": {
     "disp": true,
     "nome": "SILHOUETTE TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "spain-tee": {
     "disp": true,
     "nome": "MADRID TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "spider-jorts": {
     "disp": true,
     "nome": "SPIDER JORTS",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "stone-denim-black": {
     "disp": true,
     "nome": "STONE DENIM BLACK",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "stone-denim-jeans": {
     "disp": true,
     "nome": "STONE DENIM BLUE",
-    "prezzo": 45.0,
+    "prezzo": 60.0,
     "saldo": true
    },
    "strangers-tee": {
     "disp": true,
     "nome": "STRANGERS TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "strangers-tee-black": {
     "disp": true,
     "nome": "STRANGERS TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "the-eyes-beanie": {
     "disp": false,
     "nome": "THE EYES BEANIE",
-    "prezzo": 15.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    },
    "tyler-tee": {
     "disp": true,
     "nome": "TYLER TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "uk-tee": {
     "disp": true,
     "nome": "LONDON TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "undersole-tee": {
     "disp": true,
     "nome": "UNDERSOLE TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "vision-graphic-tee": {
     "disp": true,
     "nome": "VISION TEE WHITE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "vision-knit": {
     "disp": true,
     "nome": "VISION KNIT",
-    "prezzo": 45.0,
+    "prezzo": 50.0,
     "saldo": true
    },
    "vision-tee-black": {
     "disp": true,
     "nome": "VISION TEE BLACK",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "washed-jorts": {
     "disp": true,
     "nome": "WASHED JORTS GREY",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "washed-jorts-blue": {
     "disp": true,
     "nome": "WASHED JORTS BLUE",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "washed-jorts-brown": {
     "disp": true,
     "nome": "WASHED JORTS BROWN",
-    "prezzo": 35.0,
-    "saldo": true
+    "prezzo": 60.0,
+    "saldo": false
    },
    "western-america-belt": {
     "disp": true,
     "nome": "WESTERN BELT",
-    "prezzo": 25.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "who-you-tee": {
     "disp": true,
     "nome": "'WHO YOU?' TEE",
-    "prezzo": 32.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "y2k-watch-ring": {
     "disp": true,
     "nome": "Y2K WATCH RING",
-    "prezzo": 15.0,
-    "saldo": true
+    "prezzo": 30.0,
+    "saldo": false
    }
   },
   "https://coldcultureworldwide.com": {
@@ -16726,11 +16726,11 @@
  },
  "quota_saldi": {
   "https://5mc2.com": 263,
-  "https://8rb4.com": 108,
+  "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 87,
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 23:01:23"
+ "ultimo_controllo": "2026-11-30 23:11:03"
 }
