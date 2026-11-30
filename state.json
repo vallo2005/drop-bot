@@ -3245,6 +3245,24 @@
    }
   },
   "https://coldcultureworldwide.com": {
+   "55-drive-hoodie-black": {
+    "disp": false,
+    "nome": "55 DRIVE HOODIE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "55-drive-hoodie-heather-grey": {
+    "disp": false,
+    "nome": "55 DRIVE HOODIE HEATHER GREY",
+    "prezzo": null,
+    "saldo": false
+   },
+   "55-drive-longsleeve-black": {
+    "disp": false,
+    "nome": "55 DRIVE LONGSLEEVE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
    "all-star-longsleeve-tee-red": {
     "disp": true,
     "nome": "ALL-STAR LONGSLEEVE TEE RED",
@@ -3281,6 +3299,12 @@
     "prezzo": 59.0,
     "saldo": true
    },
+   "armour-beanie-flames": {
+    "disp": false,
+    "nome": "ARMOUR BEANIE FLAMES",
+    "prezzo": 29.0,
+    "saldo": false
+   },
    "assorted-v2-pants-brown": {
     "disp": true,
     "nome": "ASSORTED V2 CORDUROY PANTS BROWN",
@@ -3292,6 +3316,18 @@
     "nome": "ASSORTED V2 PANTS MAN DENIM AND PINK",
     "prezzo": 69.0,
     "saldo": true
+   },
+   "badge-longsleeve-navy": {
+    "disp": true,
+    "nome": "BADGE LONGSLEEVE NAVY",
+    "prezzo": null,
+    "saldo": false
+   },
+   "badge-longsleeve-white": {
+    "disp": true,
+    "nome": "BADGE LONGSLEEVE WHITE",
+    "prezzo": null,
+    "saldo": false
    },
    "balance-longsleeve-tee-woman-heather-grey": {
     "disp": false,
@@ -3436,6 +3472,18 @@
     "nome": "CLUB LONGSLEEVE POLO WHITE",
     "prezzo": 59.0,
     "saldo": true
+   },
+   "coin-dots-hoodie-heather-grey-black": {
+    "disp": false,
+    "nome": "COIN DOTS HOODIE HEATHER GREY & BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "coin-dots-hoodie-navy-white": {
+    "disp": false,
+    "nome": "COIN DOTS HOODIE NAVY & WHITE",
+    "prezzo": null,
+    "saldo": false
    },
    "cold-beanie-black": {
     "disp": false,
@@ -3701,6 +3749,18 @@
     "prezzo": 29.0,
     "saldo": true
    },
+   "double-check-zip-hoodie-brown": {
+    "disp": false,
+    "nome": "DOUBLE CHECK ZIP HOODIE BROWN",
+    "prezzo": null,
+    "saldo": false
+   },
+   "double-check-zip-hoodie-pink": {
+    "disp": false,
+    "nome": "DOUBLE CHECK ZIP HOODIE PINK",
+    "prezzo": null,
+    "saldo": false
+   },
    "drape-hoodie-heather-grey": {
     "disp": true,
     "nome": "DRAPE HOODIE HEATHER GREY",
@@ -3851,6 +3911,12 @@
     "prezzo": 75.0,
     "saldo": true
    },
+   "handmade-hoodie-black": {
+    "disp": true,
+    "nome": "HANDMADE HOODIE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
    "hawaii-club-tee-white": {
     "disp": true,
     "nome": "HAWAII CLUB TEE WHITE",
@@ -3923,11 +3989,29 @@
     "prezzo": 25.0,
     "saldo": true
    },
+   "jungle-longsleeve-tee-camo": {
+    "disp": true,
+    "nome": "JUNGLE LONGSLEEVE TEE CAMO",
+    "prezzo": null,
+    "saldo": false
+   },
+   "jungle-longsleeve-tee-pink-camo": {
+    "disp": true,
+    "nome": "JUNGLE LONGSLEEVE TEE PINK CAMO",
+    "prezzo": null,
+    "saldo": false
+   },
    "kevil-metal-keychain": {
     "disp": true,
     "nome": "KEVIL METAL KEYCHAIN",
     "prezzo": 9.0,
     "saldo": true
+   },
+   "layout-hoodie-blue": {
+    "disp": false,
+    "nome": "LAYOUT HOODIE BLUE",
+    "prezzo": null,
+    "saldo": false
    },
    "lead-zip-hoodie-camo": {
     "disp": true,
@@ -4000,6 +4084,12 @@
     "nome": "LUXE LONGSLEEVE WOMAN BLACK",
     "prezzo": 39.0,
     "saldo": true
+   },
+   "miss-cold-baby-tee-black": {
+    "disp": true,
+    "nome": "MISS COLD BABY TEE BLACK",
+    "prezzo": null,
+    "saldo": false
    },
    "moonveil-puffer-blue": {
     "disp": true,
@@ -4198,6 +4288,18 @@
     "nome": "POLE KNIT OFF-WHITE",
     "prezzo": 75.0,
     "saldo": true
+   },
+   "polka-dots-zip-hoodie-black": {
+    "disp": false,
+    "nome": "POLKA DOTS ZIP HOODIE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "polka-dots-zip-hoodie-heather-grey": {
+    "disp": false,
+    "nome": "POLKA DOTS ZIP HOODIE HEATHER GREY",
+    "prezzo": null,
+    "saldo": false
    },
    "pool-hoodie-dark-blue": {
     "disp": false,
@@ -4439,6 +4541,42 @@
     "prezzo": 69.0,
     "saldo": true
    },
+   "starlight-beanie-black": {
+    "disp": true,
+    "nome": "STARLIGHT BEANIE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "starlight-beanie-white": {
+    "disp": true,
+    "nome": "STARLIGHT BEANIE WHITE",
+    "prezzo": null,
+    "saldo": false
+   },
+   "starlight-hoodie-black": {
+    "disp": true,
+    "nome": "STARLIGHT HOODIE BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "starlight-hoodie-heather-grey": {
+    "disp": true,
+    "nome": "STARLIGHT HOODIE HEATHER GREY",
+    "prezzo": null,
+    "saldo": false
+   },
+   "starlight-sweatpants-black": {
+    "disp": false,
+    "nome": "STARLIGHT SWEATPANTS BLACK",
+    "prezzo": null,
+    "saldo": false
+   },
+   "starlight-sweatpants-heather-grey": {
+    "disp": false,
+    "nome": "STARLIGHT SWEATPANTS HEATHER GREY",
+    "prezzo": null,
+    "saldo": false
+   },
    "starry-socks-ultra-light-grey": {
     "disp": false,
     "nome": "STARRY SOCKS ULTRA LIGHT GREY",
@@ -4534,6 +4672,12 @@
     "nome": "SWING ZIP HOODIE NAVY",
     "prezzo": 59.0,
     "saldo": true
+   },
+   "tabby-double-longsleeve-tee-black": {
+    "disp": false,
+    "nome": "TABBY DOUBLE LONGSLEEVE TEE BLACK",
+    "prezzo": null,
+    "saldo": false
    },
    "take-a-peak-sweatpants-black": {
     "disp": true,
@@ -4642,6 +4786,12 @@
     "nome": "VERTICAL SWEATPANTS HEATHER GREY",
     "prezzo": 59.0,
     "saldo": true
+   },
+   "walk-on-double-longsleeve-heather-grey": {
+    "disp": false,
+    "nome": "WALK-ON DOUBLE LONGSLEEVE HEATHER GREY",
+    "prezzo": null,
+    "saldo": false
    },
    "wave-beanie-black": {
     "disp": true,
@@ -9720,7 +9870,7 @@
     "saldo": true
    },
    "flower-navy-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Flower Navy Cap",
     "prezzo": 25.0,
     "saldo": true
@@ -16570,10 +16720,10 @@
  "quota_saldi": {
   "https://5mc2.com": 263,
   "https://8rb4.com": 108,
-  "https://coldcultureworldwide.com": 232,
+  "https://coldcultureworldwide.com": 207,
   "https://emestudios.com/it/it": 87,
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 15:45:34"
+ "ultimo_controllo": "2026-11-30 16:45:02"
 }
