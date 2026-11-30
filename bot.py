@@ -366,6 +366,8 @@ def main():
     token = os.environ.get("TELEGRAM_TOKEN")
     if token and not os.environ.get("TELEGRAM_CHAT_ID"):
         CHAT["id"] = stato.get("chat_id") or trova_chat(token)
+        if CHAT["id"] and not stato.get("chat_id"):
+            avvisi.append("🤖 <b>Drop bot collegato!</b> Da adesso ti scrivo qui quando rientra una taglia, scende un prezzo o esce qualcosa di nuovo.")
         if CHAT["id"]:
             stato["chat_id"] = CHAT["id"]
         else:
