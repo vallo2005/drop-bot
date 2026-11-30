@@ -2390,7 +2390,7 @@
     "saldo": true
    },
    "tuff-double-knee-caramel": {
-    "disp": true,
+    "disp": false,
     "nome": "Tuff Double Knee",
     "prezzo": 19.8,
     "saldo": true
@@ -3354,7 +3354,7 @@
     "saldo": true
    },
    "burnin-stripes-crewneck-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "BURNIN STRIPES LONGSLEEVE BURGUNDY",
     "prezzo": 49.0,
     "saldo": true
@@ -3444,7 +3444,7 @@
     "saldo": true
    },
    "cold-beanie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD BEANIE RED",
     "prezzo": 25.0,
     "saldo": true
@@ -3558,7 +3558,7 @@
     "saldo": true
    },
    "crossed-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CROSSED LONGSLEEVE BLACK",
     "prezzo": 49.0,
     "saldo": true
@@ -3570,7 +3570,7 @@
     "saldo": true
    },
    "crossed-longsleeve-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "CROSSED LONGSLEEVE PINK",
     "prezzo": 49.0,
     "saldo": true
@@ -9234,7 +9234,7 @@
     "saldo": true
    },
    "double-navy-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 32.0,
     "saldo": true
@@ -15252,7 +15252,7 @@
     "saldo": true
    },
    "speck-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Scarf",
     "prezzo": 34.0,
     "saldo": true
@@ -16044,7 +16044,7 @@
     "saldo": true
    },
    "total-black-boxer-pack": {
-    "disp": false,
+    "disp": true,
     "nome": "Total Black Boxer Pack",
     "prezzo": 22.0,
     "saldo": true
@@ -16575,5 +16575,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-11-30 11:57:31"
+ "ultimo_controllo": "2026-11-30 13:13:10"
 }
