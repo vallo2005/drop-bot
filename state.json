@@ -7965,7 +7965,7 @@
     "tipo": "JACKETS"
    },
    "patchwork-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "PATCHWORK FLEECE BLACK",
     "prezzo": 125.0,
     "saldo": false,
@@ -26116,5 +26116,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 09:23:04"
+ "ultimo_controllo": "2026-12-01 09:32:57"
 }
