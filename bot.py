@@ -21,13 +21,15 @@ CONFIG = os.path.join(QUI, "config.json")
 STATE = os.path.join(QUI, "state.json")
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
 MAX_RIGHE = 15  # righe massime per messaggio di marca
+# I server di GitHub sono negli USA: senza questo cookie Shopify mostra i prezzi del mercato USA, non quelli italiani
+COOKIE_IT = "localization=IT; cart_currency=EUR"
 
 
 # ---------------------------------------------------------------- rete
 def get_json(url, tentativi=3):
     for i in range(tentativi):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json", "Cookie": COOKIE_IT})
             with urllib.request.urlopen(req, timeout=25) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
@@ -118,7 +120,7 @@ TAGLIE = {"XXXS", "XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL", "2XL", "3XL",
 
 # ---------------------------------------------------------------- capi in lista
 def get_text(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*", "Cookie": COOKIE_IT})
     with urllib.request.urlopen(req, timeout=25) as r:
         return r.read().decode("utf-8")
 
