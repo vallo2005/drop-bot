@@ -3292,16 +3292,16 @@
     "s": 0
    },
    "211575042": {
-    "p": 74.95,
-    "s": 0
+    "p": 59.96,
+    "s": 20
    },
    "211575108": {
-    "p": 69.95,
-    "s": 0
+    "p": 55.96,
+    "s": 20
    },
    "211575268": {
-    "p": 74.95,
-    "s": 0
+    "p": 59.96,
+    "s": 20
    },
    "211579589": {
     "p": 49.99,
@@ -15297,7 +15297,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26296,5 +26296,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 10:52:49"
+ "ultimo_controllo": "2026-12-01 11:03:15"
 }
