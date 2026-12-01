@@ -448,12 +448,31 @@ def main():
             print("Scrivi /start al bot su Telegram, poi rilancia.", file=sys.stderr)
 
     lavori = [("capo", c) for c in config.get("capi", [])] + [("marca", m) for m in config.get("marche", [])]
+    chiusi = stato.setdefault("chiusi", {})  # siti con pagina password (di solito prima di un drop)
     for tipo, voce in lavori:
         chiave = voce.get("url") or voce.get("sito")
+        host = base_url(chiave)
         try:
             fn = controlla_capo if tipo == "capo" else controlla_marca
             avvisi += fn(voce, stato, config.get("taglie", []))
             errori.pop(chiave, None)
+            if chiusi.pop(host, None):
+                avvisi.append(f"🔓 <b>{esc(host.split('//')[-1])} è RIAPERTO!</b> Se aspettavi un drop, è il momento.\n{host}")
+        except urllib.error.HTTPError as e:
+            if e.code != 401:
+                raise_err = e
+            else:
+                errori.pop(chiave, None)
+                if host not in chiusi:
+                    chiusi[host] = time.strftime("%Y-%m-%d %H:%M")
+                    avvisi.append(f"🔒 {esc(host.split('//')[-1])} è chiuso con password: di solito succede prima di un drop. "
+                                  "Ti scrivo appena riapre.")
+                continue
+            n = errori.get(chiave, 0) + 1
+            errori[chiave] = n
+            print(f"Errore su {chiave}: {raise_err}", file=sys.stderr)
+            if n == 6:
+                avvisi.append(f"⚠️ Non riesco a leggere {esc(chiave)} da 6 controlli di fila (HTTP {raise_err.code}). Controlla il link.")
         except Exception as e:
             n = errori.get(chiave, 0) + 1
             errori[chiave] = n
