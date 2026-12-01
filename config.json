@@ -38,6 +38,16 @@
     {
       "url": "https://5mc2.com/products/fluffy-cardigan-baby-pink",
       "prezzo_max": null
+    },
+    {
+      "url": "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html",
+      "solo_sconti": true,
+      "prezzo_max": null
+    },
+    {
+      "url": "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html",
+      "solo_sconti": true,
+      "prezzo_max": null
     }
   ],
   "marche": [
@@ -80,6 +90,14 @@
       "sito": "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617",
       "prezzo_max": 100,
       "sconto_min": 30,
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "Zara maglieria uomo",
+      "tipo": "zara",
+      "categoria": 2432265,
+      "sito": "https://www.zara.com/it/it/uomo-maglieria-l681.html",
+      "sconto_min": 20,
       "nuovi_prodotti": false
     }
   ]
