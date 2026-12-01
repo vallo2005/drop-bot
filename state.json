@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 50,
-  "https://5mc2.com/products/fluffy-cardigan": 50,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 50,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 50,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 50,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 50,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 50,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 50
+  "https://5mc2.com": 51,
+  "https://5mc2.com/products/fluffy-cardigan": 51,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 51,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 51,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 51,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 51,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 51,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 51
  },
  "marche": {
   "https://5mc2.com": {
@@ -3364,7 +3364,7 @@
     "saldo": true
    },
    "bling-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING HOODIE BLACK",
     "prezzo": 59.0,
     "saldo": true
@@ -18979,5 +18979,5 @@
   "https://nude-project.com": 149,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 07:03:03"
+ "ultimo_controllo": "2026-12-01 07:12:32"
 }
