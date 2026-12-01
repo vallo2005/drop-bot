@@ -351,6 +351,14 @@
     "p": 10.99,
     "s": 74
    },
+   "208155850": {
+    "p": 9.99,
+    "s": 76
+   },
+   "208155865": {
+    "p": 11.99,
+    "s": 71
+   },
    "208178340": {
     "p": 24.99,
     "s": 36
@@ -622,6 +630,10 @@
    "208983555": {
     "p": 23.99,
     "s": 37
+   },
+   "208983596": {
+    "p": 23.99,
+    "s": 44
    },
    "208983659": {
     "p": 15.99,
@@ -25289,7 +25301,7 @@
     "tipo": "Man Work Jacket"
    },
    "stained-ecru-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Stained Ecru Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -26670,5 +26682,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 17:33:03"
+ "ultimo_controllo": "2026-12-01 17:42:53"
 }
