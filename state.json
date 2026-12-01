@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 31,
-  "https://5mc2.com/products/fluffy-cardigan": 31,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 31,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 31,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 31,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 31,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 31,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 31
+  "https://5mc2.com": 32,
+  "https://5mc2.com/products/fluffy-cardigan": 32,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 32,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 32,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 32,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 32,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 32,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 32
  },
  "marche": {
   "https://5mc2.com": {
@@ -16747,5 +16747,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 03:52:29"
+ "ultimo_controllo": "2026-12-01 04:02:57"
 }
