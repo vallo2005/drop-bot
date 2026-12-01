@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 47,
-  "https://5mc2.com/products/fluffy-cardigan": 47,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 47,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 47,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 47,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 47,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 47,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 47
+  "https://5mc2.com": 48,
+  "https://5mc2.com/products/fluffy-cardigan": 48,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 48,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 48,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 48,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 48,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 48,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 48
  },
  "marche": {
   "https://5mc2.com": {
@@ -4994,8 +4994,8 @@
    "cotten-pearl-long-sleeve": {
     "disp": true,
     "nome": "Cotten Pearl Long Sleeve",
-    "prezzo": 48.5,
-    "saldo": true
+    "prezzo": 65.0,
+    "saldo": false
    },
    "cross-grey-oversized-hoodie": {
     "disp": true,
@@ -5018,8 +5018,8 @@
    "dicey-cherry-coat": {
     "disp": true,
     "nome": "Dicey Cherry Coat",
-    "prezzo": 126.5,
-    "saldo": true
+    "prezzo": 169.0,
+    "saldo": false
    },
    "duke-sand-jacket": {
     "disp": true,
@@ -5084,8 +5084,8 @@
    "hanbal-navy-waffle-long-sleeve": {
     "disp": true,
     "nome": "Hanbal Navy Waffle Long Sleeve",
-    "prezzo": 58.5,
-    "saldo": true
+    "prezzo": 69.0,
+    "saldo": false
    },
    "hanbal-sugar-waffle-long-sleeve": {
     "disp": true,
@@ -5102,8 +5102,8 @@
    "ivy-boxy-shirt": {
     "disp": true,
     "nome": "Ivy Boxy Shirt",
-    "prezzo": 75.5,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "jop-light-blue-denim-pants": {
     "disp": true,
@@ -5132,8 +5132,8 @@
    "ledger-raw-denim-pants": {
     "disp": true,
     "nome": "Ledger Raw Denim Pants",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "louise-beige-half-zip-fleece": {
     "disp": true,
@@ -5156,14 +5156,14 @@
    "master-fawn-knit-sweater": {
     "disp": true,
     "nome": "Master Fawn Knit Sweater",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "master-lise-knit-sweater": {
     "disp": true,
     "nome": "Master Lise Knit Sweater",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "master-navy-knit-sweater": {
     "disp": true,
@@ -5276,8 +5276,8 @@
    "rough-denim-pants": {
     "disp": true,
     "nome": "Rough Denim Pants",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "sac-brown-bag": {
     "disp": false,
@@ -5330,8 +5330,8 @@
    "spark-pearl-oversized-tee": {
     "disp": true,
     "nome": "Spark Pearl Oversized Tee",
-    "prezzo": 41.0,
-    "saldo": true
+    "prezzo": 55.0,
+    "saldo": false
    },
    "susi-gathered-red-long-sleeve": {
     "disp": true,
@@ -5348,8 +5348,8 @@
    "sweet-lava-knit-polo": {
     "disp": true,
     "nome": "Sweet Lava Knit Polo",
-    "prezzo": 44.5,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "sweet-navy-knit-polo": {
     "disp": true,
@@ -5372,20 +5372,20 @@
    "thrill-falcon-zipper-knit": {
     "disp": true,
     "nome": "Thrill Falcon Zipper Knit",
-    "prezzo": 68.0,
-    "saldo": true
+    "prezzo": 105.0,
+    "saldo": false
    },
    "thrill-lollipop-zipper-knit": {
     "disp": true,
     "nome": "Thrill Lollipop Zipper Knit",
-    "prezzo": 68.0,
-    "saldo": true
+    "prezzo": 105.0,
+    "saldo": false
    },
    "thrill-navy-long-sleeve": {
     "disp": true,
     "nome": "Thrill Navy Long Sleeve",
-    "prezzo": 55.0,
-    "saldo": true
+    "prezzo": 65.0,
+    "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
     "disp": false,
@@ -5396,8 +5396,8 @@
    "thrill-navy-zipper-knit": {
     "disp": true,
     "nome": "Thrill Navy Zipper Knit",
-    "prezzo": 68.0,
-    "saldo": true
+    "prezzo": 105.0,
+    "saldo": false
    },
    "thrill-off-sand-oversized-tee": {
     "disp": true,
@@ -5408,8 +5408,8 @@
    "uniform-shadow-long-sleeve": {
     "disp": true,
     "nome": "Uniform Shadow Long Sleeve",
-    "prezzo": 55.0,
-    "saldo": true
+    "prezzo": 65.0,
+    "saldo": false
    },
    "vira-black-tee": {
     "disp": true,
@@ -16743,9 +16743,9 @@
   "https://5mc2.com": 263,
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
-  "https://emestudios.com/it/it": 74,
+  "https://emestudios.com/it/it": 59,
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 06:32:47"
+ "ultimo_controllo": "2026-12-01 06:42:36"
 }
