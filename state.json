@@ -80,7 +80,9 @@
  "chiusi": {
   "https://5mc2.com": "2026-12-01 08:31"
  },
- "errori": {},
+ "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1
+ },
  "marche": {
   "asos:7617": {
    "10076001": {
@@ -8537,14 +8539,16 @@
    "55-drive-hoodie-black": {
     "disp": false,
     "nome": "55 DRIVE HOODIE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "55-drive-hoodie-heather-grey": {
     "disp": false,
     "nome": "55 DRIVE HOODIE HEATHER GREY",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "55-drive-longsleeve-black": {
     "disp": false,
@@ -8597,8 +8601,9 @@
    "armour-beanie-flames": {
     "disp": false,
     "nome": "ARMOUR BEANIE FLAMES",
-    "prezzo": 29.0,
-    "saldo": false
+    "prezzo": 35.0,
+    "saldo": false,
+    "tipo": "Beanie"
    },
    "assorted-v2-pants-brown": {
     "disp": true,
@@ -8617,14 +8622,16 @@
    "badge-longsleeve-navy": {
     "disp": true,
     "nome": "BADGE LONGSLEEVE NAVY",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga woman"
    },
    "badge-longsleeve-white": {
     "disp": true,
     "nome": "BADGE LONGSLEEVE WHITE",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga woman"
    },
    "balance-longsleeve-tee-woman-heather-grey": {
     "disp": false,
@@ -8797,14 +8804,16 @@
    "coin-dots-hoodie-heather-grey-black": {
     "disp": false,
     "nome": "COIN DOTS HOODIE HEATHER GREY & BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "coin-dots-hoodie-navy-white": {
     "disp": false,
     "nome": "COIN DOTS HOODIE NAVY & WHITE",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "cold-beanie-black": {
     "disp": false,
@@ -9122,16 +9131,18 @@
     "tipo": "Cap"
    },
    "double-check-zip-hoodie-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "DOUBLE CHECK ZIP HOODIE BROWN",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies woman"
    },
    "double-check-zip-hoodie-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "DOUBLE CHECK ZIP HOODIE PINK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies woman"
    },
    "drape-hoodie-heather-grey": {
     "disp": true,
@@ -9318,8 +9329,9 @@
    "handmade-hoodie-black": {
     "disp": true,
     "nome": "HANDMADE HOODIE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "hawaii-club-tee-white": {
     "disp": true,
@@ -9408,14 +9420,16 @@
    "jungle-longsleeve-tee-camo": {
     "disp": true,
     "nome": "JUNGLE LONGSLEEVE TEE CAMO",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga woman"
    },
    "jungle-longsleeve-tee-pink-camo": {
     "disp": true,
     "nome": "JUNGLE LONGSLEEVE TEE PINK CAMO",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga woman"
    },
    "kevil-metal-keychain": {
     "disp": true,
@@ -9427,8 +9441,9 @@
    "layout-hoodie-blue": {
     "disp": false,
     "nome": "LAYOUT HOODIE BLUE",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "lead-zip-hoodie-camo": {
     "disp": true,
@@ -9517,8 +9532,9 @@
    "miss-cold-baby-tee-black": {
     "disp": true,
     "nome": "MISS COLD BABY TEE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 45.0,
+    "saldo": false,
+    "tipo": "Camisetas manga corta woman"
    },
    "moonveil-puffer-blue": {
     "disp": true,
@@ -9761,14 +9777,16 @@
    "polka-dots-zip-hoodie-black": {
     "disp": false,
     "nome": "POLKA DOTS ZIP HOODIE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies woman"
    },
    "polka-dots-zip-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "POLKA DOTS ZIP HOODIE HEATHER GREY",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies woman"
    },
    "pool-hoodie-dark-blue": {
     "disp": false,
@@ -10053,14 +10071,16 @@
    "starlight-beanie-black": {
     "disp": true,
     "nome": "STARLIGHT BEANIE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 35.0,
+    "saldo": false,
+    "tipo": "Beanie"
    },
    "starlight-beanie-white": {
     "disp": true,
     "nome": "STARLIGHT BEANIE WHITE",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 35.0,
+    "saldo": false,
+    "tipo": "Beanie"
    },
    "starlight-hoodie-black": {
     "disp": true,
@@ -10079,14 +10099,16 @@
    "starlight-sweatpants-black": {
     "disp": false,
     "nome": "STARLIGHT SWEATPANTS BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Sweatpants"
    },
    "starlight-sweatpants-heather-grey": {
     "disp": false,
     "nome": "STARLIGHT SWEATPANTS HEATHER GREY",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Sweatpants"
    },
    "starry-socks-ultra-light-grey": {
     "disp": false,
@@ -10201,10 +10223,11 @@
     "tipo": "Zip Hoodies woman"
    },
    "tabby-double-longsleeve-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TABBY DOUBLE LONGSLEEVE TEE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "take-a-peak-sweatpants-black": {
     "disp": true,
@@ -10335,8 +10358,9 @@
    "walk-on-double-longsleeve-heather-grey": {
     "disp": false,
     "nome": "WALK-ON DOUBLE LONGSLEEVE HEATHER GREY",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "wave-beanie-black": {
     "disp": true,
@@ -26460,5 +26484,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 13:52:51"
+ "ultimo_controllo": "2026-12-01 14:04:32"
 }
