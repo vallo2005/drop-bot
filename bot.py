@@ -226,7 +226,10 @@ def controlla_capo(item, stato, taglie_default=()):
             continue  # prima volta: solo memorizzo
         link = f'<a href="{v["link"]}">{esc(nome)} – taglia {esc(v.get("etichetta", t))}</a>'
         righe = []
-        if ora["disp"] and not prima["disp"]:
+        solo_sconti = item.get("solo_sconti")
+        if solo_sconti:
+            pass
+        elif ora["disp"] and not prima["disp"]:
             righe.append(f"🔥 <b>TORNATA DISPONIBILE</b> a {euro(ora['prezzo'])}")
         elif not ora["disp"] and prima["disp"]:
             righe.append("⚫ Esaurita di nuovo")
@@ -365,9 +368,58 @@ def controlla_asos(marca, stato, taglie_default=()):
     return avvisi
 
 
+def controlla_zara_cat(marca, stato):
+    """Zara: una categoria (es. 2432265 = maglieria uomo). Avvisa dei capi appena scontati e dell'inizio saldi."""
+    cat = marca["categoria"]
+    j = get_json(f"https://www.zara.com/it/it/category/{cat}/products?ajax=true")
+    ora = {}
+    for g in j.get("productGroups", []):
+        for e in g.get("elements", []):
+            for c in e.get("commercialComponents", []):
+                if not c.get("name") or not c.get("price"):
+                    continue
+                seo = c.get("seo") or {}
+                old = c.get("oldPrice")
+                sconto = round(100 * (1 - c["price"] / old)) if old and old > c["price"] else 0
+                ora[str(c["id"])] = {"n": c["name"].capitalize(), "p": c["price"] / 100, "s": sconto,
+                                     "u": f"https://www.zara.com/it/it/{seo.get('keyword', '')}-p{seo.get('seoProductId', '')}.html"}
+    if not ora:
+        raise ValueError("Zara non ha restituito prodotti")
+    chiave = f"zara:{cat}"
+    mem_tutte = stato.setdefault("marche", {})
+    prima_volta = chiave not in mem_tutte
+    mem = mem_tutte.get(chiave, {})
+    sconto_min = marca.get("sconto_min", 20)
+    pmax = marca.get("prezzo_max") or 10 ** 6
+    nome = marca.get("nome", "Zara")
+    saldi = []
+    for pid, i in ora.items():
+        prec = mem.get(pid)
+        if prec is None or i["p"] > pmax or i["s"] < sconto_min:
+            continue
+        if prec.get("s", 0) < sconto_min or i["p"] < prec.get("p", 0) * 0.9:
+            saldi.append(f'• <a href="{i["u"]}">{esc(i["n"])}</a> – <b>{euro(i["p"])}</b> (-{i["s"]}%)')
+    n_ora = sum(1 for i in ora.values() if i["s"] >= sconto_min)
+    n_prima = sum(1 for v in mem.values() if v.get("s", 0) >= sconto_min)
+    mem_tutte[chiave] = {pid: {"p": i["p"], "s": i["s"]} for pid, i in ora.items()} | {
+        pid: v for pid, v in mem.items() if pid not in ora}
+    if prima_volta:
+        return [f"✅ Ora controllo <b>{esc(nome)}</b>: {len(ora)} prodotti. Ti avviso degli sconti da -{sconto_min}%."]
+    avvisi = []
+    if n_ora / len(ora) >= 0.3 and n_prima / len(ora) < 0.3:
+        avvisi.append(f"🚨 <b>SALDI INIZIATI su {esc(nome)}</b>: {n_ora} capi scontati su {len(ora)}.\n{marca.get('sito', '')}")
+        saldi = saldi[:5]
+    if saldi:
+        extra = f"\n…e altri {len(saldi) - MAX_RIGHE}" if len(saldi) > MAX_RIGHE else ""
+        avvisi.append(f"🏷️ <b>In sconto su {esc(nome)}</b>\n" + "\n".join(saldi[:MAX_RIGHE]) + extra)
+    return avvisi
+
+
 def controlla_marca(marca, stato, taglie_default=()):
     if marca.get("tipo") == "asos":
         return controlla_asos(marca, stato, taglie_default)
+    if marca.get("tipo") == "zara":
+        return controlla_zara_cat(marca, stato)
     sito = marca["sito"].rstrip("/")
     nome_marca = marca.get("nome", sito)
     taglie = {t.upper() for t in marca.get("taglie", taglie_default)}
