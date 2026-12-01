@@ -221,15 +221,15 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207524539": {
     "p": 64.99,
@@ -488,8 +488,8 @@
     "s": 0
    },
    "208877821": {
-    "p": 31.99,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "208878111": {
     "p": 39.99,
@@ -520,12 +520,12 @@
     "s": 10
    },
    "208948362": {
-    "p": 38.4,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948392": {
-    "p": 38.4,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948427": {
     "p": 37.8,
@@ -536,8 +536,8 @@
     "s": 20
    },
    "208948465": {
-    "p": 38.4,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948736": {
     "p": 48.0,
@@ -556,8 +556,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -588,8 +588,8 @@
     "s": 24
    },
    "208949689": {
-    "p": 47.95,
-    "s": 20
+    "p": 59.99,
+    "s": 0
    },
    "208949691": {
     "p": 31.99,
@@ -680,8 +680,8 @@
     "s": 0
    },
    "209176050": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "209203701": {
     "p": 29.99,
@@ -741,7 +741,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1040,8 +1040,8 @@
     "s": 25
    },
    "210239633": {
-    "p": 52.79,
-    "s": 20
+    "p": 49.99,
+    "s": 0
    },
    "210241536": {
     "p": 45.99,
@@ -11652,6 +11652,13 @@
     "prezzo": 40.0,
     "saldo": true
    },
+   "box-logo-hoodie-dark-pink": {
+    "disp": true,
+    "nome": "Box Logo Hoodie Dark Pink",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
    "box-logo-hoodie-khaki": {
     "disp": true,
     "nome": "Box Logo Hoodie Khaki",
@@ -13148,6 +13155,20 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "long-island-long-sleeve-tee-beige": {
+    "disp": true,
+    "nome": "Long Island Long-Sleeve Tee Beige",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "long-island-long-sleeve-tee-olive": {
+    "disp": true,
+    "nome": "Long Island Long-Sleeve Tee Olive",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "look_ecom_makeamor_01": {
     "disp": false,
     "nome": "Look_Ecom_MakeAmor_01",
@@ -13671,6 +13692,13 @@
     "nome": "Momma´S Dinner Knit Sweater",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "mon-amour-long-sleeve-tee-white": {
+    "disp": true,
+    "nome": "Mon Amour Long-Sleeve Tee White",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
    },
    "monaco-aop-osito-tee": {
     "disp": true,
@@ -14781,6 +14809,13 @@
     "nome": "Worldwide Pants",
     "prezzo": 64.0,
     "saldo": true
+   },
+   "thames-long-sleeve-tee": {
+    "disp": true,
+    "nome": "Thames Long-Sleeve Tee",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
    },
    "the-y-necklace-gold": {
     "disp": false,
@@ -26607,5 +26642,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 16:03:17"
+ "ultimo_controllo": "2026-12-01 16:12:47"
 }
