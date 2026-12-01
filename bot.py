@@ -264,6 +264,7 @@ def info_prodotto(p, taglie=()):
     in_saldo = any(b and pr and b > pr + 0.009 for b, pr in zip(barrati, prezzi))
     return {
         "nome": p.get("title", p.get("handle")),
+        "tipo": p.get("product_type", ""),
         "prezzo": min(prezzi) if prezzi else None,
         "saldo": in_saldo,
         "disp": any(v.get("available") for v in varianti),
@@ -300,7 +301,71 @@ def catalogo_eme(sito, pagine=()):
     return ora
 
 
+ASOS_TAGLIE = {"XS": "5183", "S": "4425", "M": "4413", "L": "5159", "XL": "5171", "XXL": "5123"}
+
+
+def controlla_asos(marca, stato, taglie_default=()):
+    """ASOS: una categoria (es. 7617 = maglioni e cardigan uomo), filtrata per taglia. Avvisa di novità e sconti forti."""
+    cat = marca["categoria"]
+    taglie = [t.upper() for t in marca.get("taglie", taglie_default)]
+    ids_taglie = ",".join(ASOS_TAGLIE[t] for t in taglie if t in ASOS_TAGLIE)
+    pmax = marca.get("prezzo_max") or 10 ** 6
+    sconto_min = marca.get("sconto_min", 30)
+    base = (f"https://www.asos.com/api/product/search/v2/categories/{cat}?store=IT&lang=it-IT&currency=EUR"
+            f"&country=IT&sizeSchema=EU&sort=freshness" + (f"&size={ids_taglie}" if ids_taglie else ""))
+    prodotti, offset = [], 0
+    while offset < 4000:
+        dati = get_json(f"{base}&offset={offset}&limit=200")
+        lotto = dati.get("products", [])
+        prodotti += lotto
+        offset += 200
+        if len(lotto) < 200 or offset >= dati.get("itemCount", 0):
+            break
+        time.sleep(1)
+    if not prodotti:
+        raise ValueError("ASOS non ha restituito prodotti")
+
+    ora = {}
+    for p in prodotti:
+        pr = (p.get("price") or {})
+        cur = (pr.get("current") or {}).get("value")
+        prev = (pr.get("previous") or {}).get("value") or (pr.get("rrp") or {}).get("value")
+        sconto = round(100 * (1 - cur / prev)) if cur and prev and prev > cur else 0
+        ora[str(p["id"])] = {"n": p.get("name", "?"), "p": cur, "s": sconto, "u": p.get("url", "")}
+
+    chiave = f"asos:{cat}"
+    mem_tutte = stato.setdefault("marche", {})
+    prima_volta = chiave not in mem_tutte
+    mem = mem_tutte.setdefault(chiave, {})
+    nome = marca.get("nome", "ASOS")
+    nuovi, saldi = [], []
+    for pid, i in ora.items():
+        prec = mem.get(pid)
+        if not i["p"] or i["p"] > pmax:
+            continue
+        link = f'<a href="https://www.asos.com/it/{i["u"]}">{esc(i["n"])}</a>'
+        if prec is None:
+            nuovi.append(f"• {link} – {euro(i['p'])}" + (f" (-{i['s']}%)" if i["s"] else ""))
+        elif i["s"] >= sconto_min and (prec.get("s", 0) < sconto_min or i["p"] < (prec.get("p") or 0) * 0.9):
+            saldi.append(f"• {link} – <b>{euro(i['p'])}</b> (-{i['s']}%)")
+    mem_tutte[chiave] = {pid: {"p": i["p"], "s": i["s"]} for pid, i in ora.items()} | {
+        pid: v for pid, v in mem.items() if pid not in ora}
+    if prima_volta:
+        return [f"✅ Ora controllo <b>{esc(nome)}</b>: {len(ora)} prodotti in M/L in memoria. "
+                f"Ti avviso di novità e sconti da -{sconto_min}% sotto {euro(pmax)}."]
+    avvisi = []
+    if nuovi and marca.get("nuovi_prodotti", True):
+        extra = f"\n…e altri {len(nuovi) - MAX_RIGHE}" if len(nuovi) > MAX_RIGHE else ""
+        avvisi.append(f"🆕 <b>Nuovi su {esc(nome)}</b>\n" + "\n".join(nuovi[:MAX_RIGHE]) + extra)
+    if saldi:
+        extra = f"\n…e altri {len(saldi) - MAX_RIGHE}" if len(saldi) > MAX_RIGHE else ""
+        avvisi.append(f"🏷️ <b>Sconti forti su {esc(nome)}</b>\n" + "\n".join(saldi[:MAX_RIGHE]) + extra)
+    return avvisi
+
+
 def controlla_marca(marca, stato, taglie_default=()):
+    if marca.get("tipo") == "asos":
+        return controlla_asos(marca, stato, taglie_default)
     sito = marca["sito"].rstrip("/")
     nome_marca = marca.get("nome", sito)
     taglie = {t.upper() for t in marca.get("taglie", taglie_default)}
@@ -315,9 +380,15 @@ def controlla_marca(marca, stato, taglie_default=()):
         ora = {p["handle"]: info_prodotto(p, taglie) for p in prodotti if p.get("handle")}
     percorso = "product" if eme else "products"
 
-    nuovi, saldi = [], []
+    import re
+    filtro_rientri = marca.get("rientri")  # es. "knit|sweater|cardigan": rientri M/L di questi prodotti
+    nuovi, saldi, rientri = [], [], []
     for h, info in ora.items():
         prec = mem.get(h)
+        if (filtro_rientri and prec is not None and not prec.get("disp") and info["disp"]
+                and re.search(filtro_rientri, f'{info["nome"]} {info.get("tipo", "")}', re.I)):
+            rientri.append(f'• <a href="{sito}/{"product" if eme else "products"}/{h}">{esc(info["nome"])}</a> – '
+                           f'{euro(info["prezzo"]) if info["prezzo"] else "?"}')
         link = f'<a href="{sito}/{percorso}/{h}">{esc(info["nome"])}</a>'
         p = euro(info["prezzo"]) if info["prezzo"] else "?"
         if prec is None:
@@ -344,6 +415,9 @@ def controlla_marca(marca, stato, taglie_default=()):
     if ora and n_saldo_ora / len(ora) >= 0.3 and n_saldo_prima / max(len(ora), 1) < 0.3:
         avvisi.append(f"🚨 <b>SALDI INIZIATI su {esc(nome_marca)}</b>: {n_saldo_ora} prodotti scontati su {len(ora)}.\n{sito}")
         saldi = saldi[:5]  # non intasare la chat: bastano i primi
+    if rientri:
+        avvisi.append(f"🔥 <b>Tornati disponibili in {'/'.join(t for t in ('XXS', 'XS', 'S', 'M', 'L', 'XL', 'XXL') if t in taglie) or 'taglia'} su {esc(nome_marca)}</b>\n"
+                      + "\n".join(rientri[:MAX_RIGHE]))
     if nuovi and marca.get("nuovi_prodotti", True):
         extra = f"\n…e altri {len(nuovi) - MAX_RIGHE}" if len(nuovi) > MAX_RIGHE else ""
         avvisi.append(f"🆕 <b>Nuovi su {esc(nome_marca)}</b>\n" + "\n".join(nuovi[:MAX_RIGHE]) + extra)
