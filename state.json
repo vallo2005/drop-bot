@@ -80,9 +80,7 @@
  "chiusi": {
   "https://5mc2.com": "2026-12-01 08:31"
  },
- "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1
- },
+ "errori": {},
  "marche": {
   "asos:7617": {
    "10076001": {
@@ -102,8 +100,8 @@
     "s": 30
    },
    "204718506": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "204718573": {
     "p": 39.99,
@@ -1205,6 +1203,10 @@
     "p": 26.99,
     "s": 0
    },
+   "210618203": {
+    "p": 23.99,
+    "s": 0
+   },
    "210618223": {
     "p": 29.99,
     "s": 0
@@ -1431,6 +1433,10 @@
    },
    "210874706": {
     "p": 34.0,
+    "s": 0
+   },
+   "210874727": {
+    "p": 48.0,
     "s": 0
    },
    "210874750": {
@@ -1687,6 +1693,10 @@
    },
    "210976344": {
     "p": 24.99,
+    "s": 0
+   },
+   "210976484": {
+    "p": 27.99,
     "s": 0
    },
    "210976533": {
@@ -3249,6 +3259,10 @@
     "p": 35.99,
     "s": 0
    },
+   "211613162": {
+    "p": 30.99,
+    "s": 0
+   },
    "211613163": {
     "p": 52.99,
     "s": 0
@@ -3291,6 +3305,10 @@
    },
    "211617532": {
     "p": 41.99,
+    "s": 0
+   },
+   "211624283": {
+    "p": 39.99,
     "s": 0
    },
    "211625577": {
@@ -22640,22 +22658,22 @@
    "posser-blue-swimpants": {
     "disp": false,
     "nome": "Posser Blue Swimpants",
-    "prezzo": 56.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Man Trunks 2"
    },
    "posser-brown-swimpants": {
     "disp": false,
     "nome": "Posser Brown Swimpants",
-    "prezzo": 56.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Man Trunks 2"
    },
    "posser-dark-swimpants": {
     "disp": true,
     "nome": "Posser Dark Swimpants",
-    "prezzo": 56.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Man Trunks 2"
    },
    "private-navy-blue-cap": {
@@ -26096,7 +26114,7 @@
   "https://coldcultureworldwide.com": 0,
   "https://emestudios.com/it/it": 0,
   "https://nude-project.com": 0,
-  "https://scuffers.com": 1635
+  "https://scuffers.com": 1632
  },
- "ultimo_controllo": "2026-12-01 09:03:47"
+ "ultimo_controllo": "2026-12-01 09:12:39"
 }
