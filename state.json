@@ -221,15 +221,15 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207524539": {
     "p": 64.99,
@@ -488,8 +488,8 @@
     "s": 0
    },
    "208877821": {
-    "p": 39.99,
-    "s": 0
+    "p": 31.99,
+    "s": 20
    },
    "208878111": {
     "p": 39.99,
@@ -520,12 +520,12 @@
     "s": 10
    },
    "208948362": {
-    "p": 48.0,
-    "s": 0
+    "p": 38.4,
+    "s": 20
    },
    "208948392": {
-    "p": 48.0,
-    "s": 0
+    "p": 38.4,
+    "s": 20
    },
    "208948427": {
     "p": 37.8,
@@ -536,8 +536,8 @@
     "s": 20
    },
    "208948465": {
-    "p": 48.0,
-    "s": 0
+    "p": 38.4,
+    "s": 20
    },
    "208948736": {
     "p": 48.0,
@@ -556,8 +556,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948835": {
     "p": 29.99,
@@ -588,8 +588,8 @@
     "s": 24
    },
    "208949689": {
-    "p": 59.99,
-    "s": 0
+    "p": 47.95,
+    "s": 20
    },
    "208949691": {
     "p": 31.99,
@@ -680,8 +680,8 @@
     "s": 0
    },
    "209176050": {
-    "p": 39.99,
-    "s": 0
+    "p": 31.95,
+    "s": 20
    },
    "209203701": {
     "p": 29.99,
@@ -741,7 +741,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1040,8 +1040,8 @@
     "s": 25
    },
    "210239633": {
-    "p": 49.99,
-    "s": 0
+    "p": 52.79,
+    "s": 20
    },
    "210241536": {
     "p": 45.99,
@@ -1577,6 +1577,10 @@
    },
    "210800633": {
     "p": 89.0,
+    "s": 0
+   },
+   "210805079": {
+    "p": 63.99,
     "s": 0
    },
    "210840172": {
@@ -11280,6 +11284,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "androgina-long-sleeve-tee": {
+    "disp": true,
+    "nome": "Androgina Long-Sleeve Tee",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "antillas-lonsgleeve-blue": {
     "disp": false,
     "nome": "Sport Long-Sleeve Tee Navy",
@@ -11641,6 +11652,13 @@
     "prezzo": 40.0,
     "saldo": true
    },
+   "box-logo-hoodie-khaki": {
+    "disp": true,
+    "nome": "Box Logo Hoodie Khaki",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
    "broadway-knit-sweater": {
     "disp": true,
     "nome": "Broadway Knit Sweater",
@@ -11788,6 +11806,20 @@
     "nome": "Skyline Hoodie Blue",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "carmin-hoodie-black": {
+    "disp": true,
+    "nome": "Carmin Hoodie Black",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
+   "carmin-hoodie-ivory": {
+    "disp": true,
+    "nome": "Carmin Hoodie Ivory",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "casanova-blazer": {
     "disp": false,
@@ -14494,6 +14526,20 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "solid-long-sleeve-tee-ash": {
+    "disp": true,
+    "nome": "Solid Long-Sleeve Tee Ash",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "solid-long-sleeve-tee-pink": {
+    "disp": true,
+    "nome": "Solid Long-Sleeve Tee Pink",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "sorti-shirt": {
     "disp": true,
     "nome": "Puglia Shirt",
@@ -15056,6 +15102,34 @@
     "nome": "Montreal Sweatshirt Ash",
     "prezzo": 34.0,
     "saldo": true
+   },
+   "ying-yang-sweatpants-brown": {
+    "disp": true,
+    "nome": "Ying Yang Sweatpants Brown",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Pants"
+   },
+   "ying-yang-sweatpants-grey-melange": {
+    "disp": true,
+    "nome": "Ying Yang Sweatpants Grey Melange",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Pants"
+   },
+   "ying-yang-zip-up-brown": {
+    "disp": true,
+    "nome": "Ying-Yang Zip-Up Brown",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
+   "ying-yang-zip-up-grey-melange": {
+    "disp": true,
+    "nome": "Ying-Yang Zip-Up Grey Melange",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "yogui-hoodie-green": {
     "disp": false,
@@ -23276,7 +23350,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26533,5 +26607,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 15:52:50"
+ "ultimo_controllo": "2026-12-01 16:03:17"
 }
