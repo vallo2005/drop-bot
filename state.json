@@ -221,7 +221,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "p": 59.99,
@@ -2768,12 +2768,12 @@
     "s": 0
    },
    "211365280": {
-    "p": 31.95,
-    "s": 20
+    "p": 35.95,
+    "s": 10
    },
    "211366260": {
-    "p": 17.95,
-    "s": 10
+    "p": 19.99,
+    "s": 0
    },
    "211366379": {
     "p": 19.99,
@@ -12986,7 +12986,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-brown-chocolate": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Brown",
     "prezzo": 109.0,
     "saldo": false,
@@ -26502,5 +26502,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 14:42:45"
+ "ultimo_controllo": "2026-12-01 14:52:50"
 }
