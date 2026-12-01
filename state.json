@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 17,
-  "https://5mc2.com/products/fluffy-cardigan": 17,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 17,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 17,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 17,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 17,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 17,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 17
+  "https://5mc2.com": 18,
+  "https://5mc2.com/products/fluffy-cardigan": 18,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 18,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 18,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 18,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 18,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 18,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 18
  },
  "marche": {
   "https://5mc2.com": {
@@ -3508,7 +3508,7 @@
     "saldo": true
    },
    "cold-beanie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD BEANIE RED",
     "prezzo": 25.0,
     "saldo": true
@@ -16741,5 +16741,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 01:42:29"
+ "ultimo_controllo": "2026-12-01 01:52:29"
 }
