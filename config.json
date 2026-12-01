@@ -43,6 +43,92 @@
   "marche": [
     {
       "nome": "Scuffers",
+      "sito": "https://scuffers.com",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "Nude Project",
+      "sito": "https://nude-project.com",
+      "rientri": "^(?!.*(woman|tee|hoodie)).*(knit|sweater|cardigan|jumper)",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "Cold Culture",
+      "sito": "https://coldcultureworldwide.com",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "8RB4",
+      "sito": "https://8rb4.com",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "5MC2",
+      "sito": "https://5mc2.com",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "Eme Studios",
+      "sito": "https://emestudios.com/it/it",
+      "tipo": "eme",
+      "nuovi_prodotti": false
+    },
+    {
+      "nome": "ASOS maglioni e cardigan",
+      "tipo": "asos",
+      "categoria": 7617,
+      "sito": "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617",
+      "prezzo_max": 100,
+      "sconto_min": 30,
+      "nuovi_prodotti": false
+    }
+  ]
+}
+{
+  "taglie": [
+    "M",
+    "L"
+  ],
+  "capi": [
+    {
+      "url": "https://scuffers.com/products/delorette-brown-knit-zipper",
+      "taglie": [
+        "M"
+      ],
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-pitch-black",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-bordeaux",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-alpaca",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-mocha-brown",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-baby-blue",
+      "prezzo_max": null
+    },
+    {
+      "url": "https://5mc2.com/products/fluffy-cardigan-baby-pink",
+      "prezzo_max": null
+    }
+  ],
+  "marche": [
+    {
+      "nome": "Scuffers",
       "sito": "https://scuffers.com"
     },
     {
