@@ -10459,7 +10459,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -10508,7 +10508,7 @@
     "tipo": "Beanie"
    },
    "waxed-v2-pants-man-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "WAXED V2 PANTS MAN DENIM",
     "prezzo": 99.0,
     "saldo": false,
@@ -26734,5 +26734,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 20:12:43"
+ "ultimo_controllo": "2026-12-01 20:22:42"
 }
