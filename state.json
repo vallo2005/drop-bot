@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 23,
-  "https://5mc2.com/products/fluffy-cardigan": 23,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 23,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 23,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 23,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 23,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 23,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 23
+  "https://5mc2.com": 24,
+  "https://5mc2.com/products/fluffy-cardigan": 24,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 24,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 24,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 24,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 24,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 24,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 24
  },
  "marche": {
   "https://5mc2.com": {
@@ -5039,6 +5039,12 @@
     "prezzo": 64.0,
     "saldo": true
    },
+   "endless-off-sand-oversized-tee": {
+    "disp": true,
+    "nome": "Endless Off Sand Oversized Tee",
+    "prezzo": 41.0,
+    "saldo": true
+   },
    "faros-off-sand-spike-denim-pants": {
     "disp": false,
     "nome": "Faros Off Sand Spike Denim Pants",
@@ -7090,7 +7096,7 @@
     "saldo": true
    },
    "amore-green-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Amore Green Knit",
     "prezzo": 59.0,
     "saldo": true
@@ -16741,5 +16747,5 @@
   "https://nude-project.com": 245,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 02:42:35"
+ "ultimo_controllo": "2026-12-01 02:52:33"
 }
