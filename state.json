@@ -80,7 +80,9 @@
  "chiusi": {
   "https://5mc2.com": "2026-12-01 08:31"
  },
- "errori": {},
+ "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1
+ },
  "marche": {
   "asos:7617": {
    "10076001": {
@@ -8247,43 +8249,43 @@
    "all-star-longsleeve-tee-red": {
     "disp": true,
     "nome": "ALL-STAR LONGSLEEVE TEE RED",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "all-star-longsleeve-tee-white": {
     "disp": true,
     "nome": "ALL-STAR LONGSLEEVE TEE WHITE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "angel-sweatpants-black": {
     "disp": true,
     "nome": "ANGEL SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "angel-zip-hoodie-black": {
     "disp": true,
     "nome": "ANGEL ZIP HOODIE BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "archive-gothic-knit-black": {
     "disp": false,
     "nome": "ARCHIVE GOTHIC KNIT BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "archive-gothic-knit-red": {
     "disp": true,
     "nome": "ARCHIVE GOTHIC KNIT RED",
-    "prezzo": 65.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "armour-beanie-flames": {
@@ -8295,15 +8297,15 @@
    "assorted-v2-pants-brown": {
     "disp": true,
     "nome": "ASSORTED V2 CORDUROY PANTS BROWN",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "assorted-v2-pants-man-denim-and-pink": {
     "disp": true,
     "nome": "ASSORTED V2 PANTS MAN DENIM AND PINK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "badge-longsleeve-navy": {
@@ -8321,169 +8323,169 @@
    "balance-longsleeve-tee-woman-heather-grey": {
     "disp": false,
     "nome": "BALANCE LONGSLEEVE TEE WOMAN HEATHER GREY",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga woman"
    },
    "bands-hoodie-man-heather-grey": {
     "disp": true,
     "nome": "BANDS HOODIE MAN HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "bankroll-boxers-pack-grey-green": {
     "disp": true,
     "nome": "BANKROLL BOXERS PACK GREY/GREEN",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "bling-hoodie-black": {
     "disp": true,
     "nome": "BLING HOODIE BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Hoodies woman"
    },
    "bling-hoodie-woman-leopard-print": {
     "disp": true,
     "nome": "BLING HOODIE WOMAN LEOPARD PRINT",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Hoodies woman"
    },
    "bling-sweatpants-black": {
     "disp": false,
     "nome": "BLING SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "brave-v2-pants-black": {
     "disp": true,
     "nome": "BRAVE V2 PANTS BLACK",
-    "prezzo": 89.0,
-    "saldo": true,
+    "prezzo": 99.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "bunker-bomber-black": {
     "disp": true,
     "nome": "BUNKER BOMBER BLACK",
-    "prezzo": 109.0,
-    "saldo": true,
+    "prezzo": 145.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "bunker-bomber-brown": {
     "disp": false,
     "nome": "BUNKER BOMBER BROWN",
-    "prezzo": 109.0,
-    "saldo": true,
+    "prezzo": 145.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "bunker-bomber-off-white": {
     "disp": false,
     "nome": "BUNKER BOMBER OFF-WHITE",
-    "prezzo": 109.0,
-    "saldo": true,
+    "prezzo": 145.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "burnin-stripes-crewneck-burgundy": {
     "disp": true,
     "nome": "BURNIN STRIPES LONGSLEEVE BURGUNDY",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "call-ur-mom-zip-knit-black": {
     "disp": true,
     "nome": "CALL UR MOM ZIP KNIT BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "call-ur-mom-zip-knit-blue": {
     "disp": false,
     "nome": "CALL UR MOM ZIP KNIT BLUE",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "camo-club-sweatpants-camo": {
     "disp": false,
     "nome": "CLUB SWEATPANTS CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "camo-club-zip-hoodie-camo": {
     "disp": false,
     "nome": "CLUB ZIP HOODIE CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "cc-flag-tee-white": {
     "disp": false,
     "nome": "FLAG TEE WHITE",
-    "prezzo": 45.37,
+    "prezzo": 49.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "cheers-hoodie-navy": {
     "disp": false,
     "nome": "CHEERS HOODIE NAVY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "chewing-gum-hoodie-grey-2": {
     "disp": false,
     "nome": "CHEWING GUM HOODIE GREY",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "cinder-puffer-black": {
     "disp": true,
     "nome": "CINDER PUFFER BLACK",
-    "prezzo": 119.0,
-    "saldo": true,
+    "prezzo": 135.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "cinder-puffer-white": {
     "disp": true,
     "nome": "CINDER PUFFER WHITE",
-    "prezzo": 119.0,
-    "saldo": true,
+    "prezzo": 135.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "clash-hoodie-white": {
     "disp": true,
     "nome": "CLASH HOODIE WHITE",
-    "prezzo": 59.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "cloudy-knit-black": {
     "disp": false,
     "nome": "CLOUDY KNIT BLACK",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Knitwear"
    },
    "club-longsleeve-polo-black": {
     "disp": true,
     "nome": "CLUB LONGSLEEVE POLO BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Polo manga larga"
    },
    "club-longsleeve-polo-white": {
     "disp": false,
     "nome": "CLUB LONGSLEEVE POLO WHITE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Polo manga larga"
    },
    "coin-dots-hoodie-heather-grey-black": {
@@ -8501,309 +8503,316 @@
    "cold-beanie-black": {
     "disp": false,
     "nome": "COLD BEANIE BLACK",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
     "disp": false,
     "nome": "COLD BEANIE RED",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "cold-country-knit-blue": {
     "disp": true,
     "nome": "COLD COUNTRY KNIT BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "cold-era-tee-brown": {
     "disp": true,
     "nome": "COLD ERA TEE BROWN",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "cold-flames-tee-orange": {
     "disp": false,
     "nome": "COLD FLAMES TEE ORANGE",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "cold-hearts-hoodie-heather-grey": {
     "disp": true,
     "nome": "COLD HEARTS HOODIE HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "cold-hearts-longsleeve-white": {
     "disp": true,
     "nome": "COLD HEARTS LONGSLEEVE WHITE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "cold-sport-sweatpants-grey": {
     "disp": true,
     "nome": "COLD SPORT SWEATPANTS GREY",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "college-love-sweatpants-black": {
     "disp": true,
     "nome": "COLLEGE LOVE SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "college-love-sweatpants-red": {
     "disp": true,
     "nome": "COLLEGE LOVE SWEATPANTS RED",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "college-love-zip-hoodie-black": {
     "disp": true,
     "nome": "COLLEGE LOVE ZIP HOODIE BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "college-love-zip-hoodie-red": {
     "disp": true,
     "nome": "COLLEGE LOVE ZIP HOODIE RED",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "combat-bootcut-pants-military-green": {
     "disp": true,
     "nome": "COMBAT BOOTCUT PANTS MILITARY GREEN",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones woman"
    },
    "community-hoodie-black-camo": {
     "disp": true,
     "nome": "COMMUNITY HOODIE BLACK CAMO",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "crew-sweatpants-burgundy": {
     "disp": true,
     "nome": "CREW SWEATPANTS BURGUNDY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "crew-sweatpants-camo": {
     "disp": true,
     "nome": "CREW SWEATPANTS CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "crew-sweatpants-midnight-blue": {
     "disp": true,
     "nome": "CREW SWEATPANTS MIDNIGHT BLUE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "crossed-hoodie-black": {
     "disp": true,
     "nome": "CROSSED HOODIE BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "crossed-hoodie-blue": {
     "disp": true,
     "nome": "CROSSED HOODIE BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "crossed-hoodie-pink": {
     "disp": true,
     "nome": "CROSSED HOODIE PINK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "crossed-longsleeve-black": {
     "disp": true,
     "nome": "CROSSED LONGSLEEVE BLACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "crossed-longsleeve-blue": {
     "disp": false,
     "nome": "CROSSED LONGSLEEVE BLUE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "crossed-longsleeve-pink": {
     "disp": true,
     "nome": "CROSSED LONGSLEEVE PINK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "crossed-script-longsleeve-leopard": {
     "disp": true,
     "nome": "CROSSED SCRIPT LONGSLEEVE LEOPARD",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "crossed-sweatpants-blue": {
     "disp": true,
     "nome": "CROSSED SWEATPANTS BLUE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "crossed-sweatpants-pink": {
     "disp": true,
     "nome": "CROSSED SWEATPANTS PINK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "crown-longsleeve-blue": {
     "disp": false,
     "nome": "CROWN LONGSLEEVE BLUE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "crown-longsleeve-heather-grey": {
     "disp": false,
     "nome": "CROWN LONGSLEEVE HEATHER GREY",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "curve-strap-tank-top-black-and-heather-grey": {
     "disp": true,
     "nome": "CURVE STRAP TANK TOP BLACK AND HEATHER GREY",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "curve-strap-tank-top-heather-grey-and-black": {
     "disp": true,
     "nome": "CURVE STRAP TANK TOP HEATHER GREY AND BLACK",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "curve-sweatpants-black": {
     "disp": true,
     "nome": "CURVE SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "curve-sweatpants-heather-grey": {
     "disp": true,
     "nome": "CURVE SWEATPANTS HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
     "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "curve-zip-hoodie-heather-grey": {
     "disp": true,
     "nome": "CURVE ZIP HOODIE HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "curved-hoodie-yellow": {
     "disp": false,
     "nome": "CURVED HOODIE YELLOW",
-    "prezzo": 49.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "cut-out-baby-tee-navy": {
     "disp": true,
     "nome": "CUT-OUT BABY TEE NAVY",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "daily-puffer-black": {
     "disp": true,
     "nome": "DAILY PUFFER BLACK",
-    "prezzo": 139.0,
-    "saldo": true,
+    "prezzo": 155.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
     "disp": false,
     "nome": "DAY TO DAY KNIT NAVY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
     "disp": false,
     "nome": "DAY TO DAY KNIT PINK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
     "disp": false,
     "nome": "DISTRESS CURVED HOODIE CREAM",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
+   },
+   "distress-curved-longsleeve-navy-stripes": {
+    "disp": true,
+    "nome": "DISTRESS CURVED LONGSLEEVE NAVY STRIPES",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "distress-curved-longsleeves-yellow-stripes": {
     "disp": true,
     "nome": "DISTRESS CURVED LONGSLEEVE YELLOW STRIPES",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "distress-sweatpants-black": {
     "disp": true,
     "nome": "DISTRESS SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "distress-sweatpants-heather-grey": {
     "disp": true,
     "nome": "DISTRESS SWEATPANTS HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "double-cap-white": {
     "disp": true,
     "nome": "DOUBLE CAP WHITE",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Cap"
    },
    "double-check-zip-hoodie-brown": {
@@ -8821,176 +8830,183 @@
    "drape-hoodie-heather-grey": {
     "disp": true,
     "nome": "DRAPE HOODIE HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Hoodies woman"
    },
    "dream-hoodie-light-grey": {
     "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "dust-55-zip-hoodie-red": {
     "disp": true,
     "nome": "DUST 55 ZIP HOODIE RED",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "emmo-belt-white": {
     "disp": true,
     "nome": "EMMO BELT WHITE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Cinturones"
    },
    "essential-hoodie-green": {
     "disp": false,
     "nome": "ESSENTIAL HOODIE GREEN",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "essential-hoodie-moonless-night-grey": {
     "disp": true,
     "nome": "ESSENTIAL HOODIE MOONLESS NIGHT GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
+   "fake-love-hoodie-light-grey": {
+    "disp": false,
+    "nome": "FAKE LOVE HOODIE GREY",
+    "prezzo": 99.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "favorite-drug-keychain-silver": {
     "disp": true,
     "nome": "FAVORITE DRUG KEYCHAIN SILVER",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "favorite-drug-necklace-silver": {
     "disp": true,
     "nome": "FAVORITE DRUG NECKLACE SILVER",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "fever-racer-jacket-blue": {
     "disp": false,
     "nome": "FEVER RACER JACKET BLUE",
-    "prezzo": 119.0,
-    "saldo": true,
+    "prezzo": 135.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "fever-racer-loose-pants-blue": {
     "disp": true,
     "nome": "FEVER RACER LOOSE PANTS BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones woman"
    },
    "fever-wallet-blue": {
     "disp": true,
     "nome": "FEVER CARD HOLDER BLUE",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Wallet"
    },
    "five-zip-jacket-black": {
     "disp": true,
     "nome": "FIVE ZIP JACKET BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "five-zip-jacket-heather-grey": {
     "disp": true,
     "nome": "FIVE ZIP JACKET HEATHER GREY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "flag-tee-black": {
     "disp": false,
     "nome": "FLAG TEE BLACK",
-    "prezzo": 45.37,
+    "prezzo": 49.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "flame-stars-hoodie-dark-grey": {
     "disp": false,
     "nome": "FLAME STARS HOODIE DARK GREY",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
     "disp": false,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "frequency-zip-hoodie-man-blue-and-white-stripes": {
     "disp": true,
     "nome": "FREQUENCY ZIP HOODIE BLUE AND WHITE STRIPES",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "frequency-zip-hoodie-man-red-and-burgundy-stripes": {
     "disp": true,
     "nome": "FREQUENCY ZIP HOODIE RED AND BURGUNDY STRIPES",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "frozen-longsleeve-tee-white": {
     "disp": false,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "garden-n-roses-zip-hoodie-light-grey": {
     "disp": false,
     "nome": "GARDEN N'ROSES ZIP HOODIE GREY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "girls-club-panties-2-pack-heather-grey": {
     "disp": false,
     "nome": "GIRLS CLUB THONG PACK HEATHER GREY",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "gleenwood-plaid-tartan-shirt-black-white": {
     "disp": false,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT BLACK & WHITE",
-    "prezzo": 75.0,
-    "saldo": true,
+    "prezzo": 85.0,
+    "saldo": false,
     "tipo": "Camisas manga larga"
    },
    "gleenwood-plaid-tartan-shirt-pink": {
     "disp": true,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT PINK",
-    "prezzo": 75.0,
-    "saldo": true,
+    "prezzo": 85.0,
+    "saldo": false,
     "tipo": "Camisas manga larga"
    },
    "grrr-fur-cap": {
     "disp": false,
     "nome": "GRRR! FUR CAP",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Cap"
    },
    "halo-zip-hoodie-black": {
     "disp": true,
     "nome": "HALO ZIP HOODIE BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "handmade-hoodie-black": {
@@ -9002,85 +9018,85 @@
    "hawaii-club-tee-white": {
     "disp": true,
     "nome": "HAWAII CLUB TEE WHITE",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "heights-crewneck-ivory-white": {
     "disp": false,
     "nome": "HEIGHTS CREWNECK IVORY WHITE",
-    "prezzo": 69.56,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "Crewneck"
    },
    "highland-fade-shirt-black": {
     "disp": true,
     "nome": "HIGHLAND FADE SHIRT BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Camisas manga larga"
    },
    "highland-fade-shirt-blue": {
     "disp": true,
     "nome": "HIGHLAND FADE SHIRT BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Camisas manga larga"
    },
    "holeshot-hoodie-black": {
     "disp": true,
     "nome": "HOLESHOT HOODIE BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "holeshot-hoodie-burgundy": {
     "disp": true,
     "nome": "HOLESHOT HOODIE BURGUNDY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
     "disp": false,
     "nome": "HOME TEAM KNIT NAVY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "homey-hoodie-white": {
     "disp": true,
     "nome": "HOMEY HOODIE WHITE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Hoodies woman"
    },
    "homey-hoodie-woman-navy": {
     "disp": true,
     "nome": "HOMEY HOODIE NAVY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Hoodies woman"
    },
    "horse-necklace": {
     "disp": true,
     "nome": "HORSE NECKLACE",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "ice-thong-2-pack-white-and-black": {
     "disp": true,
     "nome": "ICE THONG 2 PACK WHITE AND BLACK",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "im-too-cold-tee-white": {
     "disp": false,
     "nome": "IM TOO COLD TEE WHITE",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "jungle-longsleeve-tee-camo": {
@@ -9098,8 +9114,8 @@
    "kevil-metal-keychain": {
     "disp": true,
     "nome": "KEVIL METAL KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "layout-hoodie-blue": {
@@ -9111,85 +9127,85 @@
    "lead-zip-hoodie-camo": {
     "disp": true,
     "nome": "LEAD ZIP HOODIE CAMO",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "lebron-boxers-pack": {
     "disp": false,
     "nome": "LEBRON BOXERS PACK",
-    "prezzo": 19.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "leopard-longsleeve-polo-brown": {
     "disp": true,
     "nome": "LEOPARD LONGSLEEVE POLO BROWN",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Polo manga larga"
    },
    "leopard-tank-top-leopard": {
     "disp": true,
     "nome": "LEOPARD TANK TOP",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "leopard-thong-2-pack-leopard": {
     "disp": true,
     "nome": "LEOPARD THONG 2 PACK LEOPARD",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "link-bracelet-silver": {
     "disp": true,
     "nome": "LINK BRACELET SILVER",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 55.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "link-ring-silver": {
     "disp": true,
     "nome": "LINK RING SILVER",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "lollipop-keychain": {
     "disp": true,
     "nome": "LOLLIPOP KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "london-set-pants": {
     "disp": true,
     "nome": "LONDON SET PANTS",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "love-hoodie-black": {
     "disp": true,
     "nome": "LOVE HOODIE BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "low-key-basic-tee-2-pack-white-black": {
     "disp": false,
     "nome": "LOW KEY BASIC TEE 2 PACK WHITE & BLACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "luxe-longsleeve-woman-black": {
     "disp": true,
     "nome": "LUXE LONGSLEEVE WOMAN BLACK",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga woman"
    },
    "miss-cold-baby-tee-black": {
@@ -9201,22 +9217,22 @@
    "moonveil-puffer-blue": {
     "disp": true,
     "nome": "MOONVEIL PUFFER BLUE",
-    "prezzo": 129.0,
-    "saldo": true,
+    "prezzo": 145.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "muse-sweatpants-lime": {
     "disp": true,
     "nome": "MUSE SWEATPANTS LIME",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "muse-zip-hoodie-lime": {
     "disp": true,
     "nome": "MUSE ZIP HOODIE LIME",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "mystery-hoodie": {
@@ -9243,190 +9259,197 @@
    "neotribal-v2-longsleeve-titanium": {
     "disp": false,
     "nome": "NEOTRIBAL V2 LONGSLEEVE TITANIUM",
-    "prezzo": 55.45,
+    "prezzo": 59.0,
     "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "new-in-town-keychain": {
     "disp": false,
     "nome": "NEW IN TOWN KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "newsboy-visor-beanie-black-and-white-stripes": {
     "disp": true,
     "nome": "NEWSBOY VISOR BEANIE BLACK AND WHITE STRIPES",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
     "disp": true,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "nia-set-baby-tee-black": {
     "disp": true,
     "nome": "NIA SET BABY TEE BLACK",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "nia-set-baby-tee-white": {
     "disp": true,
     "nome": "NIA SET BABY TEE WHITE",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 45.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
    "nocturne-beast-knit-blue": {
     "disp": true,
     "nome": "NOCTURNE BEAST KNIT BLUE",
-    "prezzo": 65.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "nocturne-zip-hoodie-dark-grey": {
     "disp": false,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
     "disp": false,
     "nome": "NOCTURNE ZIP HOODIE PINK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "noise-scribe-sweatpants-heather-grey": {
     "disp": true,
     "nome": "NOISE SCRIBE SWEATPANTS HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "noise-scribe-zip-hoodie-heather-grey": {
     "disp": false,
     "nome": "NOISE SCRIBE ZIP HOODIE HEATHER GREY",
-    "prezzo": 89.0,
-    "saldo": true,
+    "prezzo": 99.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "not-what-you-expected-boxers-blue-marina": {
     "disp": true,
     "nome": "NOT WHAT YOU EXPECTED BOXERS",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "novel-hoodie-heather-grey": {
     "disp": false,
     "nome": "NOVEL HOODIE HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "obsidian-knit-black": {
     "disp": true,
     "nome": "OBSIDIAN KNIT BLACK",
-    "prezzo": 65.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
+   },
+   "oops-hoodie-red": {
+    "disp": true,
+    "nome": "OOPS! HOODIE RED",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "origin-v2-denim-pants-black": {
     "disp": true,
     "nome": "ORIGIN V2 DENIM PANTS BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "origin-v2-denim-pants-light-denim": {
     "disp": true,
     "nome": "ORIGIN V2 DENIM PANTS LIGHT DENIM",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "original-belt-pink-cocodrile": {
     "disp": true,
     "nome": "ORIGINAL LEATHER BELT PINK CROCODRILE",
-    "prezzo": 49.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Cinturones"
    },
    "outlaw-crewneck-heather-grey": {
     "disp": true,
     "nome": "OUTLAW CREWNECK HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Crewneck"
    },
    "overcut-hoodie-black": {
     "disp": true,
     "nome": "OVERCUT HOODIE BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "overcut-hoodie-blue": {
     "disp": true,
     "nome": "OVERCUT HOODIE BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "overcut-sweatpants-black": {
     "disp": true,
     "nome": "OVERCUT SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "overcut-sweatpants-blue": {
     "disp": true,
     "nome": "OVERCUT SWEATPANTS BLUE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "paddington-puffer-blue": {
     "disp": true,
     "nome": "PADDINGTON PUFFER BLUE",
-    "prezzo": 139.0,
-    "saldo": true,
+    "prezzo": 155.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "pim-pam-pum-keychain": {
     "disp": true,
     "nome": "PIM PAM PUM KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "pintuck-v2-pants-blue-denim": {
     "disp": false,
     "nome": "PINTUCK V2 PANTS BLUE DENIM",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Pantalones"
    },
    "pole-knit-navy": {
     "disp": true,
     "nome": "POLE KNIT NAVY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "pole-knit-off-white": {
     "disp": true,
     "nome": "POLE KNIT OFF-WHITE",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "polka-dots-zip-hoodie-black": {
@@ -9444,281 +9467,281 @@
    "pool-hoodie-dark-blue": {
     "disp": false,
     "nome": "POOL COLORS HOODIE DARK BLUE",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "pool-hoodie-light-grey": {
     "disp": false,
     "nome": "POOL COLORS HOODIE LIGHT GREY",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "pool-knit-black": {
     "disp": false,
     "nome": "POOL KNIT BLACK",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Knitwear"
    },
    "priceless-longsleeve-woman-white-and-black": {
     "disp": true,
     "nome": "PRICELESS LONGSLEEVE WOMAN WHITE AND BLACK",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga woman"
    },
    "raw-zip-hoodie-black": {
     "disp": false,
     "nome": "RAW ZIP HOODIE BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
     "disp": false,
     "nome": "RAW ZIP HOODIE RED",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "regular-basic-tee-pack": {
     "disp": true,
     "nome": "REGULAR BASIC TEE PACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "reverse-fleece-sweatpants-heather-grey": {
     "disp": true,
     "nome": "REVERSE FLEECE SWEATPANTS HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "reverse-fleece-zip-hoodie-heather-grey": {
     "disp": true,
     "nome": "REVERSE FLEECE ZIP HOODIE HEATHER GREY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "riot-mesh-jacket-camo": {
     "disp": true,
     "nome": "RIOT MESH JACKET CAMO",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "riot-mesh-jacket-grey-1": {
     "disp": true,
     "nome": "RIOT MESH JACKET GREY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "riot-mesh-longsleeve-camo": {
     "disp": true,
     "nome": "RIOT MESH LONGSLEEVE CAMO",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "riot-mesh-longsleeve-grey-1": {
     "disp": true,
     "nome": "RIOT MESH LONGSLEEVE GREY",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "riot-mesh-sweatpant-camo": {
     "disp": true,
     "nome": "RIOT MESH SWEATPANT CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "riot-mesh-sweatpant-dark-grey": {
     "disp": true,
     "nome": "RIOT MESH SWEATPANT DARK GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "rivets-headband-steel-grey": {
     "disp": true,
     "nome": "EYELETS HEADBAND STEEL GREY",
-    "prezzo": 19.0,
-    "saldo": true,
+    "prezzo": 25.0,
+    "saldo": false,
     "tipo": "Varios"
    },
    "roller-longsleeve-tee-green": {
     "disp": false,
     "nome": "ROLLER LONGSLEEVE TEE GREEN",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "roller-longsleeve-vibrant-blue": {
     "disp": false,
     "nome": "ROLLER LONGSLEEVE TEE VIBRANT BLUE",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "roller-sweatpants-black-camo": {
     "disp": true,
     "nome": "ROLLER SWEATPANTS BLACK CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "roller-sweatpants-red": {
     "disp": true,
     "nome": "ROLLER SWEATPANTS RED",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "rookie-v2-pants-light-denim": {
     "disp": true,
     "nome": "ROOKIE V2 PANTS LIGHT DENIM",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "rookie-v2-pants-man-camo-laser-print": {
     "disp": true,
     "nome": "ROOKIE V2 PANTS CAMO LASER PRINT",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "rosary-necklace": {
     "disp": true,
     "nome": "ROSARY NECKLACE",
-    "prezzo": 65.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "savage-cap-leopard": {
     "disp": false,
     "nome": "SAVAGE CAP LEOPARD",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Cap"
    },
    "script-beanie-beige": {
     "disp": false,
     "nome": "SCRIPT BEANIE BEIGE",
-    "prezzo": 25.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
     "disp": false,
     "nome": "SCRIPT BEANIE GREY",
-    "prezzo": 25.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "script-double-ring-gold": {
     "disp": true,
     "nome": "SCRIPT DOUBLE RING GOLD",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 55.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "script-double-ring-silver": {
     "disp": true,
     "nome": "SCRIPT DOUBLE RING SILVER",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 55.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "script-keychain-metal-silver": {
     "disp": true,
     "nome": "SCRIPT KEYCHAIN METAL SILVER",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "script-longsleeve-black": {
     "disp": true,
     "nome": "SCRIPT LONGSLEEVE BLACK",
-    "prezzo": 39.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "script-v3-pants-dark-grey": {
     "disp": false,
     "nome": "SCRIPT V3 PANTS DARK GREY",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Pantalones"
    },
    "shackle-bomber-off-white": {
     "disp": false,
     "nome": "SHACKLE BOMBER OFF WHITE",
-    "prezzo": 129.0,
-    "saldo": true,
+    "prezzo": 145.0,
+    "saldo": false,
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
     "disp": false,
     "nome": "SHADOWCROSS KNIT DARK GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "silicone-detail-knit-dark-brown": {
     "disp": false,
     "nome": "SILICONE DETAIL KNIT DARK BROWN",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "sliptream-knit-black": {
     "disp": true,
     "nome": "SLIPTREAM KNIT BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear woman"
    },
    "sliptream-knit-heather-grey": {
     "disp": true,
     "nome": "SLIPTREAM KNIT HEATHER GREY",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Knitwear woman"
    },
    "smoke-kevil-again-keychain": {
     "disp": true,
     "nome": "SMOKE KEVIL AGAIN KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "smoking-hoodie-beige-red": {
     "disp": false,
     "nome": "SMOKING HOODIE BEIGE/RED",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "speed-spoke-hoodie-black-and-heather-grey": {
     "disp": true,
     "nome": "SPEED SPOKE HOODIE BLACK AND HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "speed-spoke-hoodie-red-and-burgundy": {
     "disp": true,
     "nome": "SPEED SPOKE HOODIE RED AND BURGUNDY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "starlight-beanie-black": {
@@ -9760,113 +9783,113 @@
    "starry-socks-ultra-light-grey": {
     "disp": false,
     "nome": "STARRY SOCKS ULTRA LIGHT GREY",
-    "prezzo": 6.0,
-    "saldo": true,
+    "prezzo": 9.0,
+    "saldo": false,
     "tipo": "Socks"
    },
    "stars-belt-white": {
     "disp": true,
     "nome": "STARS LEATHER BELT WHITE",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Cinturones"
    },
    "stars-bling-bling-leather-belt": {
     "disp": true,
     "nome": "STARS BLING BLING LEATHER BELT",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Cinturones"
    },
    "stars-keychain-metal": {
     "disp": true,
     "nome": "STARS KEYCHAIN METAL",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "stars-sweatpants-black": {
     "disp": true,
     "nome": "STARS SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "stars-sweatpants-blue": {
     "disp": true,
     "nome": "STARS SWEATPANTS BLUE",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "stars-sweatpants-red": {
     "disp": true,
     "nome": "STARS SWEATPANTS RED",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "stars-v2-pants-camo": {
     "disp": true,
     "nome": "STARS V2 PANTS CAMO",
-    "prezzo": 65.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "stealth-double-waistband-pants-camo": {
     "disp": true,
     "nome": "STEALTH DOUBLE WAISTBAND PANTS CAMO",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "studded-rosary-necklace-silver": {
     "disp": false,
     "nome": "STUDDED ROSARY NECKLACE SILVER",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Jewelry"
    },
    "success-knit-black": {
     "disp": true,
     "nome": "SUCCESS KNIT BLACK",
-    "prezzo": 59.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "success-knit-red": {
     "disp": true,
     "nome": "SUCCESS KNIT RED",
-    "prezzo": 59.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Knitwear"
    },
    "swing-skirt-heather-grey": {
     "disp": true,
     "nome": "SWING SKIRT HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Skirt woman"
    },
    "swing-sweatpants-navy": {
     "disp": false,
     "nome": "SWING SWEATPANTS NAVY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants woman"
    },
    "swing-zip-hoodie-heather-grey": {
     "disp": true,
     "nome": "SWING ZIP HOODIE HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "swing-zip-hoodie-navy": {
     "disp": true,
     "nome": "SWING ZIP HOODIE NAVY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Zip Hoodies woman"
    },
    "tabby-double-longsleeve-tee-black": {
@@ -9878,127 +9901,127 @@
    "take-a-peak-sweatpants-black": {
     "disp": true,
     "nome": "TAKE A PEAK SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
     "disp": true,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
-    "prezzo": 85.0,
-    "saldo": true,
+    "prezzo": 95.0,
+    "saldo": false,
     "tipo": "Zip Hoodies"
    },
    "tartan-distress-sweatpants-black": {
     "disp": true,
     "nome": "TARTAN DISTRESS SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "tartan-distress-sweatpants-camo": {
     "disp": true,
     "nome": "TARTAN DISTRESS SWEATPANTS CAMO",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "tee-realtree-edge": {
     "disp": false,
     "nome": "TEE REALTREE EDGE",
-    "prezzo": 45.37,
+    "prezzo": 49.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "thermal-longsleeve-tee-black": {
     "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "thermal-longsleeve-tee-cheetah-print": {
     "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE CHEETAH PRINT",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "thunder-pants-khaki-green": {
     "disp": false,
     "nome": "THUNDER PANTS KHAKI GREEN",
-    "prezzo": 79.65,
+    "prezzo": 89.0,
     "saldo": false,
     "tipo": "Pantalones"
    },
    "toxic-hoodie-black": {
     "disp": true,
     "nome": "TOXIC HOODIE BLACK",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
     "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "urban-legacy-tee-purple": {
     "disp": false,
     "nome": "URBAN LEGACY TEE PURPLE",
-    "prezzo": 45.37,
+    "prezzo": 49.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "varsity-belt-brown-mix": {
     "disp": true,
     "nome": "VARSITY LEATHER BELT BROWN MIX",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 65.0,
+    "saldo": false,
     "tipo": "Cinturones"
    },
    "vera-loose-pants-light-blue": {
     "disp": true,
     "nome": "VERA LOOSE PANTS LIGHT BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
     "disp": false,
     "nome": "VERA LOOSE PANTS MID BLUE",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones woman"
    },
    "vertical-hoodie-camo": {
     "disp": false,
     "nome": "VERTICAL HOODIE CAMO",
-    "prezzo": 49.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "vertical-hoodie-heather-grey": {
     "disp": true,
     "nome": "VERTICAL HOODIE HEATHER GREY",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "vertical-sweatpants-black": {
     "disp": true,
     "nome": "VERTICAL SWEATPANTS BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "vertical-sweatpants-heather-grey": {
     "disp": true,
     "nome": "VERTICAL SWEATPANTS HEATHER GREY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Sweatpants"
    },
    "walk-on-double-longsleeve-heather-grey": {
@@ -10010,113 +10033,113 @@
    "wave-beanie-black": {
     "disp": true,
     "nome": "WAVE BEANIE BLACK",
-    "prezzo": 29.0,
-    "saldo": true,
+    "prezzo": 35.0,
+    "saldo": false,
     "tipo": "Beanie"
    },
    "waxed-v2-pants-man-denim": {
     "disp": false,
     "nome": "WAXED V2 PANTS MAN DENIM",
-    "prezzo": 89.0,
-    "saldo": true,
+    "prezzo": 99.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "who-the-f-crewneck-black": {
     "disp": true,
     "nome": "WHO THE F**** CREWNECK BLACK",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
     "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    },
    "wild-leopard-hoodie-black": {
     "disp": true,
     "nome": "WILD LEOPARD HOODIE BLACK",
-    "prezzo": 89.0,
-    "saldo": true,
+    "prezzo": 99.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "wildcat-bootcut-woman-black-and-brown": {
     "disp": true,
     "nome": "WILDCAT BOOTCUT WOMAN BLACK AND BROWN",
-    "prezzo": 79.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones woman"
    },
    "windsor-longsleeve-polo-black-and-green": {
     "disp": true,
     "nome": "WINDSOR LONGSLEEVE POLO BLACK AND GREEN",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Polo manga larga"
    },
    "windsor-longsleeve-polo-navy": {
     "disp": true,
     "nome": "WINDSOR LONGSLEEVE POLO NAVY",
-    "prezzo": 69.0,
-    "saldo": true,
+    "prezzo": 79.0,
+    "saldo": false,
     "tipo": "Polo manga larga"
    },
    "wnba-keychain": {
     "disp": true,
     "nome": "WNBA KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "world-longsleeve-black": {
     "disp": true,
     "nome": "WORLD LONGSLEEVE BLACK",
-    "prezzo": 55.0,
-    "saldo": true,
+    "prezzo": 59.0,
+    "saldo": false,
     "tipo": "Camisetas manga larga"
    },
    "world-stars-socks-white": {
     "disp": true,
     "nome": "WORLD STARS SOCKS WHITE",
-    "prezzo": 6.0,
-    "saldo": true,
+    "prezzo": 9.0,
+    "saldo": false,
     "tipo": "Socks"
    },
    "worldwide-stars-tee-black": {
     "disp": true,
     "nome": "WORLDWIDE STARS TEE BLACK",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "worldwide-stars-tee-off-white": {
     "disp": true,
     "nome": "WORLDWIDE STARS TEE OFF WHITE",
-    "prezzo": 45.0,
-    "saldo": true,
+    "prezzo": 49.0,
+    "saldo": false,
     "tipo": "Camisetas manga corta"
    },
    "x-kevil-keychain": {
     "disp": true,
     "nome": "X-KEVIL KEYCHAIN",
-    "prezzo": 11.0,
-    "saldo": true,
+    "prezzo": 15.0,
+    "saldo": false,
     "tipo": "Keychain"
    },
    "xoxo-underpants-blue-and-pink": {
     "disp": true,
     "nome": "XOXO UNDERPANTS BLUE AND PINK",
-    "prezzo": 35.0,
-    "saldo": true,
+    "prezzo": 39.0,
+    "saldo": false,
     "tipo": "Underwear"
    },
    "zip-camo-pants-v2": {
     "disp": true,
     "nome": "ZIP CAMO PANTS V2",
-    "prezzo": 49.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Pantalones"
    }
   },
@@ -26070,10 +26093,10 @@
  "quota_saldi": {
   "https://5mc2.com": 263,
   "https://8rb4.com": 22,
-  "https://coldcultureworldwide.com": 232,
+  "https://coldcultureworldwide.com": 0,
   "https://emestudios.com/it/it": 0,
   "https://nude-project.com": 0,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 08:52:55"
+ "ultimo_controllo": "2026-12-01 09:03:47"
 }
