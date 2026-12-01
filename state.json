@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 55,
-  "https://5mc2.com/products/fluffy-cardigan": 55,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 55,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 55,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 55,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 55,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 55,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 55
+  "https://5mc2.com": 56,
+  "https://5mc2.com/products/fluffy-cardigan": 56,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 56,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 56,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 56,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 56,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 56,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 56
  },
  "marche": {
   "https://5mc2.com": {
@@ -5518,14 +5518,14 @@
    "alcalde-blue-black-fw26": {
     "disp": true,
     "nome": "Alcalde Tailoring Pants Navy",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "alcalde-grey-pinstripe-fw26": {
     "disp": true,
     "nome": "Alcalde Tailoring Pants Ash",
-    "prezzo": 94.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "alek-playboy-set": {
     "disp": true,
@@ -5548,14 +5548,14 @@
    "alpaca-knit-grey-1": {
     "disp": true,
     "nome": "Alpaca Knit Sweater Grey",
-    "prezzo": 104.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "alpaca-knit-light-yellow": {
     "disp": false,
     "nome": "Alpaca Knit Sweater Yellow",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "alpachino-zip-hood-blue": {
     "disp": true,
@@ -5620,8 +5620,8 @@
    "argentino-half-zip-1": {
     "disp": true,
     "nome": "Juliet Quarter-Zip Knit Sweater",
-    "prezzo": 104.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "argentino-socks-blue": {
     "disp": true,
@@ -5716,8 +5716,8 @@
    "basic-straight-jeans-washed-brown": {
     "disp": true,
     "nome": "Basic Straight Jeans Washed Brown",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "basic-tank-top-pack-2235-black-and-white": {
     "disp": false,
@@ -5788,8 +5788,8 @@
    "beast-quarter-zip-ash": {
     "disp": false,
     "nome": "Beast Quarter-Zip Knit Ash",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "beast-zip-up-hoodie-ivory": {
     "disp": true,
@@ -5854,8 +5854,8 @@
    "big-heavy-collar-red": {
     "disp": false,
     "nome": "Gunner Knit Sweater",
-    "prezzo": 104.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "biggo-green": {
     "disp": false,
@@ -6004,14 +6004,14 @@
    "caixota-half-zip-burgundy": {
     "disp": false,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Ivory",
-    "prezzo": 109.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "caixota-half-zip-navy": {
     "disp": false,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Navy",
-    "prezzo": 109.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "camaro-tee-red": {
     "disp": true,
@@ -6100,8 +6100,8 @@
    "cerise-pants": {
     "disp": false,
     "nome": "Camden Barrel Jeans",
-    "prezzo": 114.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "cerise-top-marshmallow": {
     "disp": false,
@@ -6154,8 +6154,8 @@
    "cheesecake-cap-brown": {
     "disp": true,
     "nome": "CHEESECAKE CAP BROWN",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "cherina-body-black": {
     "disp": true,
@@ -6586,14 +6586,14 @@
    "federico-wool-full-zip-blue-black": {
     "disp": false,
     "nome": "Wembley Wool Jacket Navy",
-    "prezzo": 139.0,
-    "saldo": true
+    "prezzo": 199.0,
+    "saldo": false
    },
    "federico-wool-full-zip-grey": {
     "disp": false,
     "nome": "Wembley Wool Jacket Grey",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 199.0,
+    "saldo": false
    },
    "felipa-jacket": {
     "disp": false,
@@ -6652,8 +6652,8 @@
    "flavio-bootcut": {
     "disp": true,
     "nome": "Chelsea Bootcut Jeans",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "flor-shirt-vainilla": {
     "disp": true,
@@ -6904,8 +6904,8 @@
    "hedonism-tee-marshmallow": {
     "disp": false,
     "nome": "Sinners Tee",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "henry-henley-crewneck-grey": {
     "disp": true,
@@ -7066,8 +7066,8 @@
    "jungla-tee-white": {
     "disp": false,
     "nome": "Offline Tee Off-White",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "kaia-playboy-zipper-black": {
     "disp": false,
@@ -7162,8 +7162,8 @@
    "la-posada-tee": {
     "disp": false,
     "nome": "La Posada Tee",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "labrador-knit-blue": {
     "disp": true,
@@ -7234,8 +7234,8 @@
    "le-marais-brown-chocolate": {
     "disp": false,
     "nome": "Le Marais Knit Sweater Brown",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "le-marais-knit-green": {
     "disp": false,
@@ -7306,8 +7306,8 @@
    "lobster-tee-marshmallow": {
     "disp": false,
     "nome": "Lobster Tee Marshmallow",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "loisaida-tie": {
     "disp": true,
@@ -7576,20 +7576,20 @@
    "louvre-black-tailoring-pant": {
     "disp": true,
     "nome": "Louvre Tailoring Pants Black",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "louvre-grey-tailoring-pant": {
     "disp": false,
     "nome": "Louvre Tailoring Pants Brown",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "louvre-knit": {
     "disp": false,
     "nome": "Abbey Knit Sweater",
-    "prezzo": 94.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "love-wins-brown": {
     "disp": false,
@@ -7624,20 +7624,20 @@
    "macarroni-knit-polo-green": {
     "disp": false,
     "nome": "Candem Knit Sweater Green",
-    "prezzo": 109.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "macro-dakota-puffer-black": {
     "disp": false,
     "nome": "OG Puffer Jacket Black",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 229.0,
+    "saldo": false
    },
    "macro-dakota-puffer-green": {
     "disp": true,
     "nome": "OG Puffer Jacket Green",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 229.0,
+    "saldo": false
    },
    "madison-flannel-pants": {
     "disp": true,
@@ -7666,20 +7666,20 @@
    "manrique-zipper-brown-chocolate": {
     "disp": false,
     "nome": "Voyage Knit Zip-Up Cardigan Brown",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "manrique-zipper-green-bottle": {
     "disp": false,
     "nome": "Voyage Knit Zip-Up Cardigan Green",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "mansion-tour-key-tee-blue": {
     "disp": true,
     "nome": "Mansion Key Tee Navy",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "marble-hoodie-navy": {
     "disp": true,
@@ -7816,8 +7816,8 @@
    "montmare-knit-pink": {
     "disp": true,
     "nome": "Flamingo Knit Sweater",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "mosaic-cherry-hoodie": {
     "disp": false,
@@ -8062,14 +8062,14 @@
    "paradiso-tee-ash": {
     "disp": false,
     "nome": "Halftime Tee Ash",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "paradiso-tee-white": {
     "disp": false,
     "nome": "Halftime Tee White",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "parchis-pants": {
     "disp": true,
@@ -8284,14 +8284,14 @@
    "rachola-tee-ash": {
     "disp": true,
     "nome": "Hedonism Tee Ash",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "rachola-tee-white": {
     "disp": true,
     "nome": "Hedonism Tee White",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "rallitas-longlseeve-brown": {
     "disp": false,
@@ -8320,8 +8320,8 @@
    "reiki-tee-ash": {
     "disp": false,
     "nome": "Riccie Tee Black",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "reisi-bra-black": {
     "disp": true,
@@ -8368,8 +8368,8 @@
    "romantic-double-face-jk-beige-houndstooth": {
     "disp": false,
     "nome": "Fleetwood Double Face Jacket",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 199.0,
+    "saldo": false
    },
    "romantica-shirt-pink": {
     "disp": true,
@@ -8428,8 +8428,8 @@
    "salina-necklace-blue": {
     "disp": true,
     "nome": "Famara Necklace Blue",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "sandia-capri-pants": {
     "disp": true,
@@ -8860,14 +8860,14 @@
    "tribeca-puffer-jacket": {
     "disp": true,
     "nome": "Tribeca Puffer Jacket",
-    "prezzo": 134.0,
-    "saldo": true
+    "prezzo": 169.0,
+    "saldo": false
    },
    "tribeca-tracksuit-pants": {
     "disp": true,
     "nome": "Tribeca Tracksuit Pants",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "trip-crewneck-marshmallow": {
     "disp": false,
@@ -9094,8 +9094,8 @@
    "windbreaker-dakota-brown": {
     "disp": false,
     "nome": "Windbreaker Jacket Brown",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 179.0,
+    "saldo": false
    },
    "winnie-hood-marshmallow": {
     "disp": false,
@@ -9112,8 +9112,8 @@
    "woman-badepa-black-ss26": {
     "disp": true,
     "nome": "Basic Straight Jeans Black",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "woman-badepa-blue": {
     "disp": false,
@@ -18976,8 +18976,8 @@
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 0,
-  "https://nude-project.com": 116,
+  "https://nude-project.com": 75,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 07:52:30"
+ "ultimo_controllo": "2026-12-01 07:59:16"
 }
