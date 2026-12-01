@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 56,
-  "https://5mc2.com/products/fluffy-cardigan": 56,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 56,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 56,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 56,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 56,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 56,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 56
+  "https://5mc2.com": 57,
+  "https://5mc2.com/products/fluffy-cardigan": 57,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 57,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 57,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 57,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 57,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 57,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 57
  },
  "marche": {
   "https://5mc2.com": {
@@ -5452,8 +5452,8 @@
    "2x-boxers-poetry": {
     "disp": false,
     "nome": "Poetry Boxers 2xPack",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 39.0,
+    "saldo": false
    },
    "2x-boxers-vacances": {
     "disp": false,
@@ -5800,8 +5800,8 @@
    "beast-zip-up-hoodie-navy-camo": {
     "disp": false,
     "nome": "Beast Zip-Up Hoodie Navy Camo",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zipper-black-fw25": {
     "disp": false,
@@ -5902,20 +5902,20 @@
    "bomi-cap-navy": {
     "disp": true,
     "nome": "Script Embroided Cap",
-    "prezzo": 34.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "bong-halfzip-chocolate": {
     "disp": true,
     "nome": "Daegu Quarter-Zip Brown",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "bong-halfzip-khaki": {
     "disp": true,
     "nome": "Daegu Quarter-Zip Baby Blue",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "boob-zipper": {
     "disp": false,
@@ -6046,8 +6046,8 @@
    "canvas-np-cap-check": {
     "disp": false,
     "nome": "Canvas Cap Brown",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "capicci-blue-ss26": {
     "disp": true,
@@ -6142,14 +6142,14 @@
    "cheescake-mug": {
     "disp": true,
     "nome": "CHEESCAKE MUG",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 29.0,
+    "saldo": false
    },
    "cheescake-thermo-bottle": {
     "disp": true,
     "nome": "CHEESCAKE THERMO BOTTLE",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 29.0,
+    "saldo": false
    },
    "cheesecake-cap-brown": {
     "disp": true,
@@ -6244,8 +6244,8 @@
    "combo-hoodie": {
     "disp": false,
     "nome": "Art & Business Hoodie",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "conejon-tee-chocolate": {
     "disp": false,
@@ -6394,8 +6394,8 @@
    "cutie-cap": {
     "disp": true,
     "nome": "Bear Cap",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "cutie-heart-half-zip": {
     "disp": false,
@@ -6874,8 +6874,8 @@
    "hanbok-cap": {
     "disp": true,
     "nome": "The Director Cap Navy",
-    "prezzo": 34.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "happy-cult-zipper-navy": {
     "disp": false,
@@ -7018,20 +7018,20 @@
    "jaquelito-bag": {
     "disp": true,
     "nome": "Junior Bag",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "jinju-hoodie-green": {
     "disp": false,
     "nome": "Jinju Hoodie Green",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "jinju-hoodie-navy": {
     "disp": false,
     "nome": "Jinju Hoodie Navy",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "jones-shirt": {
     "disp": true,
@@ -7126,8 +7126,8 @@
    "kim-zipper": {
     "disp": false,
     "nome": "Kim Zip-Up Hoodie",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "kimchi-mansion-shirt-baby-blue": {
     "disp": true,
@@ -7762,8 +7762,8 @@
    "miso-condom-beanie-navy": {
     "disp": false,
     "nome": "Miso Condom Beanie Blue",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "miu-miu-tank-top-beige": {
     "disp": true,
@@ -7948,8 +7948,8 @@
    "old-baggy-jeans-rust-wash": {
     "disp": true,
     "nome": "Old Baggy Jeans Rust Wash",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "olivetti-tee-white": {
     "disp": false,
@@ -8440,8 +8440,8 @@
    "sarang-cap": {
     "disp": true,
     "nome": "Sarang Cap",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 45.0,
+    "saldo": false
    },
    "schiffer-playboy-pant": {
     "disp": true,
@@ -8560,8 +8560,8 @@
    "skyline-quarter-zip": {
     "disp": true,
     "nome": "Skyline Quarter-Zip",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 129.0,
+    "saldo": false
    },
    "snauzer-skirt": {
     "disp": true,
@@ -8764,8 +8764,8 @@
    "teddy-hoodie-black": {
     "disp": false,
     "nome": "Winner Hoodie Black",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "teddy-hoodie-navy": {
     "disp": true,
@@ -9082,8 +9082,8 @@
    "westside-hoodie": {
     "disp": true,
     "nome": "Westside Hoodie",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "williams-rib-tee": {
     "disp": false,
@@ -18976,8 +18976,8 @@
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 0,
-  "https://nude-project.com": 75,
+  "https://nude-project.com": 54,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 07:59:16"
+ "ultimo_controllo": "2026-12-01 08:02:56"
 }
