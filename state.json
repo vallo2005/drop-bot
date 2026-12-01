@@ -77,16 +77,10 @@
   }
  },
  "chat_id": "6627528923",
- "errori": {
-  "https://5mc2.com": 59,
-  "https://5mc2.com/products/fluffy-cardigan": 59,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 59,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 59,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 59,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 59,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 59,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 59
+ "chiusi": {
+  "https://5mc2.com": "2026-12-01 08:31"
  },
+ "errori": {},
  "marche": {
   "asos:7617": {
    "10076001": {
@@ -26065,5 +26059,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 08:22:49"
+ "ultimo_controllo": "2026-12-01 08:33:00"
 }
