@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 57,
-  "https://5mc2.com/products/fluffy-cardigan": 57,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 57,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 57,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 57,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 57,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 57,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 57
+  "https://5mc2.com": 58,
+  "https://5mc2.com/products/fluffy-cardigan": 58,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 58,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 58,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 58,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 58,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 58,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 58
  },
  "marche": {
   "https://5mc2.com": {
@@ -5446,8 +5446,8 @@
    "2x-boxers-monsieur": {
     "disp": false,
     "nome": "Monsieur Boxers 2x Pack",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 39.0,
+    "saldo": false
    },
    "2x-boxers-poetry": {
     "disp": false,
@@ -5458,32 +5458,32 @@
    "2x-boxers-vacances": {
     "disp": false,
     "nome": "Hotel Boxers 2x Pack",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 39.0,
+    "saldo": false
    },
    "2x-earth-socks": {
     "disp": true,
     "nome": "Logo Socks 2xPack",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 32.0,
+    "saldo": false
    },
    "2x-garden-socks": {
     "disp": true,
     "nome": "Blur Socks 2x Pack",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 32.0,
+    "saldo": false
    },
    "2x-nightmare-socks": {
     "disp": true,
     "nome": "Melange Socks 2xPack",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 32.0,
+    "saldo": false
    },
    "2x-shield-socks": {
     "disp": true,
     "nome": "Shield Socks 2x Pack",
-    "prezzo": 24.0,
-    "saldo": true
+    "prezzo": 32.0,
+    "saldo": false
    },
    "7line-earflap-cap": {
     "disp": true,
@@ -5590,8 +5590,8 @@
    "amor-hoodie": {
     "disp": false,
     "nome": "Amor Hoodie",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "amor-tee": {
     "disp": true,
@@ -5602,8 +5602,8 @@
    "antillas-lonsgleeve-blue": {
     "disp": false,
     "nome": "Sport Long-Sleeve Tee Navy",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 59.0,
+    "saldo": false
    },
    "aprilia-tee": {
     "disp": true,
@@ -5734,8 +5734,8 @@
    "basic-tee-fw26-white": {
     "disp": true,
     "nome": "Essential Tee White",
-    "prezzo": 29.0,
-    "saldo": true
+    "prezzo": 39.0,
+    "saldo": false
    },
    "basset-body-l-s-2-black": {
     "disp": true,
@@ -5752,8 +5752,8 @@
    "bay-boxy-shirt": {
     "disp": true,
     "nome": "Bay Boxy Shirt",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "beagel-body-s-s-black": {
     "disp": true,
@@ -5794,8 +5794,8 @@
    "beast-zip-up-hoodie-ivory": {
     "disp": true,
     "nome": "Beast Zip-Up Hoodie Ivory",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zip-up-hoodie-navy-camo": {
     "disp": false,
@@ -5812,14 +5812,14 @@
    "beast-zipper-fw26-khaki": {
     "disp": true,
     "nome": "Beast Zip-Up Hoodie Khaki",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zipper-fw26-navy": {
     "disp": true,
     "nome": "Beast Zip-Up Hoodie Navy",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zipper-grey-melange-fw25": {
     "disp": false,
@@ -5830,8 +5830,8 @@
    "beast-zipper-new-color-artworks": {
     "disp": true,
     "nome": "Beast Zip-Up Hoodie Black",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "bee-socks-2x-pack": {
     "disp": true,
@@ -6022,8 +6022,8 @@
    "camisa-basiki": {
     "disp": true,
     "nome": "Cheers Shirt",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "candem-knit-sweater-brown": {
     "disp": false,
@@ -6298,20 +6298,20 @@
    "cosmopolitan-hoodie-grey": {
     "disp": true,
     "nome": "Manhattan Hoodie Grey",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "cosmopolitan-hoodie-kahki": {
     "disp": true,
     "nome": "Manhattan Hoodie Khaki",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "court-tee-ash": {
     "disp": true,
     "nome": "Court Tee Ash",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "croco-aop-hoodie": {
     "disp": false,
@@ -6442,8 +6442,8 @@
    "double-sleeve-popelin-shirt": {
     "disp": false,
     "nome": "Art & Business Shirt",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "double-sleeve-shirt": {
     "disp": false,
@@ -6466,8 +6466,8 @@
    "downtown-hoodie-pale-yellow": {
     "disp": true,
     "nome": "Downtown Hoodie Pale Yellow",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "dressed-to-kill-ss26-red": {
     "disp": false,
@@ -6484,14 +6484,14 @@
    "eastside-hoodie-brown": {
     "disp": true,
     "nome": "Eastside Hoodie Brown",
-    "prezzo": 59.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "eastside-hoodie-grey": {
     "disp": true,
     "nome": "Eastside Hoodie Grey",
-    "prezzo": 59.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "emilio-trucksuit-pant": {
     "disp": true,
@@ -6508,20 +6508,20 @@
    "empire-leather-bag-brown": {
     "disp": true,
     "nome": "Empire Leather Bag Brown",
-    "prezzo": 139.0,
-    "saldo": true
+    "prezzo": 149.0,
+    "saldo": false
    },
    "empire-leather-bag-grey": {
     "disp": true,
     "nome": "Empire Leather Bag Grey",
-    "prezzo": 139.0,
-    "saldo": true
+    "prezzo": 149.0,
+    "saldo": false
    },
    "enrolladita-sweatshirt": {
     "disp": false,
     "nome": "Afterwork Sweater",
-    "prezzo": 59.0,
-    "saldo": true
+    "prezzo": 79.0,
+    "saldo": false
    },
    "essential-crewneck-black": {
     "disp": false,
@@ -6598,8 +6598,8 @@
    "felipa-jacket": {
     "disp": false,
     "nome": "Victoria Jacket",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 179.0,
+    "saldo": false
    },
    "fer-polo-rugby": {
     "disp": true,
@@ -6670,20 +6670,20 @@
    "fondant-knit": {
     "disp": true,
     "nome": "Highbury Knit Sweater",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "formentera-pant-chambray-denim": {
     "disp": true,
     "nome": "Formentera Pants Navy",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "formentera-pant-dobby-green": {
     "disp": false,
     "nome": "Formentera Pants Brown",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "frase-tee-color-2": {
     "disp": false,
@@ -6808,8 +6808,8 @@
    "grand-fullzip-navy": {
     "disp": false,
     "nome": "Hammers Zip-Up Navy",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "grandanes": {
     "disp": false,
@@ -6868,8 +6868,8 @@
    "hambok-skirt": {
     "disp": true,
     "nome": "Coffee Run Skirt",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "hanbok-cap": {
     "disp": true,
@@ -6952,8 +6952,8 @@
    "iconic-logo-leather-jacket-green": {
     "disp": true,
     "nome": "Iconic Logo Leather Jacket Green",
-    "prezzo": 349.0,
-    "saldo": true
+    "prezzo": 389.0,
+    "saldo": false
    },
    "iga-short": {
     "disp": true,
@@ -6964,8 +6964,8 @@
    "ile-flottante-navy": {
     "disp": true,
     "nome": "Soho Knit Sweater",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "illegal-denim-jeans-ash": {
     "disp": true,
@@ -6994,8 +6994,8 @@
    "isla-shirt-green-stripes": {
     "disp": false,
     "nome": "Isla Shirt Green",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "isla-shirt-navy-stripes": {
     "disp": false,
@@ -7036,8 +7036,8 @@
    "jones-shirt": {
     "disp": true,
     "nome": "Jones Shirt",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "julieta-tee": {
     "disp": true,
@@ -7102,14 +7102,14 @@
    "keopi-brown-pant": {
     "disp": true,
     "nome": "Camden Jeans Brown",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "keopi-pant": {
     "disp": true,
     "nome": "Camden Jeans Roses",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "kerber": {
     "disp": true,
@@ -7232,7 +7232,7 @@
     "saldo": false
    },
    "le-marais-brown-chocolate": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Brown",
     "prezzo": 109.0,
     "saldo": false
@@ -7318,8 +7318,8 @@
    "lomana-tee-beige": {
     "disp": true,
     "nome": "Blur Long-Sleeve Tee",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 59.0,
+    "saldo": false
    },
    "look_ecom_makeamor_01": {
     "disp": false,
@@ -7594,14 +7594,14 @@
    "love-wins-brown": {
     "disp": false,
     "nome": "Love Wins Tee Brown",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "love-wins-pristine": {
     "disp": false,
     "nome": "Love Wins Tee Ivory",
-    "prezzo": 34.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "lovers-shirt-black": {
     "disp": true,
@@ -7744,8 +7744,8 @@
    "minetta-boucle-bomber-jacket": {
     "disp": true,
     "nome": "Minetta Boucle Bomber Jacket",
-    "prezzo": 159.0,
-    "saldo": true
+    "prezzo": 199.0,
+    "saldo": false
    },
    "mirror-zipper-black": {
     "disp": false,
@@ -7882,8 +7882,8 @@
    "noho-zip-up-hoodie": {
     "disp": true,
     "nome": "NoHo Zip-Up Hoodie",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "np-11-black": {
     "disp": false,
@@ -7936,8 +7936,8 @@
    "og-puffer-jacket-brown": {
     "disp": true,
     "nome": "OG Puffer Jacket Brown",
-    "prezzo": 204.0,
-    "saldo": true
+    "prezzo": 229.0,
+    "saldo": false
    },
    "old-baggy-denim-pant-color-1-fw24": {
     "disp": true,
@@ -8296,14 +8296,14 @@
    "rallitas-longlseeve-brown": {
     "disp": false,
     "nome": "Sailor Long-Sleeve Tee Brown",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 59.0,
+    "saldo": false
    },
    "rallitas-longlseeve-pink": {
     "disp": false,
     "nome": "Sailor Long-Sleeve Tee Pink",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 59.0,
+    "saldo": false
    },
    "rari-knit-polo-brown": {
     "disp": true,
@@ -8362,8 +8362,8 @@
    "rococo-beige": {
     "disp": true,
     "nome": "Winehouse Tee",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "romantic-double-face-jk-beige-houndstooth": {
     "disp": false,
@@ -8572,8 +8572,8 @@
    "snop-dog-pristine": {
     "disp": false,
     "nome": "Dogg Tee",
-    "prezzo": 39.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "soho-cap": {
     "disp": true,
@@ -8584,8 +8584,8 @@
    "soho-half-zip-green": {
     "disp": true,
     "nome": "Soho Quarter-Zip Knit Sweater",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 119.0,
+    "saldo": false
    },
    "soho-tee-black": {
     "disp": false,
@@ -8698,8 +8698,8 @@
    "sweatpant-tayloring": {
     "disp": true,
     "nome": "Afterwork Pants",
-    "prezzo": 59.0,
-    "saldo": true
+    "prezzo": 79.0,
+    "saldo": false
    },
    "sweet-dream-knit-shirt": {
     "disp": true,
@@ -8728,26 +8728,26 @@
    "tartine-cardigan-beige": {
     "disp": true,
     "nome": "Notting Hill Knit Cardigan Ivory",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "tartine-cardigan-pink": {
     "disp": true,
     "nome": "Notting Hill Knit Cardigan Pink",
-    "prezzo": 84.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "tartine-culotte-beige": {
     "disp": true,
     "nome": "Notting Hill Knit Culotte Ivory",
-    "prezzo": 54.0,
-    "saldo": true
+    "prezzo": 69.0,
+    "saldo": false
    },
    "tartine-culotte-pink": {
     "disp": true,
     "nome": "Notting Hill Knit Culotte Pink",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 69.0,
+    "saldo": false
    },
    "taylor-knit-cable-blue": {
     "disp": true,
@@ -8986,8 +8986,8 @@
    "uptown-hoodie": {
     "disp": true,
     "nome": "Uptown Hoodie",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "vakulenko-tee": {
     "disp": true,
@@ -18976,8 +18976,8 @@
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 0,
-  "https://nude-project.com": 54,
+  "https://nude-project.com": 0,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 08:02:56"
+ "ultimo_controllo": "2026-12-01 08:12:31"
 }
