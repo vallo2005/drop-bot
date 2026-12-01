@@ -209,11 +209,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "p": 59.99,
@@ -10445,6 +10445,18 @@
     "nome": "Cami White Shirt",
     "prezzo": 66.5,
     "saldo": true
+   },
+   "capri-night-sky-full-zip": {
+    "disp": true,
+    "nome": "Capri Night Sky Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "cotten-lollipop-long-sleeve": {
+    "disp": true,
+    "nome": "Cotten Lollipop Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
    },
    "cotten-pearl-long-sleeve": {
     "disp": true,
@@ -26316,5 +26328,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 11:12:44"
+ "ultimo_controllo": "2026-12-01 11:22:46"
 }
