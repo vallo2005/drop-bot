@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 53,
-  "https://5mc2.com/products/fluffy-cardigan": 53,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 53,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 53,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 53,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 53,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 53,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 53
+  "https://5mc2.com": 54,
+  "https://5mc2.com/products/fluffy-cardigan": 54,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 54,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 54,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 54,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 54,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 54,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 54
  },
  "marche": {
   "https://5mc2.com": {
@@ -5722,8 +5722,8 @@
    "basic-tank-top-pack-2235-black-and-white": {
     "disp": false,
     "nome": "Basic Tank Top Black/White",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "basic-tee-fw26-ash": {
     "disp": false,
@@ -7168,8 +7168,8 @@
    "labrador-knit-blue": {
     "disp": true,
     "nome": "Suave Quarter-Zip Knit Blue",
-    "prezzo": 49.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "lace-football-short-blue": {
     "disp": true,
@@ -7240,8 +7240,8 @@
    "le-marais-knit-green": {
     "disp": false,
     "nome": "Le Marais Knit Sweater Green",
-    "prezzo": 99.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "lebrel-legging-black": {
     "disp": true,
@@ -7726,8 +7726,8 @@
    "mi-amor-tee-white": {
     "disp": false,
     "nome": "Mi Amor Tee White",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "micro-embroidery-shirt": {
     "disp": false,
@@ -8338,8 +8338,8 @@
    "rider-iconic-ultralight-jacket-navy": {
     "disp": false,
     "nome": "Iconic Puffer Jacket Navy",
-    "prezzo": 109.0,
-    "saldo": true
+    "prezzo": 179.0,
+    "saldo": false
    },
    "ringy-tee": {
     "disp": true,
@@ -18976,8 +18976,8 @@
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 0,
-  "https://nude-project.com": 149,
+  "https://nude-project.com": 144,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 07:32:45"
+ "ultimo_controllo": "2026-12-01 07:42:29"
 }
