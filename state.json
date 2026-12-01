@@ -78,14 +78,14 @@
  },
  "chat_id": "6627528923",
  "errori": {
-  "https://5mc2.com": 54,
-  "https://5mc2.com/products/fluffy-cardigan": 54,
-  "https://5mc2.com/products/fluffy-cardigan-alpaca": 54,
-  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 54,
-  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 54,
-  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 54,
-  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 54,
-  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 54
+  "https://5mc2.com": 55,
+  "https://5mc2.com/products/fluffy-cardigan": 55,
+  "https://5mc2.com/products/fluffy-cardigan-alpaca": 55,
+  "https://5mc2.com/products/fluffy-cardigan-baby-blue": 55,
+  "https://5mc2.com/products/fluffy-cardigan-baby-pink": 55,
+  "https://5mc2.com/products/fluffy-cardigan-bordeaux": 55,
+  "https://5mc2.com/products/fluffy-cardigan-mocha-brown": 55,
+  "https://5mc2.com/products/fluffy-cardigan-pitch-black": 55
  },
  "marche": {
   "https://5mc2.com": {
@@ -5644,8 +5644,8 @@
    "badepa-basic-jeans-light-blue-ss26": {
     "disp": true,
     "nome": "Basic Straight Jeans Light Wash",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "badepa-demon-laser": {
     "disp": true,
@@ -5680,8 +5680,8 @@
    "barrel-jeans-special-wash": {
     "disp": true,
     "nome": "Barrel Jeans Dirty Stone Wash",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "basic-cherry-halfzip-grey": {
     "disp": false,
@@ -5806,8 +5806,8 @@
    "beast-zipper-black-fw25": {
     "disp": false,
     "nome": "Beast Zip-up Hoodie Black",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zipper-fw26-khaki": {
     "disp": true,
@@ -5824,8 +5824,8 @@
    "beast-zipper-grey-melange-fw25": {
     "disp": false,
     "nome": "Beast Zip-up Hoodie Grey Melange",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "beast-zipper-new-color-artworks": {
     "disp": true,
@@ -5884,8 +5884,8 @@
    "bode-shirt": {
     "disp": true,
     "nome": "Vacation Shirt",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "bodegon-tee-white": {
     "disp": false,
@@ -5926,8 +5926,8 @@
    "bora-bora-pants-summer": {
     "disp": true,
     "nome": "Komodo Pants",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "boss-shirt": {
     "disp": true,
@@ -6202,8 +6202,8 @@
    "chino-short-tailoring-navy": {
     "disp": true,
     "nome": "Pleated Chino Shorts Navy",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "chuche-burgundy": {
     "disp": true,
@@ -6658,8 +6658,8 @@
    "flor-shirt-vainilla": {
     "disp": true,
     "nome": "Mallorca Shirt Ivory",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "floral-stripes-shirt": {
     "disp": false,
@@ -6988,8 +6988,8 @@
    "isla-shirt-aqua-green": {
     "disp": false,
     "nome": "Menorca Shirt Green",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "isla-shirt-green-stripes": {
     "disp": false,
@@ -7000,14 +7000,14 @@
    "isla-shirt-navy-stripes": {
     "disp": false,
     "nome": "Menorca Shirt Baby Blue",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "isla-shirt-pink": {
     "disp": false,
     "nome": "Menorca Shirt Pink",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "jadore-belt-brown": {
     "disp": false,
@@ -7132,14 +7132,14 @@
    "kimchi-mansion-shirt-baby-blue": {
     "disp": true,
     "nome": "Kimchi Shirt Baby Blue",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "kimchi-mansion-shirt-off-white": {
     "disp": false,
     "nome": "Kimchi Shirt Off-White",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "knit-polo-vizcaya-football-color-1": {
     "disp": false,
@@ -7282,14 +7282,14 @@
    "linen-pant-black": {
     "disp": true,
     "nome": "Kimchi Linen Pants Black",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "linen-pant-white": {
     "disp": true,
     "nome": "Kimchi Linen Pants White",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "lise-top": {
     "disp": true,
@@ -7564,14 +7564,14 @@
    "loose-open-structure-crewneck": {
     "disp": false,
     "nome": "Es Vedra Knit Sweater Blue",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "loto-light-slim-l-s": {
     "disp": true,
     "nome": "Coco Knit Sweater",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "louvre-black-tailoring-pant": {
     "disp": true,
@@ -7900,8 +7900,8 @@
    "nps-court-tee-brown": {
     "disp": false,
     "nome": "Court Tee Brown",
-    "prezzo": 44.0,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "nude-tour-hood-fw25-black": {
     "disp": false,
@@ -8116,8 +8116,8 @@
    "perfect-crop-knit-green-2": {
     "disp": false,
     "nome": "Perfect Cropped Knit Sweater Green",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "perfect-crop-knit-off-white": {
     "disp": false,
@@ -8128,14 +8128,14 @@
    "perfect-crop-knit-off-white-1": {
     "disp": false,
     "nome": "Perfect Cropped Knit Sweater Beige",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "perfect-crop-knit-yellow": {
     "disp": false,
     "nome": "Perfect Cropped Knit Sweater Yellow",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "petardo-tee-naval-academy": {
     "disp": false,
@@ -8308,8 +8308,8 @@
    "rari-knit-polo-brown": {
     "disp": true,
     "nome": "Es Vedra Knit Sweater Brown",
-    "prezzo": 69.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "raw-short-stripes": {
     "disp": true,
@@ -8410,8 +8410,8 @@
    "roustic-pant-fabric-blue-stripes": {
     "disp": false,
     "nome": "Formentera Pants Blue",
-    "prezzo": 50.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "roustic-pant-seersucker-marshmellow": {
     "disp": false,
@@ -8524,14 +8524,14 @@
    "short-tailoring-linen-beige": {
     "disp": true,
     "nome": "Kimchi Linen Shorts Beige",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "shrot-tailoring-linen-colour-baby-blue": {
     "disp": true,
     "nome": "Kimchi Linen Shorts Baby Blue",
-    "prezzo": 64.0,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "siberian-brown": {
     "disp": true,
@@ -8722,8 +8722,8 @@
    "tao-polo-longlseeve": {
     "disp": true,
     "nome": "Palawan Knit Polo",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "tartine-cardigan-beige": {
     "disp": true,
@@ -8752,8 +8752,8 @@
    "taylor-knit-cable-blue": {
     "disp": true,
     "nome": "Costa Knit Tee Blue",
-    "prezzo": 79.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "tbloc-fullzip-ash": {
     "disp": false,
@@ -9064,8 +9064,8 @@
    "wavy-football-knit": {
     "disp": true,
     "nome": "Crespo Knit Polo",
-    "prezzo": 89.0,
-    "saldo": true
+    "prezzo": 109.0,
+    "saldo": false
    },
    "wdouble-layer-waffle-tee-marshmallow": {
     "disp": false,
@@ -18976,8 +18976,8 @@
   "https://8rb4.com": 22,
   "https://coldcultureworldwide.com": 232,
   "https://emestudios.com/it/it": 0,
-  "https://nude-project.com": 144,
+  "https://nude-project.com": 116,
   "https://scuffers.com": 1635
  },
- "ultimo_controllo": "2026-12-01 07:42:29"
+ "ultimo_controllo": "2026-12-01 07:52:30"
 }
