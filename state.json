@@ -1323,6 +1323,10 @@
     "p": 75.0,
     "s": 0
    },
+   "210685876": {
+    "p": 70.0,
+    "s": 0
+   },
    "210685997": {
     "p": 80.0,
     "s": 0
@@ -1517,6 +1521,10 @@
    },
    "210785079": {
     "p": 52.99,
+    "s": 0
+   },
+   "210800633": {
+    "p": 89.0,
     "s": 0
    },
    "210840172": {
@@ -2263,6 +2271,10 @@
     "p": 37.99,
     "s": 0
    },
+   "211151276": {
+    "p": 37.99,
+    "s": 0
+   },
    "211151283": {
     "p": 37.99,
     "s": 0
@@ -2593,6 +2605,10 @@
    },
    "211310947": {
     "p": 52.99,
+    "s": 0
+   },
+   "211310999": {
+    "p": 46.99,
     "s": 0
    },
    "211311380": {
@@ -3249,6 +3265,10 @@
    },
    "211543203": {
     "p": 36.99,
+    "s": 0
+   },
+   "211543204": {
+    "p": 33.99,
     "s": 0
    },
    "211546215": {
@@ -10382,6 +10402,12 @@
    }
   },
   "https://emestudios.com/it/it": {
+   "adelin-black-oversized-hoodie": {
+    "disp": true,
+    "nome": "Adelin Black Oversized Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "amalfi-grey-bra": {
     "disp": true,
     "nome": "Amalfi Grey Bra",
@@ -10404,6 +10430,12 @@
     "disp": true,
     "nome": "Anny Sugar Tank Top",
     "prezzo": 39.0,
+    "saldo": false
+   },
+   "arco-blue-balloon-denim-pants": {
+    "disp": true,
+    "nome": "Arco Blue Balloon Denim Pants",
+    "prezzo": 99.0,
     "saldo": false
    },
    "arco-grey-balloon-denim-pants": {
@@ -10487,6 +10519,12 @@
    "cross-grey-oversized-hoodie": {
     "disp": true,
     "nome": "Cross Heather Oversized Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "cross-heather-oversized-hoodie": {
+    "disp": true,
+    "nome": "Cross Grey Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -10584,6 +10622,12 @@
     "disp": true,
     "nome": "Helm Off Sand Beanie",
     "prezzo": 49.0,
+    "saldo": false
+   },
+   "irissii-heather-grey-oversized-crewneck": {
+    "disp": true,
+    "nome": "Irissii Heather Grey Oversized Crewneck",
+    "prezzo": 79.0,
     "saldo": false
    },
    "ivy-boxy-shirt": {
@@ -10856,10 +10900,22 @@
     "prezzo": 32.5,
     "saldo": true
    },
+   "thrill-burgundy-long-sleeve": {
+    "disp": true,
+    "nome": "Thrill Burgundy Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "thrill-falcon-zipper-knit": {
     "disp": true,
     "nome": "Thrill Falcon Zipper Knit",
     "prezzo": 105.0,
+    "saldo": false
+   },
+   "thrill-fawn-long-sleeve": {
+    "disp": true,
+    "nome": "Thrill Fawn Long Sleeve",
+    "prezzo": 65.0,
     "saldo": false
    },
    "thrill-lollipop-zipper-knit": {
@@ -10919,6 +10975,12 @@
    "webster-lilac-puffer": {
     "disp": true,
     "nome": "Webster Lilac Puffer",
+    "prezzo": 229.0,
+    "saldo": false
+   },
+   "webster-yellow-puffer": {
+    "disp": true,
+    "nome": "Webster Yellow Puffer",
     "prezzo": 229.0,
     "saldo": false
    }
@@ -21726,7 +21788,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26348,5 +26410,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-01 11:42:45"
+ "ultimo_controllo": "2026-12-01 11:52:41"
 }
