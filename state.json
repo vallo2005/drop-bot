@@ -8209,8 +8209,8 @@
    "8rb4-blonde-knit": {
     "disp": true,
     "nome": "BLONDE KNIT",
-    "prezzo": 58.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "KNITWEAR"
    },
    "8rb4-fire-beanie": {
@@ -8474,8 +8474,8 @@
    "emblem-knit-blue": {
     "disp": true,
     "nome": "EMBLEM KNIT BLUE",
-    "prezzo": 80.0,
-    "saldo": false,
+    "prezzo": 59.0,
+    "saldo": true,
     "tipo": "KNITWEAR"
    },
    "emblem-knit-brown": {
@@ -27024,11 +27024,11 @@
  },
  "quota_saldi": {
   "https://5mc2.com": 263,
-  "https://8rb4.com": 22,
+  "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 0,
   "https://emestudios.com/it/it": 0,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 10:42:44"
+ "ultimo_controllo": "2026-12-02 10:52:49"
 }
