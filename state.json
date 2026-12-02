@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -585,8 +584,8 @@
     "s": 10
    },
    "208948463": {
-    "p": 55.95,
-    "s": 20
+    "p": 69.99,
+    "s": 0
    },
    "208948465": {
     "p": 48.0,
@@ -838,7 +837,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1161,11 +1160,11 @@
     "s": 40
    },
    "210237933": {
-    "p": 22.45,
-    "s": 25
+    "p": 26.95,
+    "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -11276,7 +11275,7 @@
     "saldo": false
    },
    "pompeya-denim-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Pompeya Denim Pants",
     "prezzo": 99.0,
     "saldo": false
@@ -27011,5 +27010,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 09:23:17"
+ "ultimo_controllo": "2026-12-02 09:33:01"
 }
