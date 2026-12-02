@@ -10009,6 +10009,13 @@
     "saldo": false,
     "tipo": "Sweatpants"
    },
+   "loop-chain": {
+    "disp": true,
+    "nome": "LOOP CHAIN",
+    "prezzo": 55.0,
+    "saldo": false,
+    "tipo": "Jewelry"
+   },
    "love-hoodie-black": {
     "disp": true,
     "nome": "LOVE HOODIE BLACK",
@@ -10638,6 +10645,13 @@
     "prezzo": 15.0,
     "saldo": false,
     "tipo": "Keychain"
+   },
+   "stars-necklace": {
+    "disp": true,
+    "nome": "STARS NECKLACE",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Jewelry"
    },
    "stars-sweatpants-black": {
     "disp": true,
@@ -27132,5 +27146,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 13:42:48"
+ "ultimo_controllo": "2026-12-02 13:52:45"
 }
