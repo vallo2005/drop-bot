@@ -580,8 +580,8 @@
     "s": 10
    },
    "208948463": {
-    "p": 69.99,
-    "s": 0
+    "p": 55.95,
+    "s": 20
    },
    "208948465": {
     "p": 48.0,
@@ -833,7 +833,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -999,6 +999,10 @@
     "p": 32.99,
     "s": 0
    },
+   "209606681": {
+    "p": 16.99,
+    "s": 51
+   },
    "209630155": {
     "p": 9.99,
     "s": 76
@@ -1152,11 +1156,11 @@
     "s": 40
    },
    "210237933": {
-    "p": 26.95,
-    "s": 10
+    "p": 22.45,
+    "s": 25
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -8943,14 +8947,14 @@
   },
   "https://coldcultureworldwide.com": {
    "55-drive-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "55 DRIVE HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "55-drive-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "55 DRIVE HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -9208,14 +9212,14 @@
     "tipo": "Polo manga larga"
    },
    "coin-dots-hoodie-heather-grey-black": {
-    "disp": false,
+    "disp": true,
     "nome": "COIN DOTS HOODIE HEATHER GREY & BLACK",
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "coin-dots-hoodie-navy-white": {
-    "disp": false,
+    "disp": true,
     "nome": "COIN DOTS HOODIE NAVY & WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -9845,7 +9849,7 @@
     "tipo": "Keychain"
    },
    "layout-hoodie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "LAYOUT HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -10181,7 +10185,7 @@
     "tipo": "Knitwear"
    },
    "polka-dots-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "POLKA DOTS ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -10503,14 +10507,14 @@
     "tipo": "Hoodies"
    },
    "starlight-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "Sweatpants"
    },
    "starlight-sweatpants-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT SWEATPANTS HEATHER GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -10762,7 +10766,7 @@
     "tipo": "Sweatpants"
    },
    "walk-on-double-longsleeve-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "WALK-ON DOUBLE LONGSLEEVE HEATHER GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -27002,5 +27006,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 08:42:47"
+ "ultimo_controllo": "2026-12-02 08:52:48"
 }
