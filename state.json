@@ -12837,7 +12837,7 @@
     "tipo": "Outerwear"
    },
    "federico-wool-full-zip-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Wembley Wool Jacket Grey",
     "prezzo": 219.0,
     "saldo": false,
@@ -13089,7 +13089,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -13994,7 +13994,7 @@
     "tipo": "Shirts & Polos"
    },
    "macro-dakota-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OG Puffer Jacket Black",
     "prezzo": 249.0,
     "saldo": false,
@@ -14501,7 +14501,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -14703,7 +14703,7 @@
     "tipo": "T-Shirt"
    },
    "rallitas-longlseeve-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "Sailor Long-Sleeve Tee Pink",
     "prezzo": 69.0,
     "saldo": false,
@@ -15557,7 +15557,7 @@
     "saldo": true
    },
    "windbreaker-dakota-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Windbreaker Jacket Brown",
     "prezzo": 199.0,
     "saldo": false,
@@ -27146,5 +27146,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 14:03:21"
+ "ultimo_controllo": "2026-12-02 14:12:53"
 }
