@@ -9047,8 +9047,9 @@
    "55-drive-longsleeve-black": {
     "disp": false,
     "nome": "55 DRIVE LONGSLEEVE BLACK",
-    "prezzo": null,
-    "saldo": false
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "all-star-longsleeve-tee-red": {
     "disp": true,
@@ -16532,7 +16533,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -27146,5 +27147,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 14:52:45"
+ "ultimo_controllo": "2026-12-02 15:03:20"
 }
