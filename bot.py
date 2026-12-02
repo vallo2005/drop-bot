@@ -27,6 +27,9 @@ COOKIE_IT = "localization=IT; cart_currency=EUR"
 
 # ---------------------------------------------------------------- rete
 def get_json(url, tentativi=3):
+    # alcuni negozi (es. Nude Project) ignorano il cookie: forza il mercato italiano
+    if "/products" in url and "country=" not in url:
+        url += ("&" if "?" in url else "?") + "country=IT"
     for i in range(tentativi):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json", "Cookie": COOKIE_IT})
