@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://emestudios.com/it/it": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1991,6 +1992,10 @@
     "p": 27.99,
     "s": 0
    },
+   "210976216": {
+    "p": 27.99,
+    "s": 0
+   },
    "210976283": {
     "p": 24.99,
     "s": 0
@@ -2543,6 +2548,10 @@
     "p": 119.0,
     "s": 0
    },
+   "211167234": {
+    "p": 108.0,
+    "s": 0
+   },
    "211175883": {
     "p": 53.99,
     "s": 0
@@ -3029,6 +3038,10 @@
    },
    "211403013": {
     "p": 30.99,
+    "s": 0
+   },
+   "211407550": {
+    "p": 144.0,
     "s": 0
    },
    "211414545": {
@@ -4053,6 +4066,10 @@
    },
    "211771735": {
     "p": 35.99,
+    "s": 0
+   },
+   "211772875": {
+    "p": 65.0,
     "s": 0
    },
    "211777044": {
@@ -26854,5 +26871,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 02:55:44"
+ "ultimo_controllo": "2026-12-02 03:03:40"
 }
