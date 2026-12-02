@@ -14780,7 +14780,7 @@
     "tipo": "T-Shirt"
    },
    "rallitas-longlseeve-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "Sailor Long-Sleeve Tee Pink",
     "prezzo": 69.0,
     "saldo": false,
@@ -27223,5 +27223,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 19:52:45"
+ "ultimo_controllo": "2026-12-02 20:03:19"
 }
