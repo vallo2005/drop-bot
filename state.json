@@ -592,8 +592,8 @@
     "s": 10
    },
    "208948463": {
-    "p": 69.99,
-    "s": 0
+    "p": 55.95,
+    "s": 20
    },
    "208948465": {
     "p": 48.0,
@@ -608,8 +608,8 @@
     "s": 20
    },
    "208948769": {
-    "p": 47.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948801": {
     "p": 54.0,
@@ -845,7 +845,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1172,11 +1172,11 @@
     "s": 40
    },
    "210237933": {
-    "p": 26.95,
-    "s": 10
+    "p": 22.45,
+    "s": 25
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -11239,7 +11239,7 @@
     "saldo": true
    },
    "master-acid-musk-knit-sweater": {
-    "disp": true,
+    "disp": false,
     "nome": "Master Acid Musk Knit Sweater",
     "prezzo": 99.0,
     "saldo": false
@@ -15109,7 +15109,7 @@
     "saldo": true
    },
    "sweatpant-tayloring": {
-    "disp": true,
+    "disp": false,
     "nome": "Afterwork Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -16503,7 +16503,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -27089,5 +27089,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 12:52:48"
+ "ultimo_controllo": "2026-12-02 13:03:23"
 }
