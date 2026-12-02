@@ -11098,6 +11098,12 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "capri-polaris-full-zip": {
+    "disp": true,
+    "nome": "Capri Polaris Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "cotten-lollipop-long-sleeve": {
     "disp": true,
     "nome": "Cotten Lollipop Long Sleeve",
@@ -11440,6 +11446,12 @@
     "prezzo": 69.0,
     "saldo": false
    },
+   "snick-off-sand-long-sleeve": {
+    "disp": true,
+    "nome": "Snick Off Sand Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "solan-black-pants": {
     "disp": true,
     "nome": "Solan Black Pants",
@@ -11540,6 +11552,18 @@
     "disp": true,
     "nome": "Thrill Off Sand Oversized Tee",
     "prezzo": 55.0,
+    "saldo": false
+   },
+   "thrill-pearl-long-sleeve": {
+    "disp": true,
+    "nome": "Thrill Pearl Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "thrill-shadow-long-sleeve": {
+    "disp": true,
+    "nome": "Thrill Shadow Long Sleeve",
+    "prezzo": 65.0,
     "saldo": false
    },
    "uniform-shadow-long-sleeve": {
@@ -11707,7 +11731,7 @@
     "tipo": "Knitwear"
    },
    "alpaca-knit-light-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "Alpaca Knit Sweater Yellow",
     "prezzo": 159.0,
     "saldo": false,
@@ -14506,7 +14530,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -27151,5 +27175,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 15:26:32"
+ "ultimo_controllo": "2026-12-02 15:33:05"
 }
