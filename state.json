@@ -19034,7 +19034,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "flower-navy-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Flower Navy Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -27030,5 +27030,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-02 10:32:59"
+ "ultimo_controllo": "2026-12-02 10:42:44"
 }
