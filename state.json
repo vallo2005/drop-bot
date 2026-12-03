@@ -632,8 +632,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1228,7 +1228,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -9783,7 +9783,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -10336,7 +10336,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -16329,7 +16329,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -21236,7 +21236,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -21383,7 +21383,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -27363,5 +27363,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 06:52:46"
+ "ultimo_controllo": "2026-12-03 07:03:21"
 }
