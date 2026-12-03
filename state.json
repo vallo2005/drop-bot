@@ -11889,6 +11889,13 @@
     "saldo": false,
     "tipo": "Headwear"
    },
+   "2x-apres-socks": {
+    "disp": true,
+    "nome": "2X APRES SOCKS",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "2x-boxers-monsieur": {
     "disp": false,
     "nome": "Monsieur Boxers 2x Pack",
@@ -11910,6 +11917,13 @@
     "saldo": false,
     "tipo": "Accessories"
    },
+   "2x-comfy-socks": {
+    "disp": true,
+    "nome": "2X COMFY SOCKS",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "2x-earth-socks": {
     "disp": true,
     "nome": "Logo Socks 2xPack",
@@ -11930,6 +11944,20 @@
     "prezzo": 34.0,
     "saldo": false,
     "tipo": "Accessories"
+   },
+   "2x-pack-boxers-apres": {
+    "disp": true,
+    "nome": "2X PACK BOXERS APRES",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "2x-pack-boxers-prive": {
+    "disp": true,
+    "nome": "2X PACK BOXERS PRIVE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "2x-shield-socks": {
     "disp": true,
@@ -11982,6 +12010,20 @@
     "prezzo": 149.0,
     "saldo": false,
     "tipo": "Pants"
+   },
+   "alcaraz-jk": {
+    "disp": true,
+    "nome": "ALCARAZ JK",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "alcaraz-pant": {
+    "disp": true,
+    "nome": "ALCARAZ PANT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "alek-playboy-set": {
     "disp": true,
@@ -12067,12 +12109,26 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "another-bottle-cap": {
+    "disp": true,
+    "nome": "ANOTHER BOTTLE CAP",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "antillas-lonsgleeve-blue": {
     "disp": false,
     "nome": "Sport Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "apres-hours-longsleeve": {
+    "disp": true,
+    "nome": "APRES HOURS LONGSLEEVE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "aprilia-tee": {
     "disp": true,
@@ -12098,6 +12154,13 @@
     "nome": "Rombo Socks",
     "prezzo": 9.0,
     "saldo": true
+   },
+   "aspen-knit": {
+    "disp": true,
+    "nome": "ASPEN KNIT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "aston-l-s-body": {
     "disp": true,
@@ -12369,6 +12432,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "blahnik-scuba-hoodie": {
+    "disp": true,
+    "nome": "BLAHNIK SCUBA HOODIE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "block-zip-up-hoodie": {
     "disp": true,
     "nome": "Block Zip-Up Hoodie",
@@ -12541,6 +12611,20 @@
     "saldo": false,
     "tipo": "Knitwear"
    },
+   "calvin-jacket-indigo": {
+    "disp": true,
+    "nome": "CALVIN JACKET INDIGO",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "calvin-jacket-white": {
+    "disp": true,
+    "nome": "CALVIN JACKET WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "camaro-tee-red": {
     "disp": true,
     "nome": "Rally Mesh Long-Sleeve Tee Red",
@@ -12699,6 +12783,20 @@
     "prezzo": 50.0,
     "saldo": true
    },
+   "chateau-denim-patches": {
+    "disp": true,
+    "nome": "CHATEAU DENIM PATCHES",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "chateau-double-layer-tee": {
+    "disp": false,
+    "nome": "CHATEAU DOUBLE LAYER TEE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "cheescake-mug": {
     "disp": true,
     "nome": "CHEESCAKE MUG",
@@ -12749,6 +12847,20 @@
     "nome": "Cherry Top White",
     "prezzo": 24.0,
     "saldo": true
+   },
+   "chevy-zipper-melange": {
+    "disp": true,
+    "nome": "CHEVY ZIPPER MELANGE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "chevy-zipper-navy": {
+    "disp": true,
+    "nome": "CHEVY ZIPPER NAVY",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "chihuahua-sweater-2": {
     "disp": true,
@@ -12842,6 +12954,20 @@
     "prezzo": 19.0,
     "saldo": true
    },
+   "core-knit-brown": {
+    "disp": true,
+    "nome": "CORE KNIT BROWN",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "core-knit-off-white": {
+    "disp": true,
+    "nome": "CORE KNIT OFF WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "cortito-dress": {
     "disp": true,
     "nome": "Neptune Dress",
@@ -12900,6 +13026,13 @@
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "cross-stich-tee": {
+    "disp": true,
+    "nome": "CROSS STICH TEE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "cult-crewneck-fw25-black": {
     "disp": false,
@@ -13076,6 +13209,13 @@
     "saldo": false,
     "tipo": "Hoodie"
    },
+   "eiffel-tailor": {
+    "disp": true,
+    "nome": "EIFFEL TAILOR",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "emilio-trucksuit-pant": {
     "disp": true,
     "nome": "Sinner Tracksuit Pants",
@@ -13088,6 +13228,13 @@
     "prezzo": 54.0,
     "saldo": false,
     "tipo": "Headwear"
+   },
+   "empire-knitted-pant": {
+    "disp": false,
+    "nome": "EMPIRE KNITTED PANT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "empire-leather-bag-brown": {
     "disp": true,
@@ -13109,6 +13256,13 @@
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Hoodie"
+   },
+   "escargot": {
+    "disp": true,
+    "nome": "ESCARGOT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "essential-crewneck-black": {
     "disp": false,
@@ -13331,6 +13485,20 @@
     "prezzo": 34.0,
     "saldo": true
    },
+   "gatsby-gloves": {
+    "disp": true,
+    "nome": "GATSBY GLOVES",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "gatsby-trapper-hat": {
+    "disp": true,
+    "nome": "GATSBY TRAPPER HAT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "giovanni-top-ss26": {
     "disp": true,
     "nome": "Giovanni Top Red",
@@ -13398,6 +13566,13 @@
     "prezzo": 39.0,
     "saldo": true
    },
+   "gotham-hat": {
+    "disp": true,
+    "nome": "GOTHAM HAT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "gotham-polo": {
     "disp": true,
     "nome": "Gotham Polo",
@@ -13425,6 +13600,20 @@
     "saldo": false,
     "tipo": "Hoodie"
    },
+   "grand-ressort-longsleeve-brown": {
+    "disp": true,
+    "nome": "GRAND RESSORT LONGSLEEVE BROWN",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "grand-ressort-longsleeve-white": {
+    "disp": true,
+    "nome": "GRAND RESSORT LONGSLEEVE WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "grandanes": {
     "disp": false,
     "nome": "Icy Knit Cardigan",
@@ -13445,7 +13634,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -13568,6 +13757,13 @@
     "nome": "Therapy Tee White",
     "prezzo": 20.0,
     "saldo": true
+   },
+   "ice-knit-full-zip-burgundy": {
+    "disp": true,
+    "nome": "ICE KNIT FULL ZIP BURGUNDY",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "iconic-logo-leather-jacket-green": {
     "disp": true,
@@ -13973,6 +14169,20 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "logoloco-hoodie-ash": {
+    "disp": true,
+    "nome": "LOGOLOCO HOODIE ASH",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "logoloco-hoodie-pink": {
+    "disp": true,
+    "nome": "LOGOLOCO HOODIE PINK",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "loisaida-tie": {
     "disp": true,
     "nome": "Loisaida Tie",
@@ -14349,6 +14559,13 @@
     "saldo": false,
     "tipo": "Accessories"
    },
+   "luxe-cap": {
+    "disp": true,
+    "nome": "LUXE CAP",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "macarroni-knit-polo-green": {
     "disp": false,
     "nome": "Candem Knit Sweater Green",
@@ -14417,6 +14634,13 @@
     "prezzo": 54.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "mantequito-coat": {
+    "disp": true,
+    "nome": "MANTEQUITO COAT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "marble-hoodie-navy": {
     "disp": true,
@@ -14576,6 +14800,13 @@
     "prezzo": 64.0,
     "saldo": true
    },
+   "montblanc-hoodie-ash": {
+    "disp": false,
+    "nome": "MONTBLANC HOODIE ASH",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "montmare-knit-pink": {
     "disp": true,
     "nome": "Flamingo Knit Sweater",
@@ -14594,6 +14825,13 @@
     "nome": "Jarama Hoodie Navy",
     "prezzo": 34.0,
     "saldo": true
+   },
+   "mule-charm-nude-project": {
+    "disp": true,
+    "nome": "MULE CHARM NUDE PROJECT",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "mvp-longlseeve": {
     "disp": false,
@@ -14705,6 +14943,13 @@
     "nome": "Nusa Tee Brown",
     "prezzo": 24.0,
     "saldo": true
+   },
+   "offset-tee-white": {
+    "disp": true,
+    "nome": "OFFSET TEE WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "og-puffer-jacket-brown": {
     "disp": true,
@@ -14861,6 +15106,13 @@
     "prezzo": 44.0,
     "saldo": true
    },
+   "patches-barrel-bag": {
+    "disp": true,
+    "nome": "PATCHES BARREL BAG",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "patches-halfzip": {
     "disp": false,
     "nome": "Patches Quarter-Zip",
@@ -14961,6 +15213,27 @@
     "prezzo": 39.0,
     "saldo": true
    },
+   "pins-chateau-fw26": {
+    "disp": true,
+    "nome": "PINS CHATEAU FW26",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "piona-longsleeve-brown": {
+    "disp": false,
+    "nome": "PIONA LONGSLEEVE BROWN",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "piona-longsleeve-white": {
+    "disp": false,
+    "nome": "PIONA LONGSLEEVE WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "piona-navy-peony": {
     "disp": false,
     "nome": "Sophisticated Pleasure Tank Top Blue",
@@ -15015,11 +15288,32 @@
     "prezzo": 24.0,
     "saldo": true
    },
+   "polaris-tee-ash": {
+    "disp": true,
+    "nome": "POLARIS TEE ASH",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "polaris-tee-pink": {
+    "disp": true,
+    "nome": "POLARIS TEE PINK",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "polo-pique-stripes-color-2-copy": {
     "disp": false,
     "nome": "House Rules Tee",
     "prezzo": 24.0,
     "saldo": true
+   },
+   "pony-hair-cherry-bag": {
+    "disp": true,
+    "nome": "PONY HAIR CHERRY BAG",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "preppy-dress": {
     "disp": true,
@@ -15039,6 +15333,20 @@
     "nome": "Playboy Print Hoodie Ash",
     "prezzo": 29.0,
     "saldo": true
+   },
+   "privee-hoodie-bordeos": {
+    "disp": true,
+    "nome": "PRIVEE HOODIE BORDEOS",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "privee-hoodie-marshmallow": {
+    "disp": true,
+    "nome": "PRIVEE HOODIE MARSHMALLOW",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "problematic-pants": {
     "disp": true,
@@ -15230,6 +15538,13 @@
     "prezzo": 50.0,
     "saldo": true
    },
+   "royal-willy-fullzip-navy": {
+    "disp": false,
+    "nome": "ROYAL WILLY FULLZIP NAVY",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "ryuk-long-sleeve-tee-khaki": {
     "disp": true,
     "nome": "Ryuk Long-Sleeve Tee Khaki",
@@ -15355,6 +15670,13 @@
     "saldo": false,
     "tipo": "Shorts"
    },
+   "shorts-pointelle-shortsleeve": {
+    "disp": true,
+    "nome": "SHORTS POINTELLE SHORTSLEEVE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "shrot-tailoring-linen-colour-baby-blue": {
     "disp": true,
     "nome": "Kimchi Linen Shorts Baby Blue",
@@ -15394,6 +15716,13 @@
     "saldo": false,
     "tipo": "Knitwear"
    },
+   "slope-cap": {
+    "disp": true,
+    "nome": "SLOPE CAP",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "snauzer-skirt": {
     "disp": true,
     "nome": "Business Skirt",
@@ -15406,6 +15735,20 @@
     "prezzo": 54.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "snow-tee-navy": {
+    "disp": true,
+    "nome": "SNOW TEE NAVY",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "snow-tee-white": {
+    "disp": true,
+    "nome": "SNOW TEE WHITE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "soho-cap": {
     "disp": true,
@@ -15491,6 +15834,13 @@
     "prezzo": 20.0,
     "saldo": true
    },
+   "striped-longsleeve-mon-amour": {
+    "disp": false,
+    "nome": "STRIPED LONGSLEEVE MON AMOUR",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "strippy-polo-color-2": {
     "disp": false,
     "nome": "Rayas Polo Green",
@@ -15575,6 +15925,20 @@
     "prezzo": 44.0,
     "saldo": true
    },
+   "sweet-hoddie": {
+    "disp": true,
+    "nome": "SWEET HODDIE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "sweet-pants": {
+    "disp": true,
+    "nome": "SWEET PANTS",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "taki-full-zip-blue": {
     "disp": false,
     "nome": "Lights Zip-Up Hoodie Blue",
@@ -15628,6 +15992,13 @@
     "nome": "Osito Racing Zip-Up Hoodie",
     "prezzo": 39.0,
     "saldo": true
+   },
+   "teddy-bear-fw26": {
+    "disp": false,
+    "nome": "TEDDY BEAR FW26",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "teddy-hoodie-black": {
     "disp": false,
@@ -15729,6 +16100,27 @@
     "prezzo": 44.0,
     "saldo": true
    },
+   "tommy-flanel-pant-louvre-fit": {
+    "disp": true,
+    "nome": "TOMMY FLANEL PANT (LOUVRE FIT)",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "tommy-flanell-jk": {
+    "disp": true,
+    "nome": "TOMMY FLANELL JK",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "top-pointelle-longsleeve": {
+    "disp": true,
+    "nome": "TOP POINTELLE LONGSLEEVE",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "towel-polo-1": {
     "disp": true,
     "nome": "Schmidt Towel Polo",
@@ -15796,6 +16188,13 @@
     "nome": "Royal Satin Shirt",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "tyler-puffer-jk": {
+    "disp": true,
+    "nome": "TYLER PUFFER JK",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "typa-day-hoodie-ash": {
     "disp": false,
@@ -21599,7 +21998,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -27579,5 +27978,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 13:42:49"
+ "ultimo_controllo": "2026-12-03 13:52:45"
 }
