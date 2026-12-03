@@ -10574,7 +10574,7 @@
    "regular-basic-tee-pack": {
     "disp": true,
     "nome": "REGULAR BASIC TEE PACK",
-    "prezzo": 59.0,
+    "prezzo": 75.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
    },
@@ -11041,7 +11041,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -13621,7 +13621,7 @@
     "tipo": "Bags & Leather Gods"
    },
    "jinju-hoodie-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Jinju Hoodie Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -17671,7 +17671,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -17853,7 +17853,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "chamise-checkered-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Chamise Checkered Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -18798,7 +18798,7 @@
     "tipo": "Man Crewneck Premium"
    },
    "denim-blue-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Denim Blue Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -23138,7 +23138,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oak-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Oak Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -27522,5 +27522,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 12:22:50"
+ "ultimo_controllo": "2026-12-03 12:33:02"
 }
