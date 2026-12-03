@@ -81,7 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -10562,7 +10562,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -11129,7 +11129,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -11557,6 +11557,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "modesta-black-vest": {
+    "disp": true,
+    "nome": "Modesta Black Vest",
+    "prezzo": 75.0,
+    "saldo": false
+   },
    "modesta-heather-grey-vest": {
     "disp": true,
     "nome": "Modesta Heather Grey Vest",
@@ -11566,8 +11572,8 @@
    "moony-pearl-polka-dot-top": {
     "disp": true,
     "nome": "Moony Pearl Polka Dot Top",
-    "prezzo": 24.5,
-    "saldo": true
+    "prezzo": 49.0,
+    "saldo": false
    },
    "mosaic-grey-knit-sweater": {
     "disp": true,
@@ -19692,7 +19698,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -27513,5 +27519,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 11:43:37"
+ "ultimo_controllo": "2026-12-03 11:53:11"
 }
