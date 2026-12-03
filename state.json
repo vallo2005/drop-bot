@@ -21538,7 +21538,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -27315,5 +27315,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 05:52:43"
+ "ultimo_controllo": "2026-12-03 06:03:15"
 }
