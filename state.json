@@ -18807,7 +18807,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "climax-pink-camo-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Climax Pink Camo Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -21901,7 +21901,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25639,7 +25639,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28028,5 +28028,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 19:11:56"
+ "ultimo_controllo": "2026-12-03 19:14:07"
 }
