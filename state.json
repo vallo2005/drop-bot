@@ -9791,7 +9791,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -17520,7 +17520,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -19550,7 +19550,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -21258,7 +21258,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -27371,5 +27371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 07:42:46"
+ "ultimo_controllo": "2026-12-03 07:52:44"
 }
