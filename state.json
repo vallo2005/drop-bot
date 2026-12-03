@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -17980,14 +17981,14 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "camo-dark-ski-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Camo Dark Ski Jacket",
     "prezzo": 269.0,
     "saldo": false,
     "tipo": "Man Jacket Ski"
    },
    "camo-dark-ski-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Camo Dark Ski Pants",
     "prezzo": 209.0,
     "saldo": false,
@@ -18022,14 +18023,14 @@
     "tipo": "Man Socks"
    },
    "camo-pink-ski-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Camo Pink Ski Jacket",
     "prezzo": 269.0,
     "saldo": false,
     "tipo": "Man Jacket Ski"
    },
    "camo-pink-ski-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Camo Pink Ski Pants",
     "prezzo": 209.0,
     "saldo": false,
@@ -21865,7 +21866,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -27978,5 +27979,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 14:33:02"
+ "ultimo_controllo": "2026-12-03 14:43:31"
 }
