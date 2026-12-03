@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": true,
+   "disp": false,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -9061,7 +9061,7 @@
     "tipo": "JACKETS"
    },
    "patchwork-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "PATCHWORK FLEECE BLACK",
     "prezzo": 125.0,
     "saldo": false,
@@ -28107,5 +28107,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 21:14:55"
+ "ultimo_controllo": "2026-12-03 21:22:52"
 }
