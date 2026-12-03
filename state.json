@@ -9807,7 +9807,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -10360,7 +10360,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "NOCTURNE ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -11116,7 +11116,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -13007,6 +13007,13 @@
    "eastside-hoodie-grey": {
     "disp": true,
     "nome": "Eastside Hoodie Grey",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
+   "ego-hoodie-navy": {
+    "disp": true,
+    "nome": "Ego Hoodie Navy",
     "prezzo": 119.0,
     "saldo": false,
     "tipo": "Hoodie"
@@ -15109,6 +15116,20 @@
     "prezzo": 50.0,
     "saldo": true
    },
+   "ryuk-long-sleeve-tee-khaki": {
+    "disp": true,
+    "nome": "Ryuk Long-Sleeve Tee Khaki",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "ryuk-long-sleeve-tee-navy": {
+    "disp": true,
+    "nome": "Ryuk Long-Sleeve Tee Navy",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "sales-cardigan": {
     "disp": true,
     "nome": "Fairway Cardigan",
@@ -15898,6 +15919,13 @@
     "saldo": false,
     "tipo": "Pants"
    },
+   "ying-yang-sweatpants-olive": {
+    "disp": true,
+    "nome": "Ying Yang Sweatpants Olive",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": "Pants"
+   },
    "ying-yang-zip-up-brown": {
     "disp": true,
     "nome": "Ying-Yang Zip-Up Brown",
@@ -15908,6 +15936,13 @@
    "ying-yang-zip-up-grey-melange": {
     "disp": true,
     "nome": "Ying-Yang Zip-Up Grey Melange",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
+   "ying-yang-zip-up-olive": {
+    "disp": true,
+    "nome": "Ying-Yang Zip-Up Olive",
     "prezzo": 129.0,
     "saldo": false,
     "tipo": "Hoodie"
@@ -16809,7 +16844,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -18685,7 +18720,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -27423,5 +27458,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 10:42:45"
+ "ultimo_controllo": "2026-12-03 10:52:44"
 }
