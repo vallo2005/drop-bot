@@ -3375,6 +3375,10 @@
     "p": 88.8,
     "s": 0
    },
+   "211385539": {
+    "p": 104.4,
+    "s": 0
+   },
    "211385548": {
     "p": 73.2,
     "s": 0
@@ -8892,7 +8896,7 @@
    "fam-ring": {
     "disp": true,
     "nome": "FAM RING",
-    "prezzo": 1.0,
+    "prezzo": 40.0,
     "saldo": false,
     "tipo": "RINGS"
    },
@@ -19366,7 +19370,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28111,5 +28115,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 22:22:40"
+ "ultimo_controllo": "2026-12-03 22:32:57"
 }
