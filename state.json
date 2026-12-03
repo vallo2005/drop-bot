@@ -156,7 +156,7 @@
     "s": 0
    },
    "206502494": {
-    "p": 39.99,
+    "p": 40.99,
     "s": 0
    },
    "206530672": {
@@ -229,15 +229,15 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524510": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207524539": {
     "p": 64.99,
@@ -636,16 +636,16 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
     "s": 20
    },
    "208948769": {
-    "p": 47.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948801": {
     "p": 54.0,
@@ -889,7 +889,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1232,7 +1232,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -17676,7 +17676,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -21288,7 +21288,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -27077,7 +27077,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -27415,5 +27415,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 09:42:45"
+ "ultimo_controllo": "2026-12-03 09:52:46"
 }
