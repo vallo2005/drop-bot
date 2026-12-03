@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11534,7 +11533,7 @@
     "saldo": false
    },
    "master-acid-musk-knit-sweater": {
-    "disp": true,
+    "disp": false,
     "nome": "Master Acid Musk Knit Sweater",
     "prezzo": 99.0,
     "saldo": false
@@ -21551,7 +21550,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27979,5 +27978,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 14:04:13"
+ "ultimo_controllo": "2026-12-03 14:12:50"
 }
