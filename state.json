@@ -21550,7 +21550,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27978,5 +27978,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 14:12:50"
+ "ultimo_controllo": "2026-12-03 14:22:50"
 }
