@@ -2875,6 +2875,10 @@
     "p": 24.99,
     "s": 0
    },
+   "211223361": {
+    "p": 33.95,
+    "s": 15
+   },
    "211223463": {
     "p": 49.99,
     "s": 0
@@ -11244,6 +11248,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "aria-cotton-candy-zipper-knit": {
+    "disp": false,
+    "nome": "Aria Cotton Candy Zipper Knit",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "aria-shadow-zipper-knit": {
     "disp": true,
     "nome": "Aria Shadow Zipper Knit",
@@ -11277,6 +11287,12 @@
    "baily-black-shirt": {
     "disp": true,
     "nome": "Baily Black Shirt",
+    "prezzo": 79.0,
+    "saldo": false
+   },
+   "baily-pearl-shirt": {
+    "disp": true,
+    "nome": "Baily Pearl Shirt",
     "prezzo": 79.0,
     "saldo": false
    },
@@ -11481,8 +11497,8 @@
    "marty-burgundy-full-zip": {
     "disp": true,
     "nome": "Marty Burgundy Full Zip",
-    "prezzo": 44.5,
-    "saldo": true
+    "prezzo": 89.0,
+    "saldo": false
    },
    "master-acid-musk-knit-sweater": {
     "disp": false,
@@ -11619,6 +11635,12 @@
    "sac-brown-bag": {
     "disp": false,
     "nome": "Sac Brown Bag",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "sac-off-sand-bag": {
+    "disp": true,
+    "nome": "Sac Off Sand Bag",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -11787,6 +11809,12 @@
    "vira-black-tee": {
     "disp": true,
     "nome": "Vira Black Tee",
+    "prezzo": 55.0,
+    "saldo": false
+   },
+   "vira-fawn-tee": {
+    "disp": true,
+    "nome": "Vira Fawn Tee",
     "prezzo": 55.0,
     "saldo": false
    },
@@ -27387,5 +27415,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 08:52:44"
+ "ultimo_controllo": "2026-12-03 09:03:22"
 }
