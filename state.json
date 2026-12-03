@@ -12491,7 +12491,7 @@
     "saldo": true
    },
    "cerise-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Camden Barrel Jeans",
     "prezzo": 159.0,
     "saldo": false,
@@ -13463,7 +13463,7 @@
     "tipo": "Bags & Leather Gods"
    },
    "jinju-hoodie-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Jinju Hoodie Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -14670,7 +14670,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -15726,7 +15726,7 @@
     "saldo": true
    },
    "windbreaker-dakota-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Windbreaker Jacket Brown",
     "prezzo": 199.0,
     "saldo": false,
@@ -27315,5 +27315,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 05:12:48"
+ "ultimo_controllo": "2026-12-03 05:22:44"
 }
