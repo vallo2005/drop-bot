@@ -3055,6 +3055,10 @@
     "p": 200.99,
     "s": 0
    },
+   "211302254": {
+    "p": 331.99,
+    "s": 0
+   },
    "211302332": {
     "p": 200.99,
     "s": 0
@@ -13361,6 +13365,13 @@
     "prezzo": 60.0,
     "saldo": true
    },
+   "grand-fullzip-color-2": {
+    "disp": false,
+    "nome": "Hammers Zip-Up Green",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
    "grand-fullzip-navy": {
     "disp": false,
     "nome": "Hammers Zip-Up Navy",
@@ -14467,6 +14478,20 @@
     "nome": "Momma´S Dinner Knit Sweater",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "mon-amour-hoodie-black": {
+    "disp": false,
+    "nome": "Vortex Hoodie Ash",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Hoodie"
+   },
+   "mon-amour-hoodie-color-2": {
+    "disp": false,
+    "nome": "Vortex Hoodie Brown",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "mon-amour-long-sleeve-tee-white": {
     "disp": true,
@@ -24580,7 +24605,7 @@
     "tipo": "Woman Top Standard"
    },
    "romantico-black-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Romantico Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -27487,5 +27512,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 11:12:51"
+ "ultimo_controllo": "2026-12-03 11:22:48"
 }
