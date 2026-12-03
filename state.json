@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -765,6 +764,10 @@
     "s": 20
    },
    "208994066": {
+    "p": 24.99,
+    "s": 0
+   },
+   "208994210": {
     "p": 24.99,
     "s": 0
    },
@@ -9120,6 +9123,13 @@
     "saldo": false,
     "tipo": "JACKETS"
    },
+   "raglan-hoodie": {
+    "disp": false,
+    "nome": "Raglan Hoodie",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "ripped-baggy-jeans": {
     "disp": true,
     "nome": "RIPPED BAGGY JEANS",
@@ -9280,6 +9290,20 @@
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "T-SHIRTS"
+   },
+   "vision-hoodie-blue": {
+    "disp": false,
+    "nome": "Vision Hoodie Blue",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "vision-hoodie-red": {
+    "disp": false,
+    "nome": "Vision Hoodie Red",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "vision-knit": {
     "disp": true,
@@ -28083,5 +28107,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 21:04:38"
+ "ultimo_controllo": "2026-12-03 21:12:48"
 }
