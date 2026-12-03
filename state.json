@@ -81,7 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -9832,7 +9832,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -11078,7 +11078,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14078,7 +14078,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-brown-chocolate": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Brown",
     "prezzo": 139.0,
     "saldo": false,
@@ -22496,7 +22496,7 @@
     "tipo": "Man Cap"
    },
    "monreal-burgundy-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Monreal Burgundy Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -27979,5 +27979,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 14:43:31"
+ "ultimo_controllo": "2026-12-03 14:54:08"
 }
