@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -637,8 +636,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1125,7 +1124,7 @@
     "s": 0
    },
    "209741113": {
-    "p": 46.99,
+    "p": 49.99,
     "s": 0
    },
    "209741137": {
@@ -1233,7 +1232,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -14743,7 +14742,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -21275,7 +21274,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -27388,5 +27387,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 08:42:49"
+ "ultimo_controllo": "2026-12-03 08:45:04"
 }
