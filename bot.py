@@ -349,14 +349,20 @@ def controlla_asos(marca, stato, taglie_default=()):
     nuovi, saldi = [], []
     for pid, i in ora.items():
         prec = mem.get(pid)
+        if prec and prec.get("a") is not None:
+            i["a"] = prec["a"]          # ricorda l'ultimo prezzo già avvisato
         if not i["p"] or i["p"] > pmax:
             continue
         link = f'<a href="https://www.asos.com/it/{i["u"]}">{esc(i["n"])}</a>'
         if prec is None:
             nuovi.append(f"• {link} – {euro(i['p'])}" + (f" (-{i['s']}%)" if i["s"] else ""))
         elif i["s"] >= sconto_min and (prec.get("s", 0) < sconto_min or i["p"] < (prec.get("p") or 0) * 0.9):
-            saldi.append(f"• {link} – <b>{euro(i['p'])}</b> (-{i['s']}%)")
-    mem_tutte[chiave] = {pid: {"p": i["p"], "s": i["s"]} for pid, i in ora.items()} | {
+            # ASOS a volte alterna prezzo pieno e scontato: avvisa solo se è più basso dell'ultimo avviso
+            gia = prec.get("a")
+            if gia is None or i["p"] < gia * 0.9:
+                saldi.append(f"• {link} – <b>{euro(i['p'])}</b> (-{i['s']}%)")
+                i["a"] = i["p"]
+    mem_tutte[chiave] = {pid: {k: i[k] for k in ("p", "s", "a") if k in i} for pid, i in ora.items()} | {
         pid: v for pid, v in mem.items() if pid not in ora}
     if prima_volta:
         return [f"✅ Ora controllo <b>{esc(nome)}</b>: {len(ora)} prodotti in M/L in memoria. "
