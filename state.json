@@ -636,8 +636,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1232,7 +1232,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -11371,7 +11371,7 @@
     "saldo": false
    },
    "faros-off-sand-spike-denim-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Faros Off Sand Spike Denim Pants",
     "prezzo": 99.0,
     "saldo": false
@@ -21262,7 +21262,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -24118,7 +24118,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27375,5 +27375,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 08:03:14"
+ "ultimo_controllo": "2026-12-03 08:12:55"
 }
