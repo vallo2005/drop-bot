@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -563,6 +562,10 @@
    "208826236": {
     "p": 30.99,
     "s": 24
+   },
+   "208826306": {
+    "p": 35.99,
+    "s": 0
    },
    "208826977": {
     "p": 46.19,
@@ -3570,6 +3573,10 @@
    },
    "211463359": {
     "p": 39.99,
+    "s": 0
+   },
+   "211463488": {
+    "p": 49.99,
     "s": 0
    },
    "211463490": {
@@ -18274,7 +18281,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -28013,5 +28020,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 17:22:58"
+ "ultimo_controllo": "2026-12-03 17:33:00"
 }
