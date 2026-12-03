@@ -25718,7 +25718,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28107,5 +28107,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 21:42:55"
+ "ultimo_controllo": "2026-12-03 21:52:45"
 }
