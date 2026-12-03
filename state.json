@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -13116,7 +13117,7 @@
    "federico-wool-full-zip-blue-black": {
     "disp": false,
     "nome": "Wembley Wool Jacket Navy",
-    "prezzo": 199.0,
+    "prezzo": 219.0,
     "saldo": false,
     "tipo": "Outerwear"
    },
@@ -15922,7 +15923,7 @@
    "ying-yang-sweatpants-olive": {
     "disp": true,
     "nome": "Ying Yang Sweatpants Olive",
-    "prezzo": 129.0,
+    "prezzo": 99.0,
     "saldo": false,
     "tipo": "Pants"
    },
@@ -17768,7 +17769,7 @@
     "tipo": "Woman Skirt Standard"
    },
    "chameleon-dark-red-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Chameleon Dark Red T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -24551,7 +24552,7 @@
     "tipo": "Woman Top Standard"
    },
    "romantico-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Romantico Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -27458,5 +27459,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 10:52:44"
+ "ultimo_controllo": "2026-12-03 11:03:51"
 }
