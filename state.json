@@ -620,8 +620,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1212,7 +1212,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -4852,7 +4852,7 @@
     "s": 0
    },
    "211887721": {
-    "p": 79.99,
+    "p": 108.99,
     "s": 0
    },
    "211887833": {
@@ -10281,7 +10281,7 @@
     "tipo": "Knitwear"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -27315,5 +27315,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 06:33:03"
+ "ultimo_controllo": "2026-12-03 06:42:45"
 }
