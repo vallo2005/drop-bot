@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -1955,6 +1955,10 @@
     "p": 75.0,
     "s": 0
    },
+   "210903705": {
+    "p": 70.0,
+    "s": 0
+   },
    "210909716": {
     "p": 24.99,
     "s": 0
@@ -2973,6 +2977,10 @@
    },
    "211243223": {
     "p": 41.99,
+    "s": 0
+   },
+   "211243300": {
+    "p": 53.99,
     "s": 0
    },
    "211243314": {
@@ -19824,7 +19832,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "exit-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Exit Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -20706,7 +20714,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "iconic-jersey-lime": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Jersey Lime",
     "prezzo": 99.0,
     "saldo": false,
@@ -27988,5 +27996,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 16:03:17"
+ "ultimo_controllo": "2026-12-03 16:12:46"
 }
