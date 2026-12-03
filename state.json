@@ -11045,7 +11045,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -12668,6 +12668,20 @@
     "nome": "Chamonix Tee White",
     "prezzo": 24.0,
     "saldo": true
+   },
+   "chanel-tee-navy": {
+    "disp": false,
+    "nome": "Scotch Tee Navy",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "chanel-tee-white": {
+    "disp": false,
+    "nome": "Scotch Tee White",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
    },
    "chapas-zipper-color-1": {
     "disp": false,
@@ -14651,6 +14665,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "nubecita-denim": {
+    "disp": true,
+    "nome": "Chelsea Bootcut Jeans Pink",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Pants"
+   },
    "nude-tour-hood-fw25-black": {
     "disp": false,
     "nome": "Nude Tour Hoodie Black",
@@ -14724,6 +14745,13 @@
     "nome": "Origins Quarter-Zip Marshmallow",
     "prezzo": 49.0,
     "saldo": true
+   },
+   "orti-shirt": {
+    "disp": false,
+    "nome": "Groucho Shirt",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Shirts & Polos"
    },
    "osito-knit-blue": {
     "disp": false,
@@ -15165,6 +15193,13 @@
     "nome": "Teddy Quarter-Zip Polar Marshmallow",
     "prezzo": 48.0,
     "saldo": true
+   },
+   "rose-denim-print": {
+    "disp": false,
+    "nome": "Roxy Shirt",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": "Shirts & Polos"
    },
    "rosel-football-tee-pink": {
     "disp": true,
@@ -18802,7 +18837,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -24633,7 +24668,7 @@
     "tipo": "Woman Top Standard"
    },
    "romantico-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Romantico Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -27540,5 +27575,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 12:52:45"
+ "ultimo_controllo": "2026-12-03 13:03:22"
 }
