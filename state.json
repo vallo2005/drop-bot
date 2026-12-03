@@ -131,6 +131,10 @@
     "p": 34.99,
     "s": 0
    },
+   "205815942": {
+    "p": 52.99,
+    "s": 0
+   },
    "205816000": {
     "p": 49.99,
     "s": 0
@@ -156,7 +160,7 @@
     "s": 0
    },
    "206502494": {
-    "p": 39.99,
+    "p": 40.99,
     "s": 0
    },
    "206530672": {
@@ -229,15 +233,15 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524510": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207524539": {
     "p": 64.99,
@@ -636,8 +640,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -889,7 +893,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1232,7 +1236,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -12354,6 +12358,13 @@
     "prezzo": 34.0,
     "saldo": true
    },
+   "bistro-tee-black": {
+    "disp": false,
+    "nome": "Marquee Tee",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "block-zip-up-hoodie": {
     "disp": true,
     "nome": "Block Zip-Up Hoodie",
@@ -12492,6 +12503,13 @@
     "nome": "Winning Horse Hoodie Green",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "cacharel-tee": {
+    "disp": false,
+    "nome": "Golborne Long-Sleeve Tee",
+    "prezzo": 69.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
    },
    "cadi-culotte": {
     "disp": true,
@@ -17853,7 +17871,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "chamise-checkered-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -19533,7 +19551,7 @@
     "tipo": "Man Cap"
    },
    "formula-dark-camo-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Formula Dark & Camo Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -24398,7 +24416,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -27522,5 +27540,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 12:42:46"
+ "ultimo_controllo": "2026-12-03 12:52:45"
 }
