@@ -3643,6 +3643,10 @@
     "p": 38.99,
     "s": 0
    },
+   "211496784": {
+    "p": 39.99,
+    "s": 0
+   },
    "211498229": {
     "p": 39.99,
     "s": 0
@@ -10541,7 +10545,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -24158,7 +24162,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27415,5 +27419,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 10:12:42"
+ "ultimo_controllo": "2026-12-03 10:22:46"
 }
