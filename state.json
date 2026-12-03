@@ -11214,6 +11214,12 @@
     "prezzo": 39.0,
     "saldo": false
    },
+   "anny-black-tank-top": {
+    "disp": true,
+    "nome": "Anny Black Tank Top",
+    "prezzo": 39.0,
+    "saldo": false
+   },
    "anny-pearl-tank-top": {
     "disp": true,
     "nome": "Anny Pearl Tank Top",
@@ -11663,6 +11669,12 @@
     "nome": "Solan Denim Pants",
     "prezzo": 64.0,
     "saldo": true
+   },
+   "solan-ivory-pants": {
+    "disp": true,
+    "nome": "Solan Ivory Pants",
+    "prezzo": 99.0,
+    "saldo": false
    },
    "spark-pearl-oversized-tee": {
     "disp": true,
@@ -17755,7 +17767,7 @@
     "tipo": "Woman Top Standard"
    },
    "check-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -21262,7 +21274,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25728,7 +25740,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27375,5 +27387,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 08:12:55"
+ "ultimo_controllo": "2026-12-03 08:22:44"
 }
