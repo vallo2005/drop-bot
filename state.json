@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -883,6 +882,10 @@
    "209214617": {
     "p": 44.25,
     "s": 41
+   },
+   "209243870": {
+    "p": 74.95,
+    "s": 0
    },
    "209320372": {
     "p": 31.99,
@@ -4334,6 +4337,10 @@
    },
    "211654070": {
     "p": 65.0,
+    "s": 0
+   },
+   "211654331": {
+    "p": 75.0,
     "s": 0
    },
    "211654440": {
@@ -11487,6 +11494,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "gloves-snow": {
+    "disp": true,
+    "nome": "Gloves Snow",
+    "prezzo": 69.0,
+    "saldo": false
+   },
    "graf-navy-tank-top": {
     "disp": true,
     "nome": "Graf Navy Tank Top",
@@ -11767,6 +11780,30 @@
     "disp": true,
     "nome": "Snick Off Sand Long Sleeve",
     "prezzo": 65.0,
+    "saldo": false
+   },
+   "snow-black-jacket": {
+    "disp": true,
+    "nome": "Snow Black Jacket",
+    "prezzo": 315.0,
+    "saldo": false
+   },
+   "snow-black-pants": {
+    "disp": true,
+    "nome": "Snow Black Pants",
+    "prezzo": 215.0,
+    "saldo": false
+   },
+   "snow-klein-jacket": {
+    "disp": true,
+    "nome": "Snow Klein Jacket",
+    "prezzo": 315.0,
+    "saldo": false
+   },
+   "snow-klein-pants": {
+    "disp": true,
+    "nome": "Snow Klein Pants",
+    "prezzo": 215.0,
     "saldo": false
    },
    "solan-black-pants": {
@@ -28029,5 +28066,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-03 19:54:04"
+ "ultimo_controllo": "2026-12-03 20:03:18"
 }
