@@ -13864,7 +13864,7 @@
     "saldo": true
    },
    "harlem-long-sleeve-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Harlem Long-Sleeve Tee",
     "prezzo": 69.0,
     "saldo": false,
@@ -14257,7 +14257,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Green",
     "prezzo": 139.0,
     "saldo": false,
@@ -14788,7 +14788,7 @@
     "tipo": "Pants"
    },
    "manrique-zipper-brown-chocolate": {
-    "disp": false,
+    "disp": true,
     "nome": "Voyage Knit Zip-Up Cardigan Brown",
     "prezzo": 159.0,
     "saldo": false,
@@ -16548,7 +16548,7 @@
     "saldo": true
    },
    "windbreaker-dakota-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Windbreaker Jacket Brown",
     "prezzo": 199.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 05:42:47"
+ "ultimo_controllo": "2026-12-04 05:52:44"
 }
