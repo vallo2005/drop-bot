@@ -10050,7 +10050,7 @@
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -10617,7 +10617,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "NOCTURNE ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -17337,7 +17337,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -20774,7 +20774,7 @@
     "tipo": "Man Work Jacket"
    },
    "havana-bracelet-ag": {
-    "disp": false,
+    "disp": true,
     "nome": "Havana Bracelet AG",
     "prezzo": 59.0,
     "saldo": false,
@@ -28371,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 16:33:04"
+ "ultimo_controllo": "2026-12-04 16:42:46"
 }
