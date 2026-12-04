@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12065,6 +12066,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "vanguard-navy-half-zip": {
+    "disp": true,
+    "nome": "Vanguard Navy Half Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "vira-black-tee": {
     "disp": true,
     "nome": "Vira Black Tee",
@@ -15730,7 +15737,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": true,
+    "disp": false,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 69.0,
     "saldo": false,
@@ -17598,7 +17605,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -23898,7 +23905,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oak-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Oak Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -24738,7 +24745,7 @@
     "tipo": "Man T-Shirt Football"
    },
    "polar-brown-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Polar Brown Scarf",
     "prezzo": 69.0,
     "saldo": false,
@@ -26635,7 +26642,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28282,5 +28289,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 11:03:18"
+ "ultimo_controllo": "2026-12-04 11:12:04"
 }
