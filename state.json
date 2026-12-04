@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -962,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1317,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -3070,6 +3069,10 @@
    },
    "211234742": {
     "p": 90.0,
+    "s": 0
+   },
+   "211234840": {
+    "p": 69.95,
     "s": 0
    },
    "211234964": {
@@ -10579,7 +10582,7 @@
     "tipo": "Knitwear"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -25510,7 +25513,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -26077,7 +26080,7 @@
     "tipo": "Woman Shirt Basic"
    },
    "semi-burgundy-crewneck": {
-    "disp": false,
+    "disp": true,
     "nome": "Semi Burgundy Crewneck",
     "prezzo": 79.0,
     "saldo": false,
@@ -28305,5 +28308,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 11:54:00"
+ "ultimo_controllo": "2026-12-04 12:03:16"
 }
