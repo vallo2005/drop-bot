@@ -961,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1316,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -12414,10 +12414,10 @@
    },
    "aspen-knit": {
     "disp": true,
-    "nome": "ASPEN KNIT",
-    "prezzo": null,
+    "nome": "Aspen Knit Sweater Navy",
+    "prezzo": 159.0,
     "saldo": false,
-    "tipo": ""
+    "tipo": "Knitwear"
    },
    "aston-l-s-body": {
     "disp": true,
@@ -13241,17 +13241,17 @@
    },
    "core-knit-brown": {
     "disp": true,
-    "nome": "CORE KNIT BROWN",
-    "prezzo": null,
+    "nome": "Core Knit Sweater Brown",
+    "prezzo": 139.0,
     "saldo": false,
-    "tipo": ""
+    "tipo": "Knitwear"
    },
    "core-knit-off-white": {
     "disp": true,
-    "nome": "CORE KNIT OFF WHITE",
-    "prezzo": null,
+    "nome": "Core Knit Sweater Beige",
+    "prezzo": 139.0,
     "saldo": false,
-    "tipo": ""
+    "tipo": "Knitwear"
    },
    "cortito-dress": {
     "disp": true,
@@ -14050,12 +14050,19 @@
     "prezzo": 20.0,
     "saldo": true
    },
+   "ice-knit-full-zip-brown": {
+    "disp": true,
+    "nome": "Ice Zip-Up Knit Cardigan Brown",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
    "ice-knit-full-zip-burgundy": {
     "disp": true,
-    "nome": "ICE KNIT FULL ZIP BURGUNDY",
-    "prezzo": null,
+    "nome": "Ice Zip-Up Knit Cardigan Burgundy",
+    "prezzo": 159.0,
     "saldo": false,
-    "tipo": ""
+    "tipo": "Knitwear"
    },
    "iconic-logo-leather-jacket-green": {
     "disp": true,
@@ -26756,7 +26763,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -28312,5 +28319,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 13:42:52"
+ "ultimo_controllo": "2026-12-04 13:52:53"
 }
