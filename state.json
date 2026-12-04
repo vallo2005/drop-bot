@@ -127,6 +127,10 @@
     "p": 22.39,
     "s": 30
    },
+   "205161917": {
+    "p": 49.99,
+    "s": 0
+   },
    "205632408": {
     "p": 34.99,
     "s": 0
@@ -179,6 +183,10 @@
     "p": 79.99,
     "s": 0
    },
+   "206543588": {
+    "p": 79.99,
+    "s": 0
+   },
    "206551436": {
     "p": 29.99,
     "s": 0
@@ -186,6 +194,10 @@
    "206877578": {
     "p": 90.0,
     "s": 10
+   },
+   "206945674": {
+    "p": 79.99,
+    "s": 0
    },
    "207040974": {
     "p": 59.0,
@@ -233,6 +245,10 @@
    },
    "207277401": {
     "p": 35.99,
+    "s": 0
+   },
+   "207277459": {
+    "p": 49.99,
     "s": 0
    },
    "207524347": {
@@ -847,6 +863,10 @@
     "p": 39.99,
     "s": 0
    },
+   "209176072": {
+    "p": 39.99,
+    "s": 0
+   },
    "209203701": {
     "p": 29.99,
     "s": 14
@@ -1224,7 +1244,7 @@
     "s": 18
    },
    "209880009": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "209952909": {
@@ -1959,6 +1979,10 @@
     "p": 59.99,
     "s": 0
    },
+   "210885550": {
+    "p": 49.99,
+    "s": 0
+   },
    "210885564": {
     "p": 69.99,
     "s": 0
@@ -2520,8 +2544,8 @@
     "s": 0
    },
    "211018793": {
-    "p": 49.99,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "211018818": {
     "p": 49.99,
@@ -2581,6 +2605,10 @@
    },
    "211050401": {
     "p": 58.99,
+    "s": 0
+   },
+   "211060303": {
+    "p": 67.99,
     "s": 0
    },
    "211060310": {
@@ -5035,6 +5063,10 @@
     "p": 39.99,
     "s": 0
    },
+   "211881165": {
+    "p": 29.99,
+    "s": 0
+   },
    "211886541": {
     "p": 29.99,
     "s": 0
@@ -5048,7 +5080,7 @@
     "s": 0
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -18300,7 +18332,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -20470,7 +20502,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Navy Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -22206,7 +22238,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "masia-ecru-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Masia Ecru Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -24152,7 +24184,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -24894,7 +24926,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27897,7 +27929,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28151,5 +28183,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 07:12:45"
+ "ultimo_controllo": "2026-12-04 07:22:48"
 }
