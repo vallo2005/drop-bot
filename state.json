@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11326,7 +11325,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -13386,7 +13385,7 @@
     "saldo": true
    },
    "double-sleeve-popelin-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Art & Business Shirt",
     "prezzo": 129.0,
     "saldo": false,
@@ -15013,7 +15012,7 @@
     "tipo": "Hoodie"
    },
    "mon-amour-hoodie-color-2": {
-    "disp": false,
+    "disp": true,
     "nome": "Vortex Hoodie Brown",
     "prezzo": 119.0,
     "saldo": false,
@@ -16257,7 +16256,7 @@
     "tipo": ""
    },
    "teddy-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Winner Hoodie Black",
     "prezzo": 119.0,
     "saldo": false,
@@ -18397,7 +18396,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -20007,7 +20006,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -23780,7 +23779,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -24991,7 +24990,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28248,5 +28247,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 10:12:51"
+ "ultimo_controllo": "2026-12-04 10:22:46"
 }
