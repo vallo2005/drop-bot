@@ -15950,7 +15950,7 @@
    "script-cap-olive": {
     "disp": true,
     "nome": "Script Cap Olive",
-    "prezzo": 54.0,
+    "prezzo": 53.9,
     "saldo": false,
     "tipo": "Headwear"
    },
@@ -16430,7 +16430,7 @@
    "the-director-cap-green": {
     "disp": true,
     "nome": "The Director Cap Green",
-    "prezzo": 54.0,
+    "prezzo": 53.9,
     "saldo": false,
     "tipo": "Headwear"
    },
@@ -22272,7 +22272,7 @@
     "tipo": "Woman Pants Premium"
    },
    "mare-taupe-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Mare Taupe Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -26360,7 +26360,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27487,7 +27487,7 @@
     "tipo": "Woman Longsleeve Basic"
    },
    "tap-brown-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Tap Brown Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -28371,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 17:16:50"
+ "ultimo_controllo": "2026-12-04 17:22:49"
 }
