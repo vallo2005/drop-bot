@@ -961,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1316,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -12030,7 +12030,7 @@
     "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Thrill Navy Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
@@ -13155,14 +13155,14 @@
    "classique-cap-dark-green": {
     "disp": true,
     "nome": "Classique Cap Dark Green",
-    "prezzo": 54.0,
+    "prezzo": 49.5,
     "saldo": false,
     "tipo": "Headwear"
    },
    "classique-cap-navy": {
     "disp": true,
     "nome": "Classique Cap Navy",
-    "prezzo": 54.0,
+    "prezzo": 49.5,
     "saldo": false,
     "tipo": "Headwear"
    },
@@ -15021,7 +15021,7 @@
    "mon-amour-cap-brown": {
     "disp": true,
     "nome": "Mon Amour Cap Brown",
-    "prezzo": 54.0,
+    "prezzo": 53.9,
     "saldo": false,
     "tipo": "Headwear"
    },
@@ -15879,6 +15879,13 @@
     "prezzo": 24.0,
     "saldo": true
    },
+   "script-cap-olive": {
+    "disp": true,
+    "nome": "Script Cap Olive",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
+   },
    "sella-fw25-hood-terra-green": {
     "disp": false,
     "nome": "Origins Hoodie Bottle Green",
@@ -16351,6 +16358,13 @@
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "the-director-cap-green": {
+    "disp": true,
+    "nome": "The Director Cap Green",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
    },
    "the-y-necklace-gold": {
     "disp": false,
@@ -28268,5 +28282,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 10:33:05"
+ "ultimo_controllo": "2026-12-04 10:42:46"
 }
