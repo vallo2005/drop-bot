@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1309,7 +1308,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -5853,8 +5852,8 @@
     "s": 0
    },
    "212157951": {
-    "p": 40.5,
-    "s": 10
+    "p": 45.0,
+    "s": 0
    },
    "212162873": {
     "p": 35.99,
@@ -5901,8 +5900,8 @@
     "s": 0
    },
    "212173857": {
-    "p": 40.5,
-    "s": 10
+    "p": 45.0,
+    "s": 0
    },
    "212173914": {
     "p": 33.0,
@@ -5913,8 +5912,8 @@
     "s": 0
    },
    "212174098": {
-    "p": 43.2,
-    "s": 10
+    "p": 48.0,
+    "s": 0
    },
    "212174280": {
     "p": 33.0,
@@ -13807,7 +13806,7 @@
     "saldo": true
    },
    "grand-fullzip-color-2": {
-    "disp": true,
+    "disp": false,
     "nome": "Hammers Zip-Up Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -14297,7 +14296,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-brown-chocolate": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Brown",
     "prezzo": 139.0,
     "saldo": false,
@@ -28198,5 +28197,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 08:12:51"
+ "ultimo_controllo": "2026-12-04 08:22:48"
 }
