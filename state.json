@@ -17117,7 +17117,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -23088,7 +23088,7 @@
     "tipo": "Woman Pants Standard"
    },
    "new-city-yellow-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "New City Yellow Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -24894,7 +24894,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -25356,7 +25356,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 06:42:51"
+ "ultimo_controllo": "2026-12-04 06:52:47"
 }
