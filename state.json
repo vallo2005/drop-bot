@@ -1288,7 +1288,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -18461,7 +18461,7 @@
     "tipo": "Woman Skirt Standard"
    },
    "chameleon-dark-red-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Chameleon Dark Red T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 02:52:45"
+ "ultimo_controllo": "2026-12-04 03:03:23"
 }
