@@ -777,6 +777,10 @@
     "p": 23.99,
     "s": 44
    },
+   "208983775": {
+    "p": 20.99,
+    "s": 51
+   },
    "208983783": {
     "p": 21.99,
     "s": 42
@@ -24333,7 +24337,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -28547,7 +28551,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28801,5 +28805,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 19:21:02"
+ "ultimo_controllo": "2026-12-04 19:31:26"
 }
