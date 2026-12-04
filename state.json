@@ -17698,7 +17698,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -21877,7 +21877,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26035,7 +26035,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28312,5 +28312,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 12:22:47"
+ "ultimo_controllo": "2026-12-04 12:33:03"
 }
