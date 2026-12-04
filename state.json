@@ -965,7 +965,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1320,7 +1320,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -20705,7 +20705,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -22210,7 +22210,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25066,7 +25066,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26312,7 +26312,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28323,5 +28323,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 14:42:51"
+ "ultimo_controllo": "2026-12-04 14:52:48"
 }
