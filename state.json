@@ -1288,7 +1288,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -13760,7 +13760,7 @@
     "saldo": true
    },
    "grand-fullzip-color-2": {
-    "disp": false,
+    "disp": true,
     "nome": "Hammers Zip-Up Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -13807,7 +13807,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -14872,7 +14872,7 @@
     "saldo": true
    },
    "midnight-bomber-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Midnight Bomber Jacket",
     "prezzo": 269.0,
     "saldo": false,
@@ -14923,7 +14923,7 @@
     "saldo": true
    },
    "mon-amour-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Vortex Hoodie Ash",
     "prezzo": 119.0,
     "saldo": false,
@@ -15903,7 +15903,7 @@
     "saldo": true
    },
    "snop-dog-pristine": {
-    "disp": false,
+    "disp": true,
     "nome": "Dogg Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -24894,7 +24894,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 06:22:51"
+ "ultimo_controllo": "2026-12-04 06:33:02"
 }
