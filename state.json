@@ -1288,7 +1288,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -14788,7 +14788,7 @@
     "tipo": "Pants"
    },
    "manrique-zipper-brown-chocolate": {
-    "disp": true,
+    "disp": false,
     "nome": "Voyage Knit Zip-Up Cardigan Brown",
     "prezzo": 159.0,
     "saldo": false,
@@ -17117,7 +17117,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -24152,7 +24152,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 06:52:47"
+ "ultimo_controllo": "2026-12-04 07:03:19"
 }
