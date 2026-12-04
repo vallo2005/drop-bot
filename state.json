@@ -12862,7 +12862,7 @@
     "tipo": "Knitwear"
    },
    "caixota-half-zip-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Navy",
     "prezzo": 149.0,
     "saldo": false,
@@ -13625,7 +13625,7 @@
     "tipo": "Outerwear"
    },
    "federico-wool-full-zip-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Wembley Wool Jacket Grey",
     "prezzo": 219.0,
     "saldo": false,
@@ -22171,7 +22171,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -22192,7 +22192,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25195,7 +25195,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -26672,7 +26672,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26763,7 +26763,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -28065,7 +28065,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28163,7 +28163,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -28319,5 +28319,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 13:52:53"
+ "ultimo_controllo": "2026-12-04 14:03:35"
 }
