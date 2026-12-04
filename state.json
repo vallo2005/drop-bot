@@ -961,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1316,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -11546,8 +11546,8 @@
    "bronca-shadow-pants": {
     "disp": true,
     "nome": "Bronca Shadow Pants",
-    "prezzo": 99.0,
-    "saldo": false
+    "prezzo": 69.0,
+    "saldo": true
    },
    "cami-white-shirt": {
     "disp": true,
@@ -11624,8 +11624,8 @@
    "duster-off-sand-balloon-pants": {
     "disp": true,
     "nome": "Duster Off Sand Balloon Pants",
-    "prezzo": 99.0,
-    "saldo": false
+    "prezzo": 69.0,
+    "saldo": true
    },
    "endless-off-sand-oversized-tee": {
     "disp": true,
@@ -11714,8 +11714,8 @@
    "jop-shadow-denim-pants": {
     "disp": true,
     "nome": "Jop Shadow Denim Pants",
-    "prezzo": 99.0,
-    "saldo": false
+    "prezzo": 69.0,
+    "saldo": true
    },
    "kai-navy-zipper-knit": {
     "disp": true,
@@ -17621,7 +17621,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bentley-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -18594,7 +18594,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "casona-green-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Green Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -18867,7 +18867,7 @@
     "tipo": "Man Shorts Denim"
    },
    "cindy-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -21884,7 +21884,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -22206,7 +22206,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25195,7 +25195,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -28315,9 +28315,9 @@
   "https://5mc2.com": 263,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 0,
-  "https://emestudios.com/it/it": 2,
+  "https://emestudios.com/it/it": 5,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 14:22:52"
+ "ultimo_controllo": "2026-12-04 14:33:14"
 }
