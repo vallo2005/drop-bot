@@ -867,6 +867,10 @@
     "p": 39.99,
     "s": 0
    },
+   "209203650": {
+    "p": 16.99,
+    "s": 60
+   },
    "209203701": {
     "p": 29.99,
     "s": 14
@@ -11230,7 +11234,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -12861,9 +12865,23 @@
     "saldo": false,
     "tipo": "Shirts & Polos"
    },
+   "candem-knit-sweater-beige": {
+    "disp": true,
+    "nome": "Candem Knit Sweater Beige",
+    "prezzo": 149.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
    "candem-knit-sweater-brown": {
     "disp": true,
     "nome": "Candem Knit Sweater Brown",
+    "prezzo": 149.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
+   "candem-knit-sweater-grey": {
+    "disp": true,
+    "nome": "Candem Knit Sweater Grey",
     "prezzo": 149.0,
     "saldo": false,
     "tipo": "Knitwear"
@@ -16611,6 +16629,20 @@
     "saldo": false,
     "tipo": "Outerwear"
    },
+   "windbreaker-jacket-black-26": {
+    "disp": true,
+    "nome": "Windbreaker Jacket Black 26",
+    "prezzo": 189.0,
+    "saldo": false,
+    "tipo": "Outerwear"
+   },
+   "windbreaker-jacket-brown-26": {
+    "disp": true,
+    "nome": "Windbreaker Jacket Brown 26",
+    "prezzo": 189.0,
+    "saldo": false,
+    "tipo": "Outerwear"
+   },
    "winnie-hood-marshmallow": {
     "disp": false,
     "nome": "Teddy Hood Marshmallow",
@@ -17594,7 +17626,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -21192,7 +21224,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "jonesy-dark-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Jonesy Dark Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -25931,7 +25963,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28208,5 +28240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 09:25:00"
+ "ultimo_controllo": "2026-12-04 09:33:01"
 }
