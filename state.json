@@ -965,7 +965,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1324,7 +1324,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -24827,7 +24827,7 @@
     "tipo": "Man T-Shirt Football"
    },
    "polar-brown-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Polar Brown Scarf",
     "prezzo": 69.0,
     "saldo": false,
@@ -26724,7 +26724,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28371,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 17:12:50"
+ "ultimo_controllo": "2026-12-04 17:16:50"
 }
