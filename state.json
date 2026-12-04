@@ -16814,7 +16814,7 @@
     "tipo": ""
    },
    "teddy-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "Winner Hoodie Black",
     "prezzo": 119.0,
     "saldo": false,
@@ -28833,5 +28833,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 21:31:26"
+ "ultimo_controllo": "2026-12-04 21:41:10"
 }
