@@ -10274,7 +10274,7 @@
     "tipo": "Underwear"
    },
    "gleenwood-plaid-tartan-shirt-black-white": {
-    "disp": false,
+    "disp": true,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT BLACK & WHITE",
     "prezzo": 85.0,
     "saldo": false,
@@ -11282,7 +11282,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -11373,7 +11373,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -14971,6 +14971,13 @@
     "prezzo": null,
     "saldo": false,
     "tipo": ""
+   },
+   "marble-hoodie-beige": {
+    "disp": true,
+    "nome": "Marble Hoodie Beige",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "marble-hoodie-navy": {
     "disp": true,
@@ -18681,7 +18688,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "chamise-checkered-burgundy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Chamise Checkered Burgundy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -28364,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 16:22:44"
+ "ultimo_controllo": "2026-12-04 16:33:04"
 }
