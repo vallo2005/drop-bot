@@ -11373,7 +11373,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -18170,7 +18170,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bullet-pink-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bullet Pink Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -20718,7 +20718,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -20753,7 +20753,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -22258,7 +22258,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -22335,7 +22335,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -25114,7 +25114,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28371,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 16:52:46"
+ "ultimo_controllo": "2026-12-04 17:03:26"
 }
