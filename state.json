@@ -1308,7 +1308,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -20502,7 +20502,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS Navy Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -22238,7 +22238,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "masia-ecru-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Masia Ecru Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -24926,7 +24926,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28183,5 +28183,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 07:22:48"
+ "ultimo_controllo": "2026-12-04 07:33:09"
 }
