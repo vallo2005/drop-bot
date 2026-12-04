@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11234,7 +11235,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -12344,7 +12345,7 @@
     "tipo": ""
    },
    "antillas-lonsgleeve-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -12566,7 +12567,7 @@
     "tipo": "Hoodie"
    },
    "beast-zip-up-hoodie-navy-camo": {
-    "disp": false,
+    "disp": true,
     "nome": "Beast Zip-Up Hoodie Navy Camo",
     "prezzo": 129.0,
     "saldo": false,
@@ -13842,7 +13843,7 @@
     "tipo": "Hoodie"
    },
    "grand-fullzip-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Hammers Zip-Up Navy",
     "prezzo": 129.0,
     "saldo": false,
@@ -14256,7 +14257,7 @@
     "saldo": true
    },
    "la-posada-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "La Posada Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -14332,7 +14333,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-brown-chocolate": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Brown",
     "prezzo": 139.0,
     "saldo": false,
@@ -15399,7 +15400,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -16116,7 +16117,7 @@
     "tipo": "Woman Top"
    },
    "sullivan-long-sleeve-body": {
-    "disp": false,
+    "disp": true,
     "nome": "Sullivan Long-Sleeve Body",
     "prezzo": 69.0,
     "saldo": false,
@@ -16630,7 +16631,7 @@
     "saldo": true
    },
    "windbreaker-dakota-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Windbreaker Jacket Brown",
     "prezzo": 199.0,
     "saldo": false,
@@ -16638,14 +16639,14 @@
    },
    "windbreaker-jacket-black-26": {
     "disp": true,
-    "nome": "Windbreaker Jacket Black 26",
+    "nome": "Windbreaker Jacket Black",
     "prezzo": 189.0,
     "saldo": false,
     "tipo": "Outerwear"
    },
    "windbreaker-jacket-brown-26": {
     "disp": true,
-    "nome": "Windbreaker Jacket Brown 26",
+    "nome": "Windbreaker Jacket Brown",
     "prezzo": 189.0,
     "saldo": false,
     "tipo": "Outerwear"
@@ -17633,7 +17634,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -20566,7 +20567,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Navy Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -21231,7 +21232,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "jonesy-dark-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Jonesy Dark Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -28247,5 +28248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 09:42:52"
+ "ultimo_controllo": "2026-12-04 09:53:20"
 }
