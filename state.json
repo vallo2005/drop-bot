@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-01 08:31"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11191,7 +11192,7 @@
     "tipo": "Skirt woman"
    },
    "swing-sweatpants-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "SWING SWEATPANTS NAVY",
     "prezzo": 79.0,
     "saldo": false,
@@ -15805,7 +15806,7 @@
     "tipo": "T-Shirt"
    },
    "riverdale-long-sleeve-tee-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Riverdale Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -20774,7 +20775,7 @@
     "tipo": "Man Work Jacket"
    },
    "havana-bracelet-ag": {
-    "disp": false,
+    "disp": true,
     "nome": "Havana Bracelet AG",
     "prezzo": 59.0,
     "saldo": false,
@@ -22272,7 +22273,7 @@
     "tipo": "Woman Pants Premium"
    },
    "mare-taupe-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Mare Taupe Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -28371,5 +28372,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 17:22:49"
+ "ultimo_controllo": "2026-12-04 17:33:58"
 }
