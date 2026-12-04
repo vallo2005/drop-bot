@@ -10185,7 +10185,7 @@
     "tipo": "Camisas manga larga"
    },
    "gleenwood-plaid-tartan-shirt-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT PINK",
     "prezzo": 85.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 03:12:46"
+ "ultimo_controllo": "2026-12-04 03:22:46"
 }
