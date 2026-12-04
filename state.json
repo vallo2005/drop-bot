@@ -12832,7 +12832,7 @@
     "tipo": "Knitwear"
    },
    "caixota-half-zip-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Navy",
     "prezzo": 149.0,
     "saldo": false,
@@ -17598,7 +17598,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -19460,7 +19460,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "date-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Date Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -20664,7 +20664,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -22134,7 +22134,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -22302,7 +22302,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -25165,7 +25165,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -27944,7 +27944,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -28282,5 +28282,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 10:42:46"
+ "ultimo_controllo": "2026-12-04 10:52:43"
 }
