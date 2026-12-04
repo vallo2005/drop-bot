@@ -1320,7 +1320,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -10270,7 +10270,7 @@
     "tipo": "Underwear"
    },
    "gleenwood-plaid-tartan-shirt-black-white": {
-    "disp": false,
+    "disp": true,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT BLACK & WHITE",
     "prezzo": 85.0,
     "saldo": false,
@@ -11278,7 +11278,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -16423,6 +16423,27 @@
     "saldo": false,
     "tipo": "Headwear"
    },
+   "the-promotion-knit-sweater-beige": {
+    "disp": true,
+    "nome": "The Promotion Knit Sweater Brown",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
+   "the-promotion-knit-sweater-khaki": {
+    "disp": true,
+    "nome": "The Promotion Knit Sweater Beige",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
+   "the-promotion-knit-sweater-pink": {
+    "disp": true,
+    "nome": "The Promotion Knit Sweater Pink",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
    "the-y-necklace-gold": {
     "disp": false,
     "nome": "Bless Necklace Gold",
@@ -20518,7 +20539,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -25082,7 +25103,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26328,7 +26349,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26692,7 +26713,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28183,7 +28204,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -28339,5 +28360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 15:33:03"
+ "ultimo_controllo": "2026-12-04 15:42:45"
 }
