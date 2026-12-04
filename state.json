@@ -961,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1316,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -13152,6 +13152,20 @@
     "prezzo": 29.0,
     "saldo": true
    },
+   "classique-cap-dark-green": {
+    "disp": true,
+    "nome": "Classique Cap Dark Green",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
+   },
+   "classique-cap-navy": {
+    "disp": true,
+    "nome": "Classique Cap Navy",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
+   },
    "classique-cap-red-ss26": {
     "disp": false,
     "nome": "Classique Cap Red",
@@ -15003,6 +15017,13 @@
     "nome": "Momma´S Dinner Knit Sweater",
     "prezzo": 44.0,
     "saldo": true
+   },
+   "mon-amour-cap-brown": {
+    "disp": true,
+    "nome": "Mon Amour Cap Brown",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
    },
    "mon-amour-hoodie-black": {
     "disp": true,
@@ -24990,7 +25011,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -25025,7 +25046,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28247,5 +28268,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 10:22:46"
+ "ultimo_controllo": "2026-12-04 10:33:05"
 }
