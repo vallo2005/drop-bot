@@ -13857,7 +13857,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -28201,5 +28201,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 08:33:03"
+ "ultimo_controllo": "2026-12-04 08:42:50"
 }
