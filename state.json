@@ -8052,7 +8052,7 @@
     "tipo": ""
    },
    "orion-blue-crew-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Orion Blue Crew Hoodie",
     "prezzo": 105.0,
     "saldo": false,
@@ -19017,7 +19017,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "carrera-brown-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Carrera Brown Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -26556,7 +26556,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28579,7 +28579,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28833,5 +28833,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 20:51:12"
+ "ultimo_controllo": "2026-12-04 20:59:48"
 }
