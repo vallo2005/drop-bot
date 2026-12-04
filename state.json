@@ -967,7 +967,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1326,7 +1326,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -10480,7 +10480,7 @@
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -26412,7 +26412,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -26790,7 +26790,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28645,7 +28645,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -28801,5 +28801,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 19:01:49"
+ "ultimo_controllo": "2026-12-04 19:11:09"
 }
