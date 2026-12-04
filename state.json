@@ -961,7 +961,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1316,7 +1316,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -13463,6 +13463,13 @@
     "prezzo": 64.0,
     "saldo": true
    },
+   "empanada-bag": {
+    "disp": true,
+    "nome": "Luna Leather Bag",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Bags & Leather Gods"
+   },
    "empire-cap": {
     "disp": true,
     "nome": "Empire Cap",
@@ -14332,7 +14339,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Green",
     "prezzo": 139.0,
     "saldo": false,
@@ -27986,7 +27993,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28240,5 +28247,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 09:33:01"
+ "ultimo_controllo": "2026-12-04 09:42:52"
 }
