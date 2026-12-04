@@ -1320,7 +1320,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -15735,7 +15735,7 @@
     "tipo": "T-Shirt"
    },
    "rallitas-longlseeve-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "Sailor Long-Sleeve Tee Pink",
     "prezzo": 69.0,
     "saldo": false,
@@ -15787,7 +15787,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 69.0,
     "saldo": false,
@@ -20371,7 +20371,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26328,7 +26328,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28339,5 +28339,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 15:23:57"
+ "ultimo_controllo": "2026-12-04 15:33:03"
 }
