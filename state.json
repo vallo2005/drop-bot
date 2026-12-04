@@ -12596,7 +12596,7 @@
     "tipo": "Hoodie"
    },
    "beast-zip-up-hoodie-navy-camo": {
-    "disp": true,
+    "disp": false,
     "nome": "Beast Zip-Up Hoodie Navy Camo",
     "prezzo": 129.0,
     "saldo": false,
@@ -18587,7 +18587,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "casona-green-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Green Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -18860,7 +18860,7 @@
     "tipo": "Man Shorts Denim"
    },
    "cindy-green-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Cindy Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -28312,5 +28312,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 12:42:50"
+ "ultimo_controllo": "2026-12-04 12:52:47"
 }
