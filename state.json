@@ -12262,7 +12262,7 @@
     "tipo": "Headwear"
    },
    "amor-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Amor Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -12733,7 +12733,7 @@
     "tipo": "T-Shirt"
    },
    "bushwick-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Bushwick Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -14707,7 +14707,7 @@
     "tipo": "T-Shirt"
    },
    "love-wins-pristine": {
-    "disp": false,
+    "disp": true,
     "nome": "Love Wins Tee Ivory",
     "prezzo": 54.0,
     "saldo": false,
@@ -15627,7 +15627,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 69.0,
     "saldo": false,
@@ -15648,7 +15648,7 @@
     "tipo": "T-Shirt"
    },
    "romantic-double-face-jk-beige-houndstooth": {
-    "disp": false,
+    "disp": true,
     "nome": "Fleetwood Double Face Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -15945,7 +15945,7 @@
     "tipo": "T-Shirt"
    },
    "soho-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Soho Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -28151,5 +28151,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 06:03:15"
+ "ultimo_controllo": "2026-12-04 06:12:44"
 }
