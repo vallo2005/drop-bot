@@ -10050,7 +10050,7 @@
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -11373,7 +11373,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -18170,7 +18170,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bullet-pink-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bullet Pink Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -20718,7 +20718,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -20753,7 +20753,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -20774,7 +20774,7 @@
     "tipo": "Man Work Jacket"
    },
    "havana-bracelet-ag": {
-    "disp": true,
+    "disp": false,
     "nome": "Havana Bracelet AG",
     "prezzo": 59.0,
     "saldo": false,
@@ -25114,7 +25114,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -25247,7 +25247,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -26724,7 +26724,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -28371,5 +28371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 16:42:46"
+ "ultimo_controllo": "2026-12-04 16:52:46"
 }
