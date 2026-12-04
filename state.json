@@ -10083,7 +10083,7 @@
     "tipo": "Hoodies woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -10454,7 +10454,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -11728,7 +11728,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -16244,7 +16244,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": true,
+    "disp": false,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 69.0,
     "saldo": false,
@@ -24433,7 +24433,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oak-light-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Oak Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -28817,5 +28817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 20:11:07"
+ "ultimo_controllo": "2026-12-04 20:21:12"
 }
