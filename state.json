@@ -965,7 +965,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358708": {
     "p": 52.99,
@@ -1320,7 +1320,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -3195,6 +3195,10 @@
     "p": 175.99,
     "s": 0
    },
+   "211302043": {
+    "p": 162.99,
+    "s": 0
+   },
    "211302110": {
     "p": 187.99,
     "s": 0
@@ -3317,6 +3321,10 @@
    },
    "211320406": {
     "p": 96.99,
+    "s": 0
+   },
+   "211320510": {
+    "p": 85.99,
     "s": 0
    },
    "211328754": {
@@ -5315,6 +5323,10 @@
     "p": 75.0,
     "s": 0
    },
+   "211926219": {
+    "p": 45.95,
+    "s": 0
+   },
    "211937995": {
     "p": 31.95,
     "s": 20
@@ -5789,6 +5801,10 @@
    },
    "212064252": {
     "p": 39.99,
+    "s": 0
+   },
+   "212068748": {
+    "p": 34.99,
     "s": 0
    },
    "212072167": {
@@ -14170,7 +14186,7 @@
     "tipo": "Hoodie"
    },
    "jinju-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Jinju Hoodie Navy",
     "prezzo": 129.0,
     "saldo": false,
@@ -14272,7 +14288,7 @@
     "saldo": true
    },
    "kim-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Kim Zip-Up Hoodie",
     "prezzo": 129.0,
     "saldo": false,
@@ -17289,7 +17305,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -22196,7 +22212,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -25101,7 +25117,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -26767,7 +26783,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -26781,7 +26797,7 @@
     "tipo": "Man Belt Standard"
    },
    "speck-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -28323,5 +28339,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 14:52:48"
+ "ultimo_controllo": "2026-12-04 15:03:21"
 }
