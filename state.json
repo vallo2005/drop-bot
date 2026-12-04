@@ -965,7 +965,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358708": {
     "p": 52.99,
@@ -1122,6 +1122,10 @@
    "209561276": {
     "p": 23.99,
     "s": 20
+   },
+   "209561339": {
+    "p": 9.49,
+    "s": 75
    },
    "209573216": {
     "p": 43.19,
@@ -1320,7 +1324,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -9780,7 +9784,7 @@
     "tipo": "Hoodies"
    },
    "cold-beanie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD BEANIE BLACK",
     "prezzo": 35.0,
     "saldo": false,
@@ -24361,7 +24365,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28360,5 +28364,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 15:52:45"
+ "ultimo_controllo": "2026-12-04 16:03:21"
 }
