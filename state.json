@@ -18594,7 +18594,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "casona-green-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Green Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -19497,7 +19497,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "date-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Date Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -20736,7 +20736,7 @@
     "tipo": "Man Jewelry Bracelet"
    },
    "heraldic-ag-ring": {
-    "disp": false,
+    "disp": true,
     "nome": "Heraldic AG Ring",
     "prezzo": 49.0,
     "saldo": false,
@@ -22360,7 +22360,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -25202,7 +25202,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -28319,5 +28319,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 14:03:35"
+ "ultimo_controllo": "2026-12-04 14:12:43"
 }
