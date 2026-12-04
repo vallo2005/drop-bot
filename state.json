@@ -3899,6 +3899,10 @@
     "p": 28.99,
     "s": 0
    },
+   "211514867": {
+    "p": 33.99,
+    "s": 0
+   },
    "211514894": {
     "p": 36.99,
     "s": 0
@@ -22349,7 +22353,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -28308,5 +28312,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 12:03:16"
+ "ultimo_controllo": "2026-12-04 12:12:48"
 }
