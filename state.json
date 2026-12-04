@@ -287,6 +287,10 @@
     "p": 27.99,
     "s": 35
    },
+   "208009400": {
+    "p": 42.99,
+    "s": 16
+   },
    "208009424": {
     "p": 42.99,
     "s": 16
@@ -9637,7 +9641,7 @@
     "tipo": "Hoodies woman"
    },
    "bling-sweatpants-black": {
-    "disp": true,
+    "disp": false,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -10008,7 +10012,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -18170,7 +18174,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bullet-pink-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bullet Pink Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -20550,7 +20554,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -20718,7 +20722,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28371,5 +28375,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 18:42:49"
+ "ultimo_controllo": "2026-12-04 18:52:48"
 }
