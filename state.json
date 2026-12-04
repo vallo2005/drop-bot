@@ -18587,7 +18587,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "casona-green-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Green Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -18860,7 +18860,7 @@
     "tipo": "Man Shorts Denim"
    },
    "cindy-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -21877,7 +21877,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-burgundy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -22276,7 +22276,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -28058,7 +28058,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28312,5 +28312,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 12:33:03"
+ "ultimo_controllo": "2026-12-04 12:42:50"
 }
