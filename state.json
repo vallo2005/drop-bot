@@ -12821,7 +12821,7 @@
     "saldo": true
    },
    "caixota-half-zip-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Ivory",
     "prezzo": 149.0,
     "saldo": false,
@@ -12988,7 +12988,7 @@
     "tipo": "T-Shirt"
    },
    "chanel-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Scotch Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -13810,7 +13810,7 @@
     "saldo": true
    },
    "grand-fullzip-color-2": {
-    "disp": false,
+    "disp": true,
     "nome": "Hammers Zip-Up Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -13857,7 +13857,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -14076,7 +14076,7 @@
     "tipo": "Bags & Leather Gods"
    },
    "jinju-hoodie-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Jinju Hoodie Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -14327,7 +14327,7 @@
     "saldo": true
    },
    "liberty-pants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Liberty Pants Black",
     "prezzo": 129.0,
     "saldo": false,
@@ -14750,7 +14750,7 @@
     "tipo": "Knitwear"
    },
    "love-wins-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Love Wins Tee Brown",
     "prezzo": 54.0,
     "saldo": false,
@@ -14790,7 +14790,7 @@
     "tipo": ""
    },
    "macarroni-knit-polo-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Candem Knit Sweater Green",
     "prezzo": 149.0,
     "saldo": false,
@@ -14838,7 +14838,7 @@
     "tipo": "Pants"
    },
    "manrique-zipper-brown-chocolate": {
-    "disp": false,
+    "disp": true,
     "nome": "Voyage Knit Zip-Up Cardigan Brown",
     "prezzo": 159.0,
     "saldo": false,
@@ -15219,7 +15219,7 @@
     "saldo": true
    },
    "orti-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Groucho Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -15730,7 +15730,7 @@
     "saldo": true
    },
    "rose-denim-print": {
-    "disp": false,
+    "disp": true,
     "nome": "Roxy Shirt",
     "prezzo": 129.0,
     "saldo": false,
@@ -15988,7 +15988,7 @@
     "tipo": "Knitwear"
    },
    "soho-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Soho Tee Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -22165,7 +22165,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -27947,7 +27947,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -28201,5 +28201,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-04 09:03:20"
+ "ultimo_controllo": "2026-12-04 09:12:51"
 }
