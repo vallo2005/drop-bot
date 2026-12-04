@@ -62,7 +62,29 @@ def trova_chat(token):
     return None
 
 
+CERVELLO_URL = "https://script.google.com/macros/s/AKfycbwvPNaTZ6P-V83P4-_UaMsSNh8fTQx5VsG5LMuWYbEHWN1AMWAJ5MfjGtv3lZWmsVjknA/exec"
+
+
+def cervello(testo):
+    """Copia l'avviso nella dashboard Cervello (card Drop-bot + notifica push). Serve il segreto CERVELLO_KEY."""
+    key = os.environ.get("CERVELLO_KEY")
+    if not key:
+        return
+    import re
+    pulito = re.sub(r"<[^>]+>", "", testo).strip()
+    righe = [r for r in pulito.splitlines() if r.strip()]
+    titolo = (righe[0] if righe else "Drop-bot")[:110]
+    corpo = "\n".join(righe[1:])[:1400]
+    body = json.dumps({"fn": "pushBot", "k": key, "args": ["drop", titolo, corpo]}).encode()
+    try:
+        req = urllib.request.Request(CERVELLO_URL, data=body, headers={"Content-Type": "text/plain"})
+        urllib.request.urlopen(req, timeout=30).read()
+    except Exception as e:
+        print("Errore Cervello:", e, file=sys.stderr)
+
+
 def telegram(testo):
+    cervello(testo)
     token = os.environ.get("TELEGRAM_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID") or CHAT["id"]
     if not token or not chat:

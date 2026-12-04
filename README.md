@@ -21,7 +21,7 @@ Modifica `config.json` direttamente su GitHub (icona della matita):
 Per una marca Shopify: `{ "nome": "...", "sito": "https://..." }` (funziona se `https://sito/products.json` mostra del testo con "products").
 
 ## Segreti necessari
-Settings → Secrets and variables → Actions: `TELEGRAM_TOKEN` (token di BotFather) e `TELEGRAM_CHAT_ID`.
+Settings → Secrets and variables → Actions: `TELEGRAM_TOKEN` (token di BotFather) e `TELEGRAM_CHAT_ID`. Facoltativo: `CERVELLO_KEY` per copiare gli avvisi nella dashboard Cervello (chiave nell'email "Cervello – chiave per i bot").
 
 ## Note
 - GitHub a volte ritarda i controlli programmati di 5-15 minuti. Per precisione al minuto, fai chiamare il workflow da cron-job.org (`workflow_dispatch`).
