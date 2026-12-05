@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1353,6 +1352,10 @@
    "210047353": {
     "p": 204.99,
     "s": 0
+   },
+   "210080306": {
+    "p": 20.99,
+    "s": 34
    },
    "210080323": {
     "p": 28.79,
@@ -5203,6 +5206,10 @@
     "s": 0
    },
    "211854603": {
+    "p": 39.95,
+    "s": 0
+   },
+   "211854635": {
     "p": 39.95,
     "s": 0
    },
@@ -25035,7 +25042,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -29034,5 +29041,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-05 12:41:36"
+ "ultimo_controllo": "2026-12-05 12:51:10"
 }
