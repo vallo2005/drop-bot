@@ -12377,6 +12377,12 @@
     "prezzo": 55.0,
     "saldo": false
    },
+   "lauryn-klein-tee": {
+    "disp": true,
+    "nome": "Lauryn Klein Tee",
+    "prezzo": 55.0,
+    "saldo": false
+   },
    "ledger-raw-denim-pants": {
     "disp": true,
     "nome": "Ledger Raw Denim Pants",
@@ -12388,6 +12394,18 @@
     "nome": "Louise Beige Half Zip Fleece",
     "prezzo": 99.0,
     "saldo": false
+   },
+   "luk-forest-long-sleeve": {
+    "disp": true,
+    "nome": "Luk Forest Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "luk-navy-long-sleeve": {
+    "disp": true,
+    "nome": "Luk Navy Long Sleeve",
+    "prezzo": 45.0,
+    "saldo": true
    },
    "marty-burgundy-full-zip": {
     "disp": true,
@@ -12431,6 +12449,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "misty-squared-windbreaker-jacket": {
+    "disp": true,
+    "nome": "Misty Squared Windbreaker Jacket",
+    "prezzo": 149.0,
+    "saldo": false
+   },
    "modesta-black-vest": {
     "disp": true,
     "nome": "Modesta Black Vest",
@@ -12458,6 +12482,12 @@
    "nightmare-forest-full-zip": {
     "disp": true,
     "nome": "Nightmare Forest Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "nightmare-shadow-full-zip": {
+    "disp": true,
+    "nome": "Nightmare Shadow Full Zip",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -12771,6 +12801,12 @@
     "disp": true,
     "nome": "Webster Lilac Puffer",
     "prezzo": 229.0,
+    "saldo": false
+   },
+   "webster-yellow-kids-puffer": {
+    "disp": true,
+    "nome": "Webster Yellow Kids Puffer",
+    "prezzo": 109.0,
     "saldo": false
    },
    "webster-yellow-puffer": {
@@ -28985,9 +29021,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 0,
-  "https://emestudios.com/it/it": 5,
+  "https://emestudios.com/it/it": 6,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-05 11:21:08"
+ "ultimo_controllo": "2026-12-05 11:31:24"
 }
