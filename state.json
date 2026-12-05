@@ -3041,6 +3041,10 @@
     "p": 53.99,
     "s": 0
    },
+   "211180907": {
+    "p": 110.0,
+    "s": 0
+   },
    "211184132": {
     "p": 216.99,
     "s": 0
@@ -4883,6 +4887,10 @@
    },
    "211795181": {
     "p": 39.99,
+    "s": 0
+   },
+   "211795255": {
+    "p": 54.99,
     "s": 0
    },
    "211795282": {
@@ -21370,7 +21378,7 @@
     "tipo": "Man Jewelry Bracelet"
    },
    "heraldic-ag-ring": {
-    "disp": true,
+    "disp": false,
     "nome": "Heraldic AG Ring",
     "prezzo": 49.0,
     "saldo": false,
@@ -28953,5 +28961,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-05 08:41:06"
+ "ultimo_controllo": "2026-12-05 08:51:13"
 }
