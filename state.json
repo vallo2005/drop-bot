@@ -26170,7 +26170,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -28965,5 +28965,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-05 09:11:10"
+ "ultimo_controllo": "2026-12-05 09:21:11"
 }
