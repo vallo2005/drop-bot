@@ -1019,7 +1019,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -1402,7 +1402,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -21497,7 +21497,7 @@
     "tipo": "Man Work Jacket"
    },
    "havana-bracelet-ag": {
-    "disp": true,
+    "disp": false,
     "nome": "Havana Bracelet AG",
     "prezzo": 59.0,
     "saldo": false,
@@ -29094,5 +29094,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-06 16:11:09"
+ "ultimo_controllo": "2026-12-06 16:21:07"
 }
