@@ -15759,7 +15759,7 @@
     "saldo": true
    },
    "midnight-bomber-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Midnight Bomber Jacket",
     "prezzo": 269.0,
     "saldo": false,
@@ -29094,5 +29094,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-06 12:21:13"
+ "ultimo_controllo": "2026-12-06 12:31:24"
 }
