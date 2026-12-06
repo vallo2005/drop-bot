@@ -10736,7 +10736,7 @@
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -29093,5 +29093,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-06 09:21:08"
+ "ultimo_controllo": "2026-12-06 09:31:22"
 }
