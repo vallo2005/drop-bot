@@ -263,7 +263,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "p": 64.99,
@@ -1047,7 +1047,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -14758,7 +14758,7 @@
     "tipo": "Hoodie"
    },
    "grand-fullzip-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Hammers Zip-Up Navy",
     "prezzo": 129.0,
     "saldo": false,
@@ -18605,7 +18605,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -26942,7 +26942,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -29219,5 +29219,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 14:11:12"
+ "ultimo_controllo": "2026-12-07 14:21:14"
 }
