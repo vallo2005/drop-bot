@@ -11426,7 +11426,7 @@
     "tipo": "Underwear"
    },
    "novel-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOVEL HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -13261,7 +13261,7 @@
    },
    "aspen-knit": {
     "disp": true,
-    "nome": "Aspen Knit Sweater Navy",
+    "nome": "Aspen Knit Sweater",
     "prezzo": 159.0,
     "saldo": false,
     "tipo": "Knitwear"
@@ -23067,7 +23067,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -29194,5 +29194,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 12:12:10"
+ "ultimo_controllo": "2026-12-07 12:21:13"
 }
