@@ -12932,6 +12932,12 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "way-off-sand-knit-sweater": {
+    "disp": true,
+    "nome": "Way Off Sand Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "way-washed-navy-knit-sweater": {
     "disp": true,
     "nome": "Way Washed Navy Knit Sweater",
@@ -24704,7 +24710,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -28918,7 +28924,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -29172,5 +29178,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 10:41:09"
+ "ultimo_controllo": "2026-12-07 10:51:09"
 }
