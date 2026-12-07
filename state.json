@@ -1043,7 +1043,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -4827,6 +4827,10 @@
     "p": 25.99,
     "s": 0
    },
+   "211718887": {
+    "p": 129.0,
+    "s": 0
+   },
    "211719237": {
     "p": 129.0,
     "s": 0
@@ -6366,6 +6370,10 @@
    },
    "212181658": {
     "p": 29.99,
+    "s": 0
+   },
+   "212198380": {
+    "p": 35.99,
     "s": 0
    },
    "212226743": {
@@ -18152,7 +18160,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27896,7 +27904,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -29186,5 +29194,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 12:01:45"
+ "ultimo_controllo": "2026-12-07 12:11:15"
 }
