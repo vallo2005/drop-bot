@@ -24984,7 +24984,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "original-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Original Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29172,5 +29172,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 10:11:07"
+ "ultimo_controllo": "2026-12-07 10:21:06"
 }
