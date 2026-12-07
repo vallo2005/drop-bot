@@ -13705,6 +13705,27 @@
     "prezzo": 39.0,
     "saldo": true
    },
+   "caixa-cotton-ecru": {
+    "disp": true,
+    "nome": "Wavy Knit Sweater Ecru",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
+   "caixa-cotton-light-blue": {
+    "disp": true,
+    "nome": "Wavy Knit Sweater Light Blue",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
+   "caixa-cotton-toffee": {
+    "disp": true,
+    "nome": "Wavy Knit Sweater Beige",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Knitwear"
+   },
    "caixota-half-zip-burgundy": {
     "disp": true,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Ivory",
@@ -29198,5 +29219,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 12:31:27"
+ "ultimo_controllo": "2026-12-07 12:41:13"
 }
