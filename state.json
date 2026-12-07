@@ -13694,7 +13694,7 @@
     "saldo": true
    },
    "caixota-half-zip-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Ivory",
     "prezzo": 149.0,
     "saldo": false,
@@ -15301,7 +15301,7 @@
     "saldo": true
    },
    "little-italy-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Little Italy Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -16613,7 +16613,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 69.0,
     "saldo": false,
@@ -16931,7 +16931,7 @@
     "tipo": "Knitwear"
    },
    "soho-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Soho Tee Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -18152,7 +18152,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -27896,7 +27896,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -29186,5 +29186,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 11:51:10"
+ "ultimo_controllo": "2026-12-07 12:01:45"
 }
