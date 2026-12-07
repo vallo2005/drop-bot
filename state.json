@@ -2599,8 +2599,8 @@
     "s": 0
    },
    "211018113": {
-    "p": 39.99,
-    "s": 0
+    "p": 31.95,
+    "s": 20
    },
    "211018115": {
     "p": 39.95,
@@ -9953,7 +9953,7 @@
     "tipo": "JACKETS"
    },
    "patchwork-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "PATCHWORK FLEECE BLACK",
     "prezzo": 125.0,
     "saldo": false,
@@ -12860,7 +12860,7 @@
     "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Thrill Navy Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
@@ -29159,5 +29159,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 07:11:11"
+ "ultimo_controllo": "2026-12-07 07:21:07"
 }
