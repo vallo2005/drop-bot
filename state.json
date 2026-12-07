@@ -385,6 +385,10 @@
     "p": 42.99,
     "s": 19
    },
+   "208036253": {
+    "p": 47.99,
+    "s": 9
+   },
    "208037003": {
     "p": 41.99,
     "s": 16
@@ -11363,7 +11367,7 @@
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
-    "disp": true,
+    "disp": false,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
     "prezzo": 35.0,
     "saldo": false,
@@ -11426,7 +11430,7 @@
     "tipo": "Underwear"
    },
    "novel-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "NOVEL HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -12210,7 +12214,7 @@
     "tipo": "Socks"
    },
    "worldwide-stars-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -29194,5 +29198,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 12:21:13"
+ "ultimo_controllo": "2026-12-07 12:31:27"
 }
