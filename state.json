@@ -12158,7 +12158,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -18535,7 +18535,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -20852,7 +20852,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -28965,7 +28965,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -29219,5 +29219,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 17:11:14"
+ "ultimo_controllo": "2026-12-07 17:12:36"
 }
