@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -577,6 +576,10 @@
    "208683922": {
     "p": 24.99,
     "s": 34
+   },
+   "208705046": {
+    "p": 38.69,
+    "s": 10
    },
    "208705731": {
     "p": 14.99,
@@ -3149,8 +3152,8 @@
     "s": 0
    },
    "211180907": {
-    "p": 110.0,
-    "s": 0
+    "p": 84.99,
+    "s": 23
    },
    "211184132": {
     "p": 216.99,
@@ -29240,5 +29243,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-07 22:32:44"
+ "ultimo_controllo": "2026-12-07 22:41:08"
 }
