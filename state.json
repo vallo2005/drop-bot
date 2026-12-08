@@ -1450,7 +1450,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -10555,7 +10555,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "BUNKER BOMBER OFF-WHITE",
     "prezzo": 145.0,
     "saldo": false,
@@ -10947,7 +10947,7 @@
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -11696,7 +11696,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -18302,7 +18302,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29336,5 +29336,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 12:21:12"
+ "ultimo_controllo": "2026-12-08 12:31:28"
 }
