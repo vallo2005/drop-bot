@@ -10950,7 +10950,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -15253,7 +15253,7 @@
     "saldo": true
    },
    "kim-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Kim Zip-Up Hoodie",
     "prezzo": 129.0,
     "saldo": false,
@@ -18298,7 +18298,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -19481,7 +19481,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -27685,7 +27685,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29332,5 +29332,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 12:11:09"
+ "ultimo_controllo": "2026-12-08 12:14:50"
 }
