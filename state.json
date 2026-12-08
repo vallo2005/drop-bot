@@ -10511,7 +10511,7 @@
     "tipo": "Hoodies woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -10938,7 +10938,7 @@
     "tipo": "Knitwear"
    },
    "distress-curved-hoodie-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -11813,7 +11813,7 @@
     "tipo": "Cap"
    },
    "script-beanie-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -12247,7 +12247,7 @@
     "tipo": "Crewneck"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -29308,5 +29308,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 08:51:13"
+ "ultimo_controllo": "2026-12-08 09:01:43"
 }
