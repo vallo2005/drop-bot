@@ -262,8 +262,8 @@
     "s": 6
    },
    "207524369": {
-    "p": 52.99,
-    "s": 0
+    "p": 49.99,
+    "s": 6
    },
    "207524510": {
     "p": 64.99,
@@ -12661,6 +12661,12 @@
     "disp": true,
     "nome": "Flyma Navy Long Sleeve",
     "prezzo": 65.0,
+    "saldo": false
+   },
+   "gap-grey-polar-half-zip": {
+    "disp": true,
+    "nome": "Gap Grey Polar Half Zip",
+    "prezzo": 109.0,
     "saldo": false
    },
    "gap-navy-polar-half-zip": {
@@ -29779,5 +29785,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 20:41:10"
+ "ultimo_controllo": "2026-12-08 20:51:37"
 }
