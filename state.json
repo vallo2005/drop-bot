@@ -259,11 +259,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "p": 64.99,
@@ -762,8 +762,8 @@
     "s": 20
    },
    "208948769": {
-    "p": 47.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948801": {
     "p": 54.0,
@@ -1458,7 +1458,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -19669,7 +19669,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "chamise-checkered-burgundy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Burgundy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -29352,5 +29352,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 16:51:14"
+ "ultimo_controllo": "2026-12-08 17:01:43"
 }
