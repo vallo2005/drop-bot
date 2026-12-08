@@ -1458,7 +1458,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -11194,7 +11194,7 @@
     "tipo": "Camisas manga larga"
    },
    "grrr-fur-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -11845,7 +11845,7 @@
     "tipo": "Cap"
    },
    "script-beanie-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -22910,7 +22910,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -22924,7 +22924,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29352,5 +29352,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 14:31:33"
+ "ultimo_controllo": "2026-12-08 14:41:13"
 }
