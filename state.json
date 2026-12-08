@@ -167,11 +167,11 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206530672": {
     "p": 47.69,
@@ -259,10 +259,10 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524510": {
@@ -766,8 +766,8 @@
     "s": 20
    },
    "208948769": {
-    "p": 47.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948801": {
     "p": 54.0,
@@ -1462,7 +1462,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -18633,7 +18633,7 @@
     "tipo": "Man Belt (piel)"
    },
    "bani-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Bani Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -28405,7 +28405,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "star-pointer-green-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Star Pointer Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -29779,5 +29779,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 20:31:24"
+ "ultimo_controllo": "2026-12-08 20:41:10"
 }
