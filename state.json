@@ -1450,7 +1450,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -12435,6 +12435,12 @@
     "prezzo": 55.0,
     "saldo": true
    },
+   "beck-black-tech-shorts": {
+    "disp": true,
+    "nome": "Beck Black Tech Shorts",
+    "prezzo": 75.0,
+    "saldo": false
+   },
    "betty-navy-zipper-knit": {
     "disp": true,
     "nome": "Betty Navy Zipper Knit",
@@ -12913,6 +12919,12 @@
     "disp": true,
     "nome": "Spark Pearl Oversized Tee",
     "prezzo": 55.0,
+    "saldo": false
+   },
+   "stride-pearl-long-sleeve": {
+    "disp": true,
+    "nome": "Stride Pearl Long Sleeve",
+    "prezzo": 75.0,
     "saldo": false
    },
    "susi-gathered-red-long-sleeve": {
@@ -22880,7 +22892,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29304,9 +29316,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 0,
-  "https://emestudios.com/it/it": 6,
+  "https://emestudios.com/it/it": 5,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 10:01:38"
+ "ultimo_controllo": "2026-12-08 10:11:16"
 }
