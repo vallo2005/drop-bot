@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12381,10 +12382,28 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "alona-black-ranglan-long-sleeve": {
+    "disp": true,
+    "nome": "Alona Black Ranglan Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "amalfi-grey-bra": {
     "disp": true,
     "nome": "Amalfi Grey Bra",
     "prezzo": 39.0,
+    "saldo": false
+   },
+   "ambient-forest-knit-sweater": {
+    "disp": true,
+    "nome": "Ambient Forest Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "anne-navy-cycling": {
+    "disp": true,
+    "nome": "Anne Navy Cycling",
+    "prezzo": 65.0,
     "saldo": false
    },
    "annona-black-halter-top": {
@@ -12483,6 +12502,12 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "blurred-off-sand-waffle-crewneck": {
+    "disp": true,
+    "nome": "Blurred Off Sand Waffle Crewneck",
+    "prezzo": 79.0,
+    "saldo": false
+   },
    "bronca-shadow-pants": {
     "disp": true,
     "nome": "Bronca Shadow Pants",
@@ -12531,6 +12556,12 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "dalinar-black-full-zip": {
+    "disp": true,
+    "nome": "Dalinar Black Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "dean-light-denim-pants": {
     "disp": true,
     "nome": "Dean Light Denim Pants",
@@ -12567,10 +12598,28 @@
     "prezzo": 69.0,
     "saldo": true
    },
+   "edc-distressed-denim-cap": {
+    "disp": true,
+    "nome": "EDC Distressed Denim Cap",
+    "prezzo": 49.0,
+    "saldo": false
+   },
+   "edc-lilac-beanie": {
+    "disp": true,
+    "nome": "EDC Lilac Beanie",
+    "prezzo": 49.0,
+    "saldo": false
+   },
    "endless-off-sand-oversized-tee": {
     "disp": true,
     "nome": "Endless Off Sand Oversized Tee",
     "prezzo": 55.0,
+    "saldo": false
+   },
+   "etoile-sun-double-sleeve": {
+    "disp": true,
+    "nome": "Etoile Sun Double Sleeve",
+    "prezzo": 65.0,
     "saldo": false
    },
    "faros-off-sand-spike-denim-pants": {
@@ -12584,6 +12633,12 @@
     "nome": "Field Pearl Oversized Tee",
     "prezzo": 35.0,
     "saldo": true
+   },
+   "flappy-black-bag": {
+    "disp": true,
+    "nome": "Flappy Black Bag",
+    "prezzo": 159.0,
+    "saldo": false
    },
    "george-denim-pants": {
     "disp": true,
@@ -12609,6 +12664,12 @@
     "prezzo": 39.0,
     "saldo": false
    },
+   "graham-burgundy-beanie": {
+    "disp": true,
+    "nome": "Graham Burgundy Beanie",
+    "prezzo": 49.0,
+    "saldo": false
+   },
    "hampton-navy-zipper-knit": {
     "disp": true,
     "nome": "Hampton Navy Zipper Knit",
@@ -12625,6 +12686,12 @@
     "disp": true,
     "nome": "Hanbal Sugar Waffle Long Sleeve",
     "prezzo": 69.0,
+    "saldo": false
+   },
+   "hazel-heather-grey-crewneck-polo": {
+    "disp": true,
+    "nome": "Hazel Heather Grey Crewneck Polo",
+    "prezzo": 89.0,
     "saldo": false
    },
    "helm-off-sand-beanie": {
@@ -12705,6 +12772,18 @@
     "prezzo": 45.0,
     "saldo": true
    },
+   "maddie-rust-brown-washed-denim": {
+    "disp": true,
+    "nome": "Maddie Rust Brown Washed Denim",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "maddie-washed-denim": {
+    "disp": true,
+    "nome": "Maddie Washed Denim",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "marty-burgundy-full-zip": {
     "disp": true,
     "nome": "Marty Burgundy Full Zip",
@@ -12747,6 +12826,18 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "mink-muddy-globe-pants": {
+    "disp": true,
+    "nome": "Mink Muddy Globe Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "mink-raw-globe-pants": {
+    "disp": true,
+    "nome": "Mink Raw Globe Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "misty-squared-windbreaker-jacket": {
     "disp": true,
     "nome": "Misty Squared Windbreaker Jacket",
@@ -12775,6 +12866,12 @@
     "disp": true,
     "nome": "Mosaic Grey Knit Sweater",
     "prezzo": 99.0,
+    "saldo": false
+   },
+   "mute-violet-shirt": {
+    "disp": true,
+    "nome": "Mute Violet Shirt",
+    "prezzo": 89.0,
     "saldo": false
    },
    "nightmare-forest-full-zip": {
@@ -12849,6 +12946,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "regent-navy-knit-sweater": {
+    "disp": true,
+    "nome": "Regent Navy Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "roguish-heather-grey-striped-long-sleeve": {
     "disp": true,
     "nome": "Roguish Heather Grey Striped Long Sleeve",
@@ -12879,6 +12982,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "season-forest-waffle-long-sleeve": {
+    "disp": true,
+    "nome": "Season Forest Waffle Long Sleeve",
+    "prezzo": 69.0,
+    "saldo": false
+   },
    "seigen-grey-blazer": {
     "disp": true,
     "nome": "Seigen Grey Blazer",
@@ -12896,6 +13005,18 @@
     "nome": "Selection Pearl Oversized Tee",
     "prezzo": 41.0,
     "saldo": true
+   },
+   "selong-navy-long-sleeve": {
+    "disp": true,
+    "nome": "Selong Navy Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "selvedge-navy-knit-sweater": {
+    "disp": true,
+    "nome": "Selvedge Navy Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
    },
    "sickboy-henley-fawn-long-sleeve": {
     "disp": true,
@@ -12957,6 +13078,12 @@
     "prezzo": 55.0,
     "saldo": false
    },
+   "speedway-white-full-zip": {
+    "disp": true,
+    "nome": "Speedway White Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "stride-pearl-long-sleeve": {
     "disp": true,
     "nome": "Stride Pearl Long Sleeve",
@@ -12991,6 +13118,18 @@
     "disp": true,
     "nome": "Taaf Au Ring",
     "prezzo": 49.0,
+    "saldo": false
+   },
+   "term-shadow-globe-pants": {
+    "disp": true,
+    "nome": "Term Shadow Globe Pants",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "term-shadow-jacket": {
+    "disp": true,
+    "nome": "Term Shadow Jacket",
+    "prezzo": 109.0,
     "saldo": false
    },
    "thread-shadow-long-sleeve": {
@@ -13081,6 +13220,12 @@
     "disp": true,
     "nome": "Vira Fawn Tee",
     "prezzo": 55.0,
+    "saldo": false
+   },
+   "void-grey-coat": {
+    "disp": true,
+    "nome": "Void Grey Coat",
+    "prezzo": 149.0,
     "saldo": false
    },
    "waffle-navy-croped-boxy-full-zip": {
@@ -17873,6 +18018,13 @@
     "saldo": false,
     "tipo": "Man Shirt Longsleeved"
    },
+   "7pocket-black-sweatpants": {
+    "disp": true,
+    "nome": "7Pocket Black Sweatpants",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Tech Sporty/pijamero"
+   },
    "7pocket-blue-pants": {
     "disp": true,
     "nome": "7Pocket Blue Pants",
@@ -17886,6 +18038,13 @@
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Pants Denim"
+   },
+   "7pocket-grey-melange-sweatpants": {
+    "disp": true,
+    "nome": "7Pocket Grey Melange Sweatpants",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Tech Sporty/pijamero"
    },
    "99-green-top": {
     "disp": false,
@@ -18005,6 +18164,20 @@
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
+   },
+   "altered-burgundy-hoodie": {
+    "disp": true,
+    "nome": "Altered Burgundy Hoodie",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Standard"
+   },
+   "altered-dark-hoodie": {
+    "disp": true,
+    "nome": "Altered Dark Hoodie",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Standard"
    },
    "ambar-camel-jacket": {
     "disp": false,
@@ -21366,6 +21539,20 @@
     "saldo": false,
     "tipo": "Man Cap"
    },
+   "fog-black-beanie": {
+    "disp": true,
+    "nome": "Fog Black Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Beanie"
+   },
+   "fog-green-beanie": {
+    "disp": true,
+    "nome": "Fog Green Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Beanie"
+   },
    "formula-dark-camo-longsleeve": {
     "disp": false,
     "nome": "Formula Dark & Camo Longsleeve",
@@ -21617,6 +21804,20 @@
     "prezzo": 29.0,
     "saldo": false,
     "tipo": "Woman Underwear Top"
+   },
+   "guapa-dark-grey-sweatpants": {
+    "disp": true,
+    "nome": "Guapa Dark Grey Sweatpants",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "Woman Pants Basic"
+   },
+   "guapa-dark-grey-zipper": {
+    "disp": true,
+    "nome": "Guapa Dark Grey Zipper",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Woman Hoodie Zipped"
    },
    "gummy-black-t-shirt": {
     "disp": false,
@@ -22234,6 +22435,20 @@
     "saldo": false,
     "tipo": "Man T-Shirt Pack"
    },
+   "iron-brown-zipper": {
+    "disp": true,
+    "nome": "Iron Brown Zipper",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Zipped"
+   },
+   "iron-green-zipper": {
+    "disp": true,
+    "nome": "Iron Green Zipper",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Zipped"
+   },
    "jam-dark-zipper": {
     "disp": false,
     "nome": "Jam Dark Zipper",
@@ -22289,6 +22504,13 @@
     "prezzo": 39.0,
     "saldo": false,
     "tipo": "Woman Top Basic"
+   },
+   "jean-keychain": {
+    "disp": true,
+    "nome": "Jean Keychain",
+    "prezzo": 29.0,
+    "saldo": false,
+    "tipo": "Man Keychains"
    },
    "jersey-grey-melange-t-shirt": {
     "disp": true,
@@ -23067,6 +23289,13 @@
     "saldo": false,
     "tipo": "Man Keychains"
    },
+   "lop-blue-pants": {
+    "disp": true,
+    "nome": "Lop Blue Pants",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Pants Denim"
+   },
    "love-ag-ring": {
     "disp": true,
     "nome": "Love AG Ring",
@@ -23199,6 +23428,13 @@
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Pants Denim"
+   },
+   "manny-grey-cap": {
+    "disp": true,
+    "nome": "Manny Black Cap",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Man Cap Premium"
    },
    "manual-beige-pants": {
     "disp": false,
@@ -24397,6 +24633,20 @@
     "saldo": false,
     "tipo": "Man Knitwear Zipped"
    },
+   "new-lili-brown-longsleeve": {
+    "disp": true,
+    "nome": "New Lili Brown Longsleeve",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Woman Longsleeve Basic"
+   },
+   "new-lili-grey-melange-longsleeve": {
+    "disp": true,
+    "nome": "New Lili Grey Melange Longsleeve",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Woman Longsleeve Basic"
+   },
    "new-masia-ecru-shirt": {
     "disp": true,
     "nome": "New Masia Ecru Shirt",
@@ -24715,6 +24965,20 @@
    "nohole-ecru-knit": {
     "disp": false,
     "nome": "Nohole Ecru Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
+   },
+   "north-dark-quarter-zip-knit": {
+    "disp": true,
+    "nome": "North Dark Quarter Zip Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
+   },
+   "north-ecru-quarter-zip-knit": {
+    "disp": true,
+    "nome": "North Ecru Quarter Zip Knit",
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
@@ -25405,6 +25669,20 @@
     "saldo": false,
     "tipo": "Man Pants Denim"
    },
+   "paula-green-zipper": {
+    "disp": false,
+    "nome": "Paula Yellow Zipper",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Woman Hoodie Zipped"
+   },
+   "paula-grey-melange-zipper": {
+    "disp": false,
+    "nome": "Paula Grey Melange Zipper",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Woman Hoodie Zipped"
+   },
    "peach-ag-necklace": {
     "disp": false,
     "nome": "Peach AG Necklace",
@@ -25611,6 +25889,20 @@
    "pin-grey-knit": {
     "disp": false,
     "nome": "Pin Grey Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
+   },
+   "pinel-camo-knit": {
+    "disp": true,
+    "nome": "Pinel Camo Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
+   },
+   "pinel-dark-green-knit": {
+    "disp": true,
+    "nome": "Pinel Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
@@ -26308,6 +26600,20 @@
     "saldo": false,
     "tipo": "Woman Underwear Top"
    },
+   "ribeye-denim-dark-puffer": {
+    "disp": true,
+    "nome": "Ribeye Denim Dark Puffer",
+    "prezzo": 169.0,
+    "saldo": false,
+    "tipo": "Man Jacket Premium 3"
+   },
+   "ribeye-denim-light-blue-puffer": {
+    "disp": true,
+    "nome": "Ribeye Denim Light Blue Puffer",
+    "prezzo": 169.0,
+    "saldo": false,
+    "tipo": "Man Jacket Premium 3"
+   },
    "ribs-grey-mellange-zipper": {
     "disp": true,
     "nome": "Ribs Grey Melange Zipper",
@@ -26636,6 +26942,34 @@
     "prezzo": 65.0,
     "saldo": false,
     "tipo": "Man Longsleeve Standard"
+   },
+   "rush-black-camo-underwear": {
+    "disp": true,
+    "nome": "Rush Black Camo Underwear",
+    "prezzo": 29.0,
+    "saldo": false,
+    "tipo": "Man Boxer"
+   },
+   "rush-green-longsleeve": {
+    "disp": true,
+    "nome": "Rush Green Longsleeve",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Longsleeve Standard"
+   },
+   "rush-pink-longsleeve": {
+    "disp": true,
+    "nome": "Rush Pink Longsleeve",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Longsleeve Standard"
+   },
+   "rush-white-camo-underwear": {
+    "disp": true,
+    "nome": "Rush White Camo Underwear",
+    "prezzo": 29.0,
+    "saldo": false,
+    "tipo": "Man Boxer"
    },
    "ruth-brown-belt": {
     "disp": true,
@@ -27553,6 +27887,13 @@
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
+   },
+   "sleepy-black-cap-1": {
+    "disp": false,
+    "nome": "Sleepy Black Cap",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Cap"
    },
    "sleepy-hollow-leopard-jacket": {
     "disp": true,
@@ -28618,6 +28959,13 @@
     "saldo": false,
     "tipo": "Man Polo Shortsleeved"
    },
+   "tile-ag-ring": {
+    "disp": true,
+    "nome": "Tile AG Ring",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Jewelry Ring"
+   },
    "times-blue-pants": {
     "disp": true,
     "nome": "Times Blue Pants",
@@ -28821,6 +29169,20 @@
     "saldo": false,
     "tipo": "Man Polo Longsleeved"
    },
+   "trip-dark-brown-t-shirt": {
+    "disp": true,
+    "nome": "Trip Dark Brown T-Shirt",
+    "prezzo": 55.0,
+    "saldo": false,
+    "tipo": "Man T-Shirt Standard"
+   },
+   "trip-white-t-shirt": {
+    "disp": true,
+    "nome": "Trip White T-Shirt",
+    "prezzo": 55.0,
+    "saldo": false,
+    "tipo": "Man T-Shirt Standard"
+   },
    "tropic-grey-knit-zipper": {
     "disp": true,
     "nome": "Tropic Grey Knit Zipper",
@@ -28841,6 +29203,20 @@
     "prezzo": 55.0,
     "saldo": false,
     "tipo": "Man T-Shirt Standard"
+   },
+   "truelove-brown-belt": {
+    "disp": true,
+    "nome": "Truelove Brown Belt",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Belt"
+   },
+   "truelove-pink-belt": {
+    "disp": true,
+    "nome": "Truelove Pink Belt",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Belt"
    },
    "trunk-dark-t-shirt": {
     "disp": false,
@@ -29352,9 +29728,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 0,
-  "https://emestudios.com/it/it": 5,
+  "https://emestudios.com/it/it": 4,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 19:51:15"
+ "ultimo_controllo": "2026-12-08 20:02:26"
 }
