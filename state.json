@@ -1828,8 +1828,9 @@
     "s": 43
    },
    "210679528": {
-    "p": 30.0,
-    "s": 0
+    "a": 25.5,
+    "p": 25.5,
+    "s": 30
    },
    "210685841": {
     "p": 64.99,
@@ -20884,7 +20885,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": true,
+    "disp": false,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -29251,5 +29252,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 01:31:24"
+ "ultimo_controllo": "2026-12-08 01:41:14"
 }
