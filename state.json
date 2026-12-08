@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12562,9 +12561,21 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "dalinar-grey-full-zip": {
+    "disp": true,
+    "nome": "Dalinar Grey Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "dean-light-denim-pants": {
     "disp": true,
     "nome": "Dean Light Denim Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "depot-forest-carpenter-pants": {
+    "disp": true,
+    "nome": "Depot Forest Carpenter Pants",
     "prezzo": 99.0,
     "saldo": false
    },
@@ -12616,6 +12627,12 @@
     "prezzo": 55.0,
     "saldo": false
    },
+   "etoile-shadow-double-sleeve": {
+    "disp": true,
+    "nome": "Etoile Shadow Double Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "etoile-sun-double-sleeve": {
     "disp": true,
     "nome": "Etoile Sun Double Sleeve",
@@ -12638,6 +12655,18 @@
     "disp": true,
     "nome": "Flappy Black Bag",
     "prezzo": 159.0,
+    "saldo": false
+   },
+   "flyma-navy-long-sleeve": {
+    "disp": true,
+    "nome": "Flyma Navy Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "gap-navy-polar-half-zip": {
+    "disp": true,
+    "nome": "Gap Navy Polar Half Zip",
+    "prezzo": 109.0,
     "saldo": false
    },
    "george-denim-pants": {
@@ -12728,6 +12757,12 @@
     "disp": true,
     "nome": "Kai Navy Zipper Knit",
     "prezzo": 89.0,
+    "saldo": false
+   },
+   "kobe-sodalite-zipper-knit": {
+    "disp": true,
+    "nome": "Kobe Sodalite Zipper Knit",
+    "prezzo": 99.0,
     "saldo": false
    },
    "kolin-fawn-baby-tee": {
@@ -12988,6 +13023,12 @@
     "prezzo": 69.0,
     "saldo": false
    },
+   "season-navy-waffle-long-sleeve": {
+    "disp": true,
+    "nome": "Season Navy Waffle Long Sleeve",
+    "prezzo": 69.0,
+    "saldo": false
+   },
    "seigen-grey-blazer": {
     "disp": true,
     "nome": "Seigen Grey Blazer",
@@ -13016,6 +13057,12 @@
     "disp": true,
     "nome": "Selvedge Navy Knit Sweater",
     "prezzo": 99.0,
+    "saldo": false
+   },
+   "shelter-rust-brown-waxed-jacket": {
+    "disp": true,
+    "nome": "Shelter Rust Brown Waxed Jacket",
+    "prezzo": 169.0,
     "saldo": false
    },
    "sickboy-henley-fawn-long-sleeve": {
@@ -25236,7 +25283,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oak-light-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Oak Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -29732,5 +29779,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 20:02:26"
+ "ultimo_controllo": "2026-12-08 20:11:08"
 }
