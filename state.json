@@ -10529,7 +10529,7 @@
     "tipo": "Underwear"
    },
    "bling-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -29352,5 +29352,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 15:01:46"
+ "ultimo_controllo": "2026-12-08 15:11:09"
 }
