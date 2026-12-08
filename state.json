@@ -1458,7 +1458,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -18094,7 +18094,7 @@
     "tipo": "Woman Top Standard"
    },
    "andy-green-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Andy Green Polo",
     "prezzo": 65.0,
     "saldo": false,
@@ -29352,5 +29352,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 16:21:13"
+ "ultimo_controllo": "2026-12-08 16:27:39"
 }
