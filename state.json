@@ -1450,7 +1450,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -10924,7 +10924,7 @@
     "tipo": "Outwear"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -11505,7 +11505,7 @@
     "tipo": "Sweatpants"
    },
    "noise-scribe-zip-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOISE SCRIBE ZIP HOODIE HEATHER GREY",
     "prezzo": 99.0,
     "saldo": false,
@@ -20472,7 +20472,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -23195,7 +23195,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -26072,7 +26072,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29308,5 +29308,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-08 09:01:43"
+ "ultimo_controllo": "2026-12-08 09:11:10"
 }
