@@ -167,7 +167,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 39.99,
@@ -29957,7 +29957,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37048,7 +37048,7 @@
     "tipo": "Man Trunks"
    },
    "pinstripe-blue-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Pinstripe Dark Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 20:51:29"
+ "ultimo_controllo": "2026-12-09 21:01:54"
 }
