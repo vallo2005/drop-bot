@@ -13792,7 +13792,7 @@
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "DAY TO DAY KNIT PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -15684,7 +15684,7 @@
    "gift-card-4": {
     "disp": true,
     "nome": "GIFT CARD",
-    "prezzo": 55.0,
+    "prezzo": 60.0,
     "saldo": false,
     "tipo": ""
    },
@@ -24516,7 +24516,7 @@
     "tipo": "Headwear"
    },
    "amor-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Amor Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -40832,5 +40832,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 17:51:21"
+ "ultimo_controllo": "2026-12-09 18:01:50"
 }
