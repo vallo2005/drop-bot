@@ -3222,8 +3222,8 @@
     "s": 0
    },
    "211157981": {
-    "p": 89.99,
-    "s": 25
+    "p": 119.99,
+    "s": 0
    },
    "211157983": {
     "p": 69.99,
@@ -32204,7 +32204,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -37048,7 +37048,7 @@
     "tipo": "Man Trunks"
    },
    "pinstripe-blue-work-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Pinstripe Dark Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 23:31:34"
+ "ultimo_controllo": "2026-12-09 23:41:22"
 }
