@@ -13898,7 +13898,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21444,7 +21444,7 @@
     "tipo": "Zip Hoodies"
    },
    "stripe-zip-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STRIPE ZIP HOODIE HEATHER GREY",
     "prezzo": 95.0,
     "saldo": false,
@@ -21724,7 +21724,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -30898,7 +30898,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -32200,7 +32200,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -34335,7 +34335,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lof-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lof Pink Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -36729,7 +36729,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37499,7 +37499,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40840,5 +40840,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 19:41:23"
+ "ultimo_controllo": "2026-12-09 19:51:26"
 }
