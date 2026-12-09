@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1495,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -12033,7 +12033,7 @@
     "tipo": "Camisetas manga larga"
    },
    "camo-thermal-longsleeve-tee-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO THERMAL LONGSLEEVE TEE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -12544,7 +12544,7 @@
     "tipo": "Camisetas manga larga"
    },
    "cold-hearts-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD HEARTS TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -20986,7 +20986,7 @@
     "tipo": "Crewneck"
    },
    "stars-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -26705,6 +26705,13 @@
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "look_ecom_chateau_01": {
+    "disp": false,
+    "nome": "Look_Ecom_Chateau_01",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "look_ecom_makeamor_01": {
     "disp": false,
@@ -32764,7 +32771,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -34101,7 +34108,7 @@
     "tipo": "Man Shorts Sporty"
    },
    "lili-black-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lili Black Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -34507,7 +34514,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -36516,7 +36523,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "original-pink-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Pink Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -39183,7 +39190,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -40774,5 +40781,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 16:21:17"
+ "ultimo_controllo": "2026-12-09 16:31:40"
 }
