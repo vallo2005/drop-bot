@@ -16436,7 +16436,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": false,
+    "disp": true,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -31735,7 +31735,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -34101,7 +34101,7 @@
     "tipo": "Man Shorts Sporty"
    },
    "lili-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Black Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -37454,7 +37454,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40774,5 +40774,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 15:52:12"
+ "ultimo_controllo": "2026-12-09 16:01:54"
 }
