@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1391,7 +1391,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 49.99,
+    "p": 46.99,
     "s": 0
    },
    "209766989": {
@@ -1495,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -1769,7 +1769,7 @@
     "s": 19
    },
    "210582185": {
-    "p": 75.0,
+    "p": 525.0,
     "s": 0
    },
    "210611671": {
@@ -2690,8 +2690,8 @@
     "s": 0
    },
    "211018065": {
-    "p": 29.99,
-    "s": 25
+    "p": 39.99,
+    "s": 0
    },
    "211018066": {
     "p": 36.99,
@@ -5816,11 +5816,11 @@
     "s": 0
    },
    "211920775": {
-    "p": 85.0,
+    "p": 595.0,
     "s": 0
    },
    "211922485": {
-    "p": 85.0,
+    "p": 595.0,
     "s": 0
    },
    "211926035": {
@@ -5910,8 +5910,8 @@
    },
    "211941679": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "211942144": {
     "p": 37.8,
@@ -6066,8 +6066,8 @@
    },
    "211959415": {
     "a": 77.0,
-    "p": 110.0,
-    "s": 0
+    "p": 77.0,
+    "s": 30
    },
    "211959453": {
     "p": 1155.0,
@@ -6089,8 +6089,8 @@
    },
    "211959743": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "211959750": {
     "p": 95.0,
@@ -6107,8 +6107,8 @@
    },
    "211960053": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "211960075": {
     "p": 805.0,
@@ -6116,8 +6116,8 @@
    },
    "211960138": {
     "a": 72.0,
-    "p": 110.0,
-    "s": 0
+    "p": 72.0,
+    "s": 35
    },
    "211960159": {
     "p": 100.0,
@@ -6129,8 +6129,8 @@
    },
    "211960242": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "211960349": {
     "p": 100.0,
@@ -6250,8 +6250,8 @@
     "s": 0
    },
    "211978364": {
-    "p": 190.0,
-    "s": 0
+    "p": 133.0,
+    "s": 30
    },
    "211978498": {
     "p": 805.0,
@@ -13788,7 +13788,7 @@
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -17106,7 +17106,7 @@
     "tipo": "Hoodies"
    },
    "lip-combo-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "LIP COMBO TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -19857,7 +19857,7 @@
     "tipo": "Cap"
    },
    "savage-washed-jacket-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SAVAGE WASHED JACKET BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -29053,7 +29053,7 @@
    },
    "ying-yang-sweatpants-olive": {
     "disp": true,
-    "nome": "Ying Yang Sweatpants Olive",
+    "nome": "Ying Yang Sweatpants Dark Grey",
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Pants"
@@ -29074,7 +29074,7 @@
    },
    "ying-yang-zip-up-olive": {
     "disp": true,
-    "nome": "Ying-Yang Zip-Up Olive",
+    "nome": "Ying-Yang Zip-Up Dark Grey",
     "prezzo": 129.0,
     "saldo": false,
     "tipo": "Hoodie"
@@ -31908,7 +31908,7 @@
     "tipo": "Man Work Jacket"
    },
    "denmark-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Denmark Dark Burgundy Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -37501,7 +37501,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40821,5 +40821,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 17:01:51"
+ "ultimo_controllo": "2026-12-09 17:11:21"
 }
