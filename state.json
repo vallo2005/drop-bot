@@ -1218,6 +1218,10 @@
     "p": 99.9,
     "s": 0
    },
+   "209523587": {
+    "p": 53.09,
+    "s": 10
+   },
    "209526113": {
     "p": 27.99,
     "s": 20
@@ -29603,7 +29607,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37520,7 +37524,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39158,7 +39162,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40684,7 +40688,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -40840,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 20:11:24"
+ "ultimo_controllo": "2026-12-09 20:21:19"
 }
