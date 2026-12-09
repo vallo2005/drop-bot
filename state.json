@@ -264,7 +264,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "p": 64.99,
@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1491,7 +1491,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -13373,7 +13373,7 @@
     "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Thrill Navy Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
@@ -24684,7 +24684,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "nelia-dark-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Nelia Dark Bag",
     "prezzo": 99.0,
     "saldo": false,
@@ -28681,14 +28681,14 @@
     "tipo": "Man Hoodie Zipped"
    },
    "stone-dark-puffer": {
-    "disp": false,
+    "disp": true,
     "nome": "Stone Dark Puffer",
     "prezzo": 199.0,
     "saldo": false,
     "tipo": "Man Puffer Standard"
    },
    "stone-orange-puffer": {
-    "disp": false,
+    "disp": true,
     "nome": "Stone Orange Puffer",
     "prezzo": 199.0,
     "saldo": false,
@@ -29985,5 +29985,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 13:01:39"
+ "ultimo_controllo": "2026-12-09 13:11:14"
 }
