@@ -10393,7 +10393,7 @@
     "tipo": "T-SHIRTS"
    },
    "selvedge-jeans": {
-    "disp": true,
+    "disp": false,
     "nome": "SELVEDGE JEANS",
     "prezzo": 90.0,
     "saldo": false,
@@ -12250,7 +12250,7 @@
     "tipo": "Hoodies"
    },
    "cherry-tee-dream-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CHERRY TEE DREAM BLUE",
     "prezzo": 49.0,
     "saldo": false,
@@ -30034,7 +30034,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -30468,7 +30468,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "burnout-grey-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Burnout Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38392,7 +38392,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40590,7 +40590,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 20:31:40"
+ "ultimo_controllo": "2026-12-09 20:35:37"
 }
