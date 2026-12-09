@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -768,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1392,7 +1391,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 46.99,
+    "p": 49.99,
     "s": 0
    },
    "209766989": {
@@ -1496,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -17067,7 +17066,7 @@
     "tipo": "Hoodies"
    },
    "lip-combo-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "LIP COMBO TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -19076,7 +19075,7 @@
     "tipo": "Camisetas manga larga"
    },
    "ranglan-bicolor-thermal-longsleeve-green": {
-    "disp": true,
+    "disp": false,
     "nome": "RANGLAN BICOLOR THERMAL LONGSLEEVE GREEN",
     "prezzo": 59.0,
     "saldo": false,
@@ -22793,7 +22792,7 @@
     "tipo": "Zip Hoodies"
    },
    "washed-casino-v1-pants-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "WASHED CASINO V1 PANTS BEIGE",
     "prezzo": 89.0,
     "saldo": false,
@@ -23588,7 +23587,7 @@
    },
    "gap-grey-polar-half-zip": {
     "disp": true,
-    "nome": "Gap Grey Polar Half Zip",
+    "nome": "Gap Grey Reverse Polar Half Zip",
     "prezzo": 109.0,
     "saldo": false
    },
@@ -27104,7 +27103,7 @@
     "tipo": "Pants"
    },
    "manhattan-sweatpants-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Manhattan Sweatpants Grey",
     "prezzo": 99.0,
     "saldo": false,
@@ -34179,7 +34178,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -34508,7 +34507,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40775,5 +40774,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 16:12:15"
+ "ultimo_controllo": "2026-12-09 16:21:17"
 }
