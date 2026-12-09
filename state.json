@@ -5287,6 +5287,10 @@
     "p": 97.99,
     "s": 0
    },
+   "211832264": {
+    "p": 84.99,
+    "s": 0
+   },
    "211832284": {
     "p": 97.99,
     "s": 0
@@ -11205,7 +11209,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -12374,7 +12378,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -20235,7 +20239,7 @@
     "tipo": "Pantalones"
    },
    "shackle-bomber-off-white": {
-    "disp": true,
+    "disp": false,
     "nome": "SHACKLE BOMBER OFF WHITE",
     "prezzo": 145.0,
     "saldo": false,
@@ -27129,6 +27133,13 @@
     "saldo": false,
     "tipo": "Outerwear"
    },
+   "madison-flannel-blazer": {
+    "disp": true,
+    "nome": "Madison Flannel Blazer",
+    "prezzo": 219.0,
+    "saldo": false,
+    "tipo": "Outerwear"
+   },
    "madison-flannel-pants": {
     "disp": true,
     "nome": "Madison Flannel Pants",
@@ -32811,7 +32822,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -34232,7 +34243,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37501,7 +37512,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38502,7 +38513,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40821,5 +40832,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 17:42:54"
+ "ultimo_controllo": "2026-12-09 17:51:21"
 }
