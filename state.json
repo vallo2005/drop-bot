@@ -239,12 +239,12 @@
    },
    "207217028": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "207217124": {
-    "p": 95.0,
-    "s": 0
+    "p": 67.0,
+    "s": 29
    },
    "207277249": {
     "p": 52.99,
@@ -260,11 +260,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "p": 64.99,
@@ -272,7 +272,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207912384": {
     "p": 14.99,
@@ -1499,7 +1499,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -19348,7 +19348,7 @@
     "tipo": "Hoodies"
    },
    "riding-club-polo-black": {
-    "disp": true,
+    "disp": false,
     "nome": "RIDING CLUB POLO BLACK",
     "prezzo": 65.0,
     "saldo": false,
@@ -30034,7 +30034,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -35480,7 +35480,7 @@
     "tipo": "Man Jacket Basic"
    },
    "nautica-navy-pinstripe-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Nautica Navy Pinstripe Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -36110,7 +36110,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40590,7 +40590,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 21:01:54"
+ "ultimo_controllo": "2026-12-09 21:11:24"
 }
