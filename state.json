@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1495,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -11930,7 +11930,7 @@
     "tipo": "Beanie"
    },
    "burnin-stripes-crewneck-black-and-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "BURNIN STRIPES LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -12049,7 +12049,7 @@
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
-    "disp": true,
+    "disp": false,
     "nome": "CAMO KNITWEAR DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -14107,7 +14107,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20421,7 +20421,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -21842,7 +21842,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -36056,7 +36056,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "nohole-ecru-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Nohole Ecru Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -37526,7 +37526,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40832,5 +40832,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 18:11:19"
+ "ultimo_controllo": "2026-12-09 18:21:23"
 }
