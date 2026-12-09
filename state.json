@@ -17108,7 +17108,7 @@
     "tipo": "Jewelry"
    },
    "lip-combo-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "LIP COMBO HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 21:31:36"
+ "ultimo_controllo": "2026-12-09 21:41:20"
 }
