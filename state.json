@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -19118,7 +19117,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -20224,7 +20223,7 @@
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SHADOWCROSS KNIT DARK GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20602,7 +20601,7 @@
     "tipo": "Polo manga corta"
    },
    "speed-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPEED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -32079,7 +32078,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -40775,5 +40774,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 15:41:56"
+ "ultimo_controllo": "2026-12-09 15:51:25"
 }
