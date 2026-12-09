@@ -239,12 +239,12 @@
    },
    "207217028": {
     "a": 70.0,
-    "p": 100.0,
-    "s": 0
+    "p": 70.0,
+    "s": 30
    },
    "207217124": {
-    "p": 95.0,
-    "s": 0
+    "p": 67.0,
+    "s": 29
    },
    "207277249": {
     "p": 52.99,
@@ -260,11 +260,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "p": 64.99,
@@ -272,7 +272,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207912384": {
     "p": 14.99,
@@ -1499,7 +1499,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -21238,7 +21238,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -34577,7 +34577,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38553,7 +38553,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40844,5 +40844,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 21:21:24"
+ "ultimo_controllo": "2026-12-09 21:31:36"
 }
