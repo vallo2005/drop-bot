@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1495,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -5651,6 +5651,10 @@
     "p": 45.99,
     "s": 0
    },
+   "211894266": {
+    "p": 45.99,
+    "s": 0
+   },
    "211895110": {
     "p": 29.99,
     "s": 0
@@ -5839,6 +5843,18 @@
     "p": 45.95,
     "s": 0
    },
+   "211931438": {
+    "p": 29.99,
+    "s": 0
+   },
+   "211931440": {
+    "p": 29.99,
+    "s": 0
+   },
+   "211931652": {
+    "p": 29.99,
+    "s": 0
+   },
    "211937995": {
     "p": 31.95,
     "s": 20
@@ -5948,6 +5964,10 @@
    },
    "211947048": {
     "p": 39.99,
+    "s": 0
+   },
+   "211948716": {
+    "p": 29.99,
     "s": 0
    },
    "211948717": {
@@ -6184,8 +6204,16 @@
     "p": 39.99,
     "s": 0
    },
+   "211967681": {
+    "p": 39.99,
+    "s": 0
+   },
    "211967766": {
     "p": 35.99,
+    "s": 0
+   },
+   "211967787": {
+    "p": 39.99,
     "s": 0
    },
    "211967805": {
@@ -6207,6 +6235,10 @@
    "211972672": {
     "p": 54.99,
     "s": 27
+   },
+   "211972926": {
+    "p": 39.99,
+    "s": 0
    },
    "211976631": {
     "a": 98.0,
@@ -6303,6 +6335,14 @@
    },
    "212039148": {
     "p": 35.99,
+    "s": 0
+   },
+   "212040294": {
+    "p": 45.99,
+    "s": 0
+   },
+   "212040426": {
+    "p": 39.99,
     "s": 0
    },
    "212040525": {
@@ -12334,7 +12374,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -13867,7 +13907,7 @@
     "tipo": "Hoodies"
    },
    "defense-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -19901,7 +19941,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -30727,7 +30767,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34514,7 +34554,7 @@
     "tipo": "Man Puffer Premium"
    },
    "marco-polo-black-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo Black Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38462,7 +38502,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40781,5 +40821,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 16:41:29"
+ "ultimo_controllo": "2026-12-09 16:51:25"
 }
