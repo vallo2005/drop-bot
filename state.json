@@ -1917,6 +1917,10 @@
     "p": 80.0,
     "s": 0
    },
+   "210686055": {
+    "p": 80.0,
+    "s": 0
+   },
    "210686237": {
     "p": 120.0,
     "s": 0
@@ -10333,7 +10337,7 @@
     "tipo": "T-SHIRTS"
    },
    "selvedge-jeans": {
-    "disp": false,
+    "disp": true,
     "nome": "SELVEDGE JEANS",
     "prezzo": 90.0,
     "saldo": false,
@@ -21987,7 +21991,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -27706,7 +27710,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -28623,7 +28627,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "star-pointer-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Star Pointer Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -29997,5 +30001,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 15:21:11"
+ "ultimo_controllo": "2026-12-09 15:31:24"
 }
