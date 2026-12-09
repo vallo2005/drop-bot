@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -16436,7 +16437,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": true,
+    "disp": false,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17066,7 +17067,7 @@
     "tipo": "Hoodies"
    },
    "lip-combo-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "LIP COMBO TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -19075,7 +19076,7 @@
     "tipo": "Camisetas manga larga"
    },
    "ranglan-bicolor-thermal-longsleeve-green": {
-    "disp": false,
+    "disp": true,
     "nome": "RANGLAN BICOLOR THERMAL LONGSLEEVE GREEN",
     "prezzo": 59.0,
     "saldo": false,
@@ -22792,7 +22793,7 @@
     "tipo": "Zip Hoodies"
    },
    "washed-casino-v1-pants-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "WASHED CASINO V1 PANTS BEIGE",
     "prezzo": 89.0,
     "saldo": false,
@@ -34178,7 +34179,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37454,7 +37455,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40774,5 +40775,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 16:01:54"
+ "ultimo_controllo": "2026-12-09 16:12:15"
 }
