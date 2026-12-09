@@ -13250,7 +13250,7 @@
     "tipo": "Camisetas manga corta"
    },
    "crossed-script-zip-hoodie-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "CROSSED SCRIPT ZIP HOODIE PINK",
     "prezzo": 95.0,
     "saldo": false,
@@ -21727,7 +21727,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -29942,7 +29942,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34583,7 +34583,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38384,7 +38384,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40757,7 +40757,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "worldwide-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Worldwide Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40836,5 +40836,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 18:31:41"
+ "ultimo_controllo": "2026-12-09 18:41:34"
 }
