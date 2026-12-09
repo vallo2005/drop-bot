@@ -1322,6 +1322,10 @@
     "p": 234.99,
     "s": 0
    },
+   "209672260": {
+    "p": 20.99,
+    "s": 45
+   },
    "209699918": {
     "p": 84.99,
     "s": 41
@@ -11490,6 +11494,20 @@
     "saldo": false,
     "tipo": "Camisetas manga larga woman"
    },
+   "matrix-hoodie-black": {
+    "disp": true,
+    "nome": "MATRIX HOODIE BLACK",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
+   "matrix-hoodie-heather-grey": {
+    "disp": true,
+    "nome": "MATRIX HOODIE HEATHER GREY",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
    "miss-cold-baby-tee-black": {
     "disp": true,
     "nome": "MISS COLD BABY TEE BLACK",
@@ -11629,6 +11647,13 @@
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
+   },
+   "novel-sweatpants-heather-grey": {
+    "disp": true,
+    "nome": "NOVEL SWEATPANTS HEATHER GREY",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Sweatpants"
    },
    "obsidian-knit-black": {
     "disp": true,
@@ -17180,7 +17205,7 @@
     "saldo": true
    },
    "salina-necklace-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "Famara Necklace Blue",
     "prezzo": 119.0,
     "saldo": false,
@@ -26531,7 +26556,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -29872,5 +29897,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 08:41:12"
+ "ultimo_controllo": "2026-12-09 08:51:10"
 }
