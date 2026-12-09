@@ -11930,7 +11930,7 @@
     "tipo": "Beanie"
    },
    "burnin-stripes-crewneck-black-and-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "BURNIN STRIPES LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -12049,7 +12049,7 @@
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO KNITWEAR DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -14107,7 +14107,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21842,7 +21842,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -21912,7 +21912,7 @@
     "tipo": "Zip Hoodies"
    },
    "tease-me-zip-hoodie-white-purple": {
-    "disp": true,
+    "disp": false,
     "nome": "TEASE ME ZIP HOODIE WHITE & PURPLE",
     "prezzo": 95.0,
     "saldo": false,
@@ -24206,7 +24206,7 @@
     "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Thrill Navy Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
@@ -36553,7 +36553,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "original-grey-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Grey Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -36574,7 +36574,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "original-pink-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Pink Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -37512,7 +37512,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40832,5 +40832,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 18:01:50"
+ "ultimo_controllo": "2026-12-09 18:11:19"
 }
