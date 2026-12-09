@@ -767,8 +767,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1495,7 +1495,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -13886,7 +13886,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -19115,7 +19115,7 @@
     "tipo": "Camisetas manga larga"
    },
    "ranglan-bicolor-thermal-longsleeve-green": {
-    "disp": false,
+    "disp": true,
     "nome": "RANGLAN BICOLOR THERMAL LONGSLEEVE GREEN",
     "prezzo": 59.0,
     "saldo": false,
@@ -22832,7 +22832,7 @@
     "tipo": "Zip Hoodies"
    },
    "washed-casino-v1-pants-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "WASHED CASINO V1 PANTS BEIGE",
     "prezzo": 89.0,
     "saldo": false,
@@ -27164,7 +27164,7 @@
     "tipo": "Knitwear"
    },
    "manrique-zipper-green-bottle": {
-    "disp": true,
+    "disp": false,
     "nome": "Voyage Knit Zip-Up Cardigan Green",
     "prezzo": 159.0,
     "saldo": false,
@@ -38369,7 +38369,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40821,5 +40821,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-09 17:21:24"
+ "ultimo_controllo": "2026-12-09 17:31:36"
 }
