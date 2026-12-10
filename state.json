@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -13562,7 +13561,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14192,7 +14191,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -24693,7 +24692,7 @@
    "androgina-long-sleeve-tee": {
     "disp": true,
     "nome": "Androgina Long-Sleeve Tee",
-    "prezzo": 59.0,
+    "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -26758,6 +26757,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "kables-pant": {
+    "disp": true,
+    "nome": "Empire Knitted Jogger Pants",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "kaia-playboy-zipper-black": {
     "disp": false,
     "nome": "Mansion Zip-Up Knit Black",
@@ -27591,6 +27597,13 @@
     "nome": "200mph Zip-Up Hoodie",
     "prezzo": 40.0,
     "saldo": true
+   },
+   "mars-polo-sweater-blue": {
+    "disp": true,
+    "nome": "Mars Polo Sweater Blue",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "martinez-football-knit-green": {
     "disp": true,
@@ -30533,7 +30546,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -41343,5 +41356,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 19:32:34"
+ "ultimo_controllo": "2026-12-10 19:39:47"
 }
