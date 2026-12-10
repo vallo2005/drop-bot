@@ -783,8 +783,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1451,7 +1451,7 @@
     "s": 18
    },
    "209880009": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "209946349": {
@@ -1531,7 +1531,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -11286,7 +11286,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -13561,7 +13561,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21814,7 +21814,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -22339,7 +22339,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -23319,7 +23319,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -26758,9 +26758,9 @@
     "tipo": "T-Shirt"
    },
    "kables-pant": {
-    "disp": true,
+    "disp": false,
     "nome": "Empire Knitted Jogger Pants",
-    "prezzo": null,
+    "prezzo": 139.0,
     "saldo": false,
     "tipo": ""
    },
@@ -27524,7 +27524,7 @@
     "tipo": "Pants"
    },
    "manhattan-sweatpants-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Manhattan Sweatpants Grey",
     "prezzo": 99.0,
     "saldo": false,
@@ -37462,7 +37462,7 @@
     "tipo": "Man Scarf"
    },
    "picadilly-ecru-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Picadilly Ecru Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -41356,5 +41356,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 20:01:50"
+ "ultimo_controllo": "2026-12-10 20:11:22"
 }
