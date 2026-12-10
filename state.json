@@ -19850,7 +19850,7 @@
     "tipo": "Jewelry"
    },
    "rose-hoodie-pearl-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "ROSE HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20116,7 +20116,7 @@
     "tipo": "Jewelry"
    },
    "script-double-side-scarf-black-white": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT DOUBLE SIDE SCARF BLACK & WHITE",
     "prezzo": 45.0,
     "saldo": false,
@@ -21831,7 +21831,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -22335,7 +22335,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -30101,7 +30101,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -30528,7 +30528,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 16:41:31"
+ "ultimo_controllo": "2026-12-10 16:51:29"
 }
