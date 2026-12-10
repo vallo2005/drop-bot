@@ -23282,7 +23282,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -29056,7 +29056,7 @@
     "tipo": "Knitwear"
    },
    "westside-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Westside Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 11:01:57"
+ "ultimo_controllo": "2026-12-10 11:11:25"
 }
