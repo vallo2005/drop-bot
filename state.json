@@ -16320,7 +16320,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -18833,7 +18833,7 @@
     "tipo": "Shorts"
    },
    "poison-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT BLACK AND GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20772,7 +20772,7 @@
     "tipo": "Zip Hoodies"
    },
    "spider-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIDER KNIT BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21283,7 +21283,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -22690,7 +22690,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -27799,7 +27799,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -40913,5 +40913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 08:41:25"
+ "ultimo_controllo": "2026-12-10 08:51:24"
 }
