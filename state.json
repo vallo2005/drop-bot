@@ -12709,7 +12709,7 @@
     "tipo": "Knitwear"
    },
    "cold-university-knit-warm-green": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD UNIVERSITY KNIT WARM GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -14529,7 +14529,7 @@
     "tipo": "Hoodies"
    },
    "distressed-defense-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESSED DEFENSE HOODIE NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16797,7 +16797,7 @@
     "tipo": "Cap"
    },
    "jaguar-baby-tee-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "JAGUAR BABY TEE PINK",
     "prezzo": 45.0,
     "saldo": false,
@@ -20276,7 +20276,7 @@
     "tipo": "Zip Hoodies"
    },
    "seam-effect-line-pants-black": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAM EFFECT LINE PANTS BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21851,7 +21851,7 @@
     "tipo": "Shorts"
    },
    "tartan-curved-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -37639,7 +37639,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40945,5 +40945,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 12:01:54"
+ "ultimo_controllo": "2026-12-10 12:11:24"
 }
