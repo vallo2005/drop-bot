@@ -17359,7 +17359,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "LOVEPODS HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21839,7 +21839,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -41360,5 +41360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 21:41:27"
+ "ultimo_controllo": "2026-12-10 21:51:23"
 }
