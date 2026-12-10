@@ -11632,7 +11632,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": true,
+    "disp": false,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -12717,7 +12717,7 @@
     "tipo": "Knitwear"
    },
    "cold-university-knit-warm-green": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD UNIVERSITY KNIT WARM GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -13865,7 +13865,7 @@
     "tipo": "Shorts"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -13991,7 +13991,7 @@
     "tipo": "Hoodies"
    },
    "defense-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -16105,7 +16105,7 @@
     "tipo": "Camisetas manga corta"
    },
    "heart-ashtray-crewneck-dark-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "HEART ASHTRAY CREWNECK DARK BLUE",
     "prezzo": 79.0,
     "saldo": false,
@@ -16560,7 +16560,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": true,
+    "disp": false,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17358,7 +17358,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -19255,7 +19255,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -19850,7 +19850,7 @@
     "tipo": "Jewelry"
    },
    "rose-hoodie-pearl-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "ROSE HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20515,7 +20515,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 17:31:40"
+ "ultimo_controllo": "2026-12-10 17:41:26"
 }
