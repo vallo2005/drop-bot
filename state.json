@@ -18201,7 +18201,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "NOCTURNE ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -19216,7 +19216,7 @@
     "tipo": "Polo manga corta"
    },
    "raw-state-longsleeve-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "RAW STATE LONGSLEEVE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -20091,7 +20091,7 @@
     "tipo": "Jewelry"
    },
    "script-double-side-scarf-black-white": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT DOUBLE SIDE SCARF BLACK & WHITE",
     "prezzo": 45.0,
     "saldo": false,
@@ -28789,7 +28789,7 @@
     "tipo": "Knitwear"
    },
    "the-promotion-knit-sweater-khaki": {
-    "disp": true,
+    "disp": false,
     "nome": "The Promotion Knit Sweater Beige",
     "prezzo": 139.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 14:02:02"
+ "ultimo_controllo": "2026-12-10 14:11:27"
 }
