@@ -12275,7 +12275,7 @@
     "tipo": "Hoodies"
    },
    "cherry-tee-dream-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CHERRY TEE DREAM BLUE",
     "prezzo": 49.0,
     "saldo": false,
@@ -13822,7 +13822,7 @@
     "tipo": "Shorts"
    },
    "day-to-day-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14158,7 +14158,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -23396,6 +23396,12 @@
     "prezzo": 39.0,
     "saldo": false
    },
+   "ambient-choco-knit-sweater": {
+    "disp": true,
+    "nome": "Ambient Choco Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "ambient-forest-knit-sweater": {
     "disp": true,
     "nome": "Ambient Forest Knit Sweater",
@@ -23582,6 +23588,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "depot-navy-carpenter-pants": {
+    "disp": true,
+    "nome": "Depot Navy Carpenter Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "desire-heather-grey-full-zip-v2": {
     "disp": true,
     "nome": "Desire Heather Grey Full Zip",
@@ -23657,6 +23669,12 @@
    "flappy-black-bag": {
     "disp": true,
     "nome": "Flappy Black Bag",
+    "prezzo": 159.0,
+    "saldo": false
+   },
+   "flappy-grey-bag": {
+    "disp": true,
+    "nome": "Flappy Grey Bag",
     "prezzo": 159.0,
     "saldo": false
    },
@@ -40875,5 +40893,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 07:51:24"
+ "ultimo_controllo": "2026-12-10 08:01:53"
 }
