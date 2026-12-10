@@ -11131,7 +11131,7 @@
     "tipo": "Hoodies"
    },
    "astro-tee-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "ASTRO TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -19867,7 +19867,7 @@
     "tipo": "Outwear"
    },
    "route-pu-jacket-red-and-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "ROUTE JACKET RED AND BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -20511,7 +20511,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -30503,7 +30503,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -41320,5 +41320,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 15:21:29"
+ "ultimo_controllo": "2026-12-10 15:31:49"
 }
