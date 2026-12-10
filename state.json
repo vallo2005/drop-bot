@@ -11233,7 +11233,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -11583,7 +11583,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": true,
+    "disp": false,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -12073,7 +12073,7 @@
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO KNITWEAR DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -12325,7 +12325,7 @@
     "tipo": "Outwear"
    },
    "cipher-longsleeve-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "CIPHER LONGSLEEVE OFF-WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -14131,7 +14131,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14250,7 +14250,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -14670,7 +14670,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BLACK AND WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -23000,7 +23000,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -40862,5 +40862,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 06:11:23"
+ "ultimo_controllo": "2026-12-10 06:21:21"
 }
