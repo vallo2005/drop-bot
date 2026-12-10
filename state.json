@@ -5341,8 +5341,8 @@
     "s": 0
    },
    "211815135": {
-    "p": 74.99,
-    "s": 0
+    "p": 64.99,
+    "s": 13
    },
    "211820479": {
     "p": 35.99,
@@ -13537,7 +13537,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-ash-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE ASH GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41360,5 +41360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 20:51:22"
+ "ultimo_controllo": "2026-12-10 21:01:56"
 }
