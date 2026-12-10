@@ -14168,7 +14168,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17339,7 +17339,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 10:31:48"
+ "ultimo_controllo": "2026-12-10 10:41:30"
 }
