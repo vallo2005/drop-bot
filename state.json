@@ -12122,7 +12122,7 @@
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO KNITWEAR DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -12451,7 +12451,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -14355,7 +14355,7 @@
     "tipo": "Camisetas manga corta"
    },
    "distress-curved-tee-navy-1": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -30101,7 +30101,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38655,7 +38655,7 @@
     "tipo": "Woman Skirt Standard"
    },
    "sans-brown-skirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Sans Brown Skirt",
     "prezzo": 65.0,
     "saldo": false,
@@ -41182,7 +41182,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 18:41:26"
+ "ultimo_controllo": "2026-12-10 18:51:26"
 }
