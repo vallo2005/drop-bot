@@ -14168,7 +14168,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21714,7 +21714,7 @@
     "tipo": "Skirt woman"
    },
    "swing-sweatpants-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "SWING SWEATPANTS NAVY",
     "prezzo": 79.0,
     "saldo": false,
@@ -21903,7 +21903,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 09:41:29"
+ "ultimo_controllo": "2026-12-10 09:51:24"
 }
