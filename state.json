@@ -11390,7 +11390,7 @@
     "tipo": "Underwear"
    },
    "basic-boxers-pack-heather-grey-black": {
-    "disp": true,
+    "disp": false,
     "nome": "BASIC BOXERS PACK HEATHER GREY & BLACK",
     "prezzo": 35.0,
     "saldo": false,
@@ -14757,7 +14757,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -30055,7 +30055,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 13:01:58"
+ "ultimo_controllo": "2026-12-10 13:11:29"
 }
