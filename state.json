@@ -12913,7 +12913,7 @@
     "tipo": "Camisetas manga corta woman"
    },
    "cosmos-arc-crewneck-india-ink": {
-    "disp": false,
+    "disp": true,
     "nome": "COSMOS ARC CREWNECK INDIA INK",
     "prezzo": 79.0,
     "saldo": false,
@@ -14131,7 +14131,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14670,7 +14670,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BLACK AND WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -23000,7 +23000,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -30045,7 +30045,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -30458,7 +30458,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bullet-pink-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bullet Pink Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -31613,7 +31613,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "corduroy-flared-brown-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Corduroy Flared Brown Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -36751,7 +36751,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37556,7 +37556,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40862,5 +40862,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 06:41:19"
+ "ultimo_controllo": "2026-12-10 06:51:28"
 }
