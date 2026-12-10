@@ -13995,7 +13995,7 @@
     "tipo": "Hoodies"
    },
    "defense-hoodie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -17355,7 +17355,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-hoodie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -19252,7 +19252,7 @@
     "tipo": "Camisetas manga larga"
    },
    "raw-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -41342,5 +41342,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 19:01:59"
+ "ultimo_controllo": "2026-12-10 19:11:28"
 }
