@@ -13361,7 +13361,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CRUNCHY WAFFLE KNIT BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -19185,7 +19185,7 @@
     "tipo": "Zip Hoodies"
    },
    "raw-zip-hoodie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -20445,7 +20445,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -37556,7 +37556,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40862,5 +40862,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 07:02:01"
+ "ultimo_controllo": "2026-12-10 07:11:25"
 }
