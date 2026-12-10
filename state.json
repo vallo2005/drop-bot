@@ -14150,7 +14150,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -21409,7 +21409,7 @@
     "tipo": "Hoodies"
    },
    "stellar-tee-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STELLAR TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -40913,5 +40913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 09:21:26"
+ "ultimo_controllo": "2026-12-10 09:22:13"
 }
