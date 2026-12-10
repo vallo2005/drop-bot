@@ -4578,16 +4578,16 @@
     "s": 0
    },
    "211575042": {
-    "p": 59.96,
-    "s": 20
+    "p": 74.95,
+    "s": 0
    },
    "211575108": {
-    "p": 55.96,
-    "s": 20
+    "p": 69.95,
+    "s": 0
    },
    "211575268": {
-    "p": 59.96,
-    "s": 20
+    "p": 74.95,
+    "s": 0
    },
    "211579589": {
     "p": 49.99,
@@ -14182,7 +14182,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-cream": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CREAM",
     "prezzo": 89.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 10:01:59"
+ "ultimo_controllo": "2026-12-10 10:11:26"
 }
