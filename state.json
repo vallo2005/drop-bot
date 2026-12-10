@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14716,7 +14715,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BLACK AND WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21912,7 +21911,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -22850,7 +22849,7 @@
     "tipo": "Crewneck"
    },
    "walker-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "WALKER HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -40950,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 13:32:56"
+ "ultimo_controllo": "2026-12-10 13:51:25"
 }
