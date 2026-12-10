@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -15413,21 +15414,21 @@
    },
    "fever-wallet-black": {
     "disp": true,
-    "nome": "FEVER CARD HOLDER  BLACK",
+    "nome": "FEVER WALLET BLACK",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
    },
    "fever-wallet-blue": {
     "disp": true,
-    "nome": "FEVER CARD HOLDER BLUE",
+    "nome": "FEVER WALLET BLUE",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
    },
    "fever-wallet-brown": {
     "disp": true,
-    "nome": "FEVER CARD HOLDER BROWN",
+    "nome": "FEVER WALLET BROWN",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
@@ -17995,7 +17996,7 @@
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
-    "disp": true,
+    "disp": false,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
     "prezzo": 35.0,
     "saldo": false,
@@ -19095,21 +19096,21 @@
    },
    "punklet-cardholder-beige": {
     "disp": true,
-    "nome": "PUNKLET CARDHOLDER BEIGE",
+    "nome": "PUNKLET WALLET BEIGE",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
    },
    "punklet-cardholder-grey": {
     "disp": true,
-    "nome": "PUNKLET CARDHOLDER GREY",
+    "nome": "PUNKLET WALLET GREY",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
    },
    "punklet-cardholder-pink": {
     "disp": true,
-    "nome": "PUNKLET CARDHOLDER PINK",
+    "nome": "PUNKLET WALLET PINK",
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Wallet"
@@ -20515,7 +20516,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -21838,7 +21839,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-red": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE RED",
     "prezzo": 145.0,
     "saldo": false,
@@ -25895,7 +25896,7 @@
     "saldo": true
    },
    "double-layer-long-sleeve-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Layer Long-Sleeve Tee",
     "prezzo": 69.0,
     "saldo": false,
@@ -30514,7 +30515,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -41331,5 +41332,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 15:51:29"
+ "ultimo_controllo": "2026-12-10 15:57:11"
 }
