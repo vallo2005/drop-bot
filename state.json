@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -2696,6 +2695,10 @@
    },
    "211008931": {
     "p": 108.0,
+    "s": 0
+   },
+   "211008932": {
+    "p": 174.0,
     "s": 0
    },
    "211008948": {
@@ -22695,7 +22698,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -37612,7 +37615,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40918,5 +40921,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 11:21:55"
+ "ultimo_controllo": "2026-12-10 11:31:41"
 }
