@@ -3535,7 +3535,7 @@
    },
    "211271279": {
     "p": 82.99,
-    "s": 0
+    "s": 24
    },
    "211295270": {
     "p": 61.99,
@@ -5124,12 +5124,12 @@
     "s": 0
    },
    "211752655": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211752675": {
-    "p": 42.0,
-    "s": 0
+    "p": 37.8,
+    "s": 10
    },
    "211752899": {
     "p": 42.0,
@@ -5702,7 +5702,7 @@
    },
    "211887721": {
     "p": 79.99,
-    "s": 0
+    "s": 27
    },
    "211887833": {
     "p": 20.99,
@@ -5958,8 +5958,8 @@
     "s": 0
    },
    "211939830": {
-    "p": 33.0,
-    "s": 0
+    "p": 29.7,
+    "s": 10
    },
    "211940128": {
     "p": 39.0,
@@ -5974,12 +5974,12 @@
     "s": 0
    },
    "211941244": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211941311": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211941679": {
     "a": 70.0,
@@ -6020,8 +6020,8 @@
     "s": 0
    },
    "211943419": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211944350": {
     "p": 39.0,
@@ -12146,7 +12146,7 @@
     "tipo": "Camisetas manga larga"
    },
    "camo-thermal-longsleeve-tee-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO THERMAL LONGSLEEVE TEE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -15457,7 +15457,7 @@
     "tipo": "Jewelry"
    },
    "five-stars-tee-white-1": {
-    "disp": false,
+    "disp": true,
     "nome": "FIVE STARS TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -20028,7 +20028,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -21421,7 +21421,7 @@
     "tipo": "Hoodies"
    },
    "stellar-tee-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STELLAR TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 14:21:27"
+ "ultimo_controllo": "2026-12-10 14:31:46"
 }
