@@ -11369,7 +11369,7 @@
     "tipo": "Pantalones"
    },
    "baseball-double-sleeve-tee-whitered": {
-    "disp": false,
+    "disp": true,
     "nome": "BASEBALL DOUBLE SLEEVE TEE WHITE/RED",
     "prezzo": 59.0,
     "saldo": false,
@@ -13413,7 +13413,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-navy-and-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "CRUNCHY WAFFLE KNIT NAVY AND YELLOW",
     "prezzo": 89.0,
     "saldo": false,
@@ -15604,7 +15604,7 @@
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16801,7 +16801,7 @@
     "tipo": "Cap"
    },
    "jaguar-baby-tee-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "JAGUAR BABY TEE PINK",
     "prezzo": 45.0,
     "saldo": false,
@@ -16927,7 +16927,7 @@
     "tipo": "Polo manga larga"
    },
    "kiss-the-bunny-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "KISS THE BUNNY HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -18271,7 +18271,7 @@
     "tipo": "Hoodies"
    },
    "novel-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOVEL HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -19216,7 +19216,7 @@
     "tipo": "Polo manga corta"
    },
    "raw-state-longsleeve-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW STATE LONGSLEEVE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -21806,7 +21806,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 13:51:25"
+ "ultimo_controllo": "2026-12-10 13:58:57"
 }
