@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -34664,7 +34665,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34839,7 +34840,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "mask-light-grey-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Mask Light Grey Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -40917,5 +40918,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 11:11:25"
+ "ultimo_controllo": "2026-12-10 11:21:55"
 }
