@@ -11620,7 +11620,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -12495,7 +12495,7 @@
     "tipo": "Polo manga larga"
    },
    "club-longsleeve-polo-white": {
-    "disp": true,
+    "disp": false,
     "nome": "CLUB LONGSLEEVE POLO WHITE",
     "prezzo": 79.0,
     "saldo": false,
@@ -14525,7 +14525,7 @@
     "tipo": "Hoodies"
    },
    "distressed-defense-hoodie-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESSED DEFENSE HOODIE NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17059,7 +17059,7 @@
     "tipo": "Polo manga larga"
    },
    "layout-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "LAYOUT HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -17311,7 +17311,7 @@
     "tipo": "Polo manga corta"
    },
    "loose-icon-bracelet-silver": {
-    "disp": false,
+    "disp": true,
     "nome": "LOOSE ICON BRACELET SILVER",
     "prezzo": 49.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 09:51:24"
+ "ultimo_controllo": "2026-12-10 10:01:59"
 }
