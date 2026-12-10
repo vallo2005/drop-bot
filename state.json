@@ -3535,7 +3535,7 @@
    },
    "211271279": {
     "p": 82.99,
-    "s": 24
+    "s": 0
    },
    "211295270": {
     "p": 61.99,
@@ -5124,12 +5124,12 @@
     "s": 0
    },
    "211752655": {
-    "p": 32.4,
-    "s": 10
+    "p": 36.0,
+    "s": 0
    },
    "211752675": {
-    "p": 37.8,
-    "s": 10
+    "p": 42.0,
+    "s": 0
    },
    "211752899": {
     "p": 42.0,
@@ -5702,7 +5702,7 @@
    },
    "211887721": {
     "p": 79.99,
-    "s": 27
+    "s": 0
    },
    "211887833": {
     "p": 20.99,
@@ -5958,8 +5958,8 @@
     "s": 0
    },
    "211939830": {
-    "p": 29.7,
-    "s": 10
+    "p": 33.0,
+    "s": 0
    },
    "211940128": {
     "p": 39.0,
@@ -5974,12 +5974,12 @@
     "s": 0
    },
    "211941244": {
-    "p": 32.4,
-    "s": 10
+    "p": 36.0,
+    "s": 0
    },
    "211941311": {
-    "p": 32.4,
-    "s": 10
+    "p": 36.0,
+    "s": 0
    },
    "211941679": {
     "a": 70.0,
@@ -6020,8 +6020,8 @@
     "s": 0
    },
    "211943419": {
-    "p": 32.4,
-    "s": 10
+    "p": 36.0,
+    "s": 0
    },
    "211944350": {
     "p": 39.0,
@@ -11033,7 +11033,7 @@
     "tipo": "Outwear"
    },
    "arctic-windbreaker-white": {
-    "disp": true,
+    "disp": false,
     "nome": "ARCTIC WINDBREAKER WHITE",
     "prezzo": 125.0,
     "saldo": false,
@@ -12146,7 +12146,7 @@
     "tipo": "Camisetas manga larga"
    },
    "camo-thermal-longsleeve-tee-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "CAMO THERMAL LONGSLEEVE TEE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -12447,7 +12447,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -13413,7 +13413,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-navy-and-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "CRUNCHY WAFFLE KNIT NAVY AND YELLOW",
     "prezzo": 89.0,
     "saldo": false,
@@ -13462,7 +13462,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -13574,7 +13574,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-jungle-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE JUNGLE GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -14162,7 +14162,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -15254,7 +15254,7 @@
     "tipo": "Camisetas manga larga"
    },
    "feisty-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "FEISTY TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -21295,7 +21295,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -28789,7 +28789,7 @@
     "tipo": "Knitwear"
    },
    "the-promotion-knit-sweater-khaki": {
-    "disp": false,
+    "disp": true,
     "nome": "The Promotion Knit Sweater Beige",
     "prezzo": 139.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 14:31:46"
+ "ultimo_controllo": "2026-12-10 14:42:01"
 }
