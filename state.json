@@ -3865,6 +3865,10 @@
     "p": 30.99,
     "s": 0
    },
+   "211385421": {
+    "p": 78.0,
+    "s": 0
+   },
    "211385448": {
     "p": 99.6,
     "s": 0
@@ -14187,7 +14191,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14397,7 +14401,7 @@
     "tipo": "Zip Hoodies"
    },
    "distress-curved-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED ZIP HOODIE DARK GREY",
     "prezzo": 95.0,
     "saldo": false,
@@ -14586,7 +14590,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dogs-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DOGS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -15685,7 +15689,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fur-hoodie-brown-leopard": {
-    "disp": false,
+    "disp": true,
     "nome": "FUR HOODIE BROWN LEOPARD",
     "prezzo": 179.0,
     "saldo": false,
@@ -17358,7 +17362,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -22881,7 +22885,7 @@
     "tipo": "Hoodies"
    },
    "walker-hoodie-dark-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "WALKER HOODIE DARK BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -30101,7 +30105,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -30962,7 +30966,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "burnout-grey-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Burnout Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41338,5 +41342,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 18:51:26"
+ "ultimo_controllo": "2026-12-10 19:01:59"
 }
