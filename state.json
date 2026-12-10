@@ -3441,6 +3441,10 @@
     "p": 69.95,
     "s": 0
    },
+   "211234920": {
+    "p": 74.95,
+    "s": 0
+   },
    "211234964": {
     "p": 74.95,
     "s": 0
@@ -13469,7 +13473,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -16934,7 +16938,7 @@
     "tipo": "Polo manga larga"
    },
    "kiss-the-bunny-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "KISS THE BUNNY HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -27091,6 +27095,13 @@
     "saldo": false,
     "tipo": ""
    },
+   "look_ecom_chateau_02": {
+    "disp": false,
+    "nome": "Look_Ecom_Chateau_02",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
    "look_ecom_makeamor_01": {
     "disp": false,
     "nome": "Look_Ecom_MakeAmor_01",
@@ -30426,7 +30437,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38014,7 +38025,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41320,5 +41331,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 15:41:45"
+ "ultimo_controllo": "2026-12-10 15:51:29"
 }
