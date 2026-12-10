@@ -15994,7 +15994,7 @@
     "tipo": "Knitwear"
    },
    "grubby-knit-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "GRUBBY KNIT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -30956,7 +30956,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "bullet-pink-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bullet Pink Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37102,7 +37102,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "original-pink-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Original Pink Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -41360,5 +41360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 21:11:28"
+ "ultimo_controllo": "2026-12-10 21:21:28"
 }
