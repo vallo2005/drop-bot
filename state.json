@@ -13214,7 +13214,7 @@
     "tipo": "Camisetas manga larga"
    },
    "crossed-longsleeve-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CROSSED LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -14187,7 +14187,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21810,7 +21810,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -39873,7 +39873,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -40013,7 +40013,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41084,7 +41084,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 16:02:02"
+ "ultimo_controllo": "2026-12-10 16:11:28"
 }
