@@ -16351,7 +16351,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41360,5 +41360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 21:01:56"
+ "ultimo_controllo": "2026-12-10 21:11:28"
 }
