@@ -17977,7 +17977,7 @@
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
-    "disp": false,
+    "disp": true,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
     "prezzo": 35.0,
     "saldo": false,
@@ -20014,7 +20014,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 12:21:26"
+ "ultimo_controllo": "2026-12-10 12:31:44"
 }
