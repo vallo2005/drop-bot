@@ -783,8 +783,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1451,7 +1451,7 @@
     "s": 18
    },
    "209880009": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "209946349": {
@@ -1531,7 +1531,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -12447,7 +12447,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -18880,7 +18880,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20805,7 +20805,7 @@
     "tipo": "Zip Hoodies"
    },
    "spider-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIDER KNIT BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21813,7 +21813,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -30503,7 +30503,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -41320,5 +41320,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 15:01:57"
+ "ultimo_controllo": "2026-12-10 15:11:29"
 }
