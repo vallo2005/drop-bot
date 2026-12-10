@@ -11282,7 +11282,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -14355,7 +14355,7 @@
     "tipo": "Camisetas manga corta"
    },
    "distress-curved-tee-navy-1": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -14768,7 +14768,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15671,7 +15671,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -18289,7 +18289,7 @@
     "tipo": "Hoodies"
    },
    "novel-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "NOVEL HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20648,7 +20648,7 @@
     "tipo": "Pantalones"
    },
    "solid-cargo-pants-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "SOLID CARGO PANTS WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -24867,7 +24867,7 @@
     "tipo": "Jeans"
    },
    "basic-tank-top-pack-2235-black-and-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Basic Tank Top Black/White",
     "prezzo": 54.0,
     "saldo": false,
@@ -27513,7 +27513,7 @@
     "tipo": "Pants"
    },
    "manhattan-sweatpants-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Manhattan Sweatpants Grey",
     "prezzo": 99.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 18:02:03"
+ "ultimo_controllo": "2026-12-10 18:11:24"
 }
