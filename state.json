@@ -14168,7 +14168,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14749,7 +14749,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16506,7 +16506,7 @@
     "tipo": "Knitwear"
    },
    "hurracaine-longsleeve-knit-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "HURRACAINE LONGSLEEVE KNIT BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -22694,7 +22694,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -40917,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 10:41:30"
+ "ultimo_controllo": "2026-12-10 10:51:31"
 }
