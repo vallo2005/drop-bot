@@ -13413,7 +13413,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-navy-and-yellow": {
-    "disp": true,
+    "disp": false,
     "nome": "CRUNCHY WAFFLE KNIT NAVY AND YELLOW",
     "prezzo": 89.0,
     "saldo": false,
@@ -16927,7 +16927,7 @@
     "tipo": "Polo manga larga"
    },
    "kiss-the-bunny-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "KISS THE BUNNY HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 13:58:57"
+ "ultimo_controllo": "2026-12-10 14:02:02"
 }
