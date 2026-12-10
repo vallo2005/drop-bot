@@ -12409,7 +12409,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-olive-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER OLIVE GREEN",
     "prezzo": 145.0,
     "saldo": false,
@@ -13361,7 +13361,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CRUNCHY WAFFLE KNIT BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -13816,7 +13816,7 @@
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -19836,7 +19836,7 @@
     "tipo": "Camisas manga larga"
    },
    "rush-zipper-hoodie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "RUSH ZIPPER HOODIE GREY",
     "prezzo": 95.0,
     "saldo": false,
@@ -20578,7 +20578,7 @@
     "tipo": "Pantalones"
    },
    "solid-cargo-pants-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "SOLID CARGO PANTS WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -20620,7 +20620,7 @@
     "tipo": "Hoodies"
    },
    "sparkly-hoodie-pearl-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SPARKLY HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20788,7 +20788,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -40862,5 +40862,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 06:51:28"
+ "ultimo_controllo": "2026-12-10 06:58:03"
 }
