@@ -11583,7 +11583,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -14250,7 +14250,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -14670,7 +14670,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DOWN TO LUCK HOODIE BLACK AND WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -17862,7 +17862,7 @@
     "tipo": "Knitwear"
    },
    "new-curved-knit-grey-white": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED KNIT GREY & WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -23000,7 +23000,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -24236,7 +24236,7 @@
     "saldo": false
    },
    "thrill-navy-oversized-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Thrill Navy Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
@@ -26232,7 +26232,7 @@
     "saldo": true
    },
    "harlem-long-sleeve-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Harlem Long-Sleeve Tee",
     "prezzo": 69.0,
     "saldo": false,
@@ -40862,5 +40862,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 06:01:52"
+ "ultimo_controllo": "2026-12-10 06:11:23"
 }
