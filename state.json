@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12003,7 +12004,7 @@
     "tipo": "Beanie"
    },
    "burnin-stripes-crewneck-black-and-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "BURNIN STRIPES LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -14768,7 +14769,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15084,7 +15085,7 @@
    },
    "everyday-puffer-gray-camo": {
     "disp": false,
-    "nome": "EVERYDAY PUFFER GRAY CAMO",
+    "nome": "EVERYDAY PUFFER GREY CAMO",
     "prezzo": 155.0,
     "saldo": false,
     "tipo": "Outwear"
@@ -15195,7 +15196,7 @@
     "tipo": "Hoodies"
    },
    "faded-age-buzo-purple": {
-    "disp": false,
+    "disp": true,
     "nome": "FADED AGE BUZO PURPLE",
     "prezzo": 89.0,
     "saldo": false,
@@ -16197,14 +16198,14 @@
    },
    "heritage-grid-jorts": {
     "disp": false,
-    "nome": "GRID JORTS TARTAN BLUE/GRAY",
+    "nome": "GRID JORTS TARTAN BLUE/GREY",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "Shorts"
    },
    "heritage-grid-shirt": {
     "disp": true,
-    "nome": "GRID SHIRT TARTAN DARK BLUE/GRAY",
+    "nome": "GRID SHIRT TARTAN DARK BLUE/GREY",
     "prezzo": 85.0,
     "saldo": false,
     "tipo": "Camisas manga larga"
@@ -21810,7 +21811,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -41338,5 +41339,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 16:11:28"
+ "ultimo_controllo": "2026-12-10 16:21:51"
 }
