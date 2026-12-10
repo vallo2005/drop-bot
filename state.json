@@ -12118,7 +12118,7 @@
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
-    "disp": true,
+    "disp": false,
     "nome": "CAMO KNITWEAR DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20490,7 +20490,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 13:11:29"
+ "ultimo_controllo": "2026-12-10 13:21:26"
 }
