@@ -14176,7 +14176,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -18845,7 +18845,7 @@
     "tipo": "Shorts"
    },
    "poison-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT BLACK AND GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20091,7 +20091,7 @@
     "tipo": "Jewelry"
    },
    "script-double-side-scarf-black-white": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT DOUBLE SIDE SCARF BLACK & WHITE",
     "prezzo": 45.0,
     "saldo": false,
@@ -20728,7 +20728,7 @@
     "tipo": "Crewneck"
    },
    "speed-spoke-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SPEED SPOKE TEE BLACK & HEATHER GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -21813,7 +21813,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-red": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE RED",
     "prezzo": 145.0,
     "saldo": false,
@@ -40949,5 +40949,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 14:11:27"
+ "ultimo_controllo": "2026-12-10 14:21:27"
 }
