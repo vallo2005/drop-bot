@@ -21817,7 +21817,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -30528,7 +30528,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -31396,7 +31396,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -35974,7 +35974,7 @@
     "tipo": "Man Jacket Basic"
    },
    "nautica-navy-pinstripe-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Nautica Navy Pinstripe Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -37899,7 +37899,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 18:31:38"
+ "ultimo_controllo": "2026-12-10 18:41:26"
 }
