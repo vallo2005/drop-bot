@@ -11135,7 +11135,7 @@
     "tipo": "Hoodies"
    },
    "astro-tee-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "ASTRO TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -12003,7 +12003,7 @@
     "tipo": "Beanie"
    },
    "burnin-stripes-crewneck-black-and-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "BURNIN STRIPES LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -15671,7 +15671,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 18:11:24"
+ "ultimo_controllo": "2026-12-10 18:21:32"
 }
