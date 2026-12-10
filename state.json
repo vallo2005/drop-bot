@@ -12717,7 +12717,7 @@
     "tipo": "Knitwear"
    },
    "cold-university-knit-warm-green": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD UNIVERSITY KNIT WARM GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20690,7 +20690,7 @@
     "tipo": "Hoodies"
    },
    "sparkly-hoodie-pearl-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPARKLY HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41338,5 +41338,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 17:41:26"
+ "ultimo_controllo": "2026-12-10 17:47:57"
 }
