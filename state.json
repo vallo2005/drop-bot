@@ -13432,7 +13432,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-navy-and-yellow": {
-    "disp": true,
+    "disp": false,
     "nome": "CRUNCHY WAFFLE KNIT NAVY AND YELLOW",
     "prezzo": 89.0,
     "saldo": false,
@@ -41360,5 +41360,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 21:31:42"
+ "ultimo_controllo": "2026-12-10 21:41:27"
 }
