@@ -14177,7 +14177,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -27553,14 +27553,14 @@
    },
    "manteco-earflap-cap": {
     "disp": true,
-    "nome": "Manteco Earflap Cap",
+    "nome": "Nude Project x Manteco Earflap Cap",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "Headwear"
    },
    "manteco-long-coat": {
     "disp": true,
-    "nome": "Manteco Long Coat",
+    "nome": "Nude Project x Manteco Long Coat",
     "prezzo": 289.0,
     "saldo": false,
     "tipo": "Outerwear"
@@ -41356,5 +41356,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 19:39:47"
+ "ultimo_controllo": "2026-12-10 19:41:21"
 }
