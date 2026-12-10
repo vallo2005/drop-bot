@@ -14183,7 +14183,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20511,7 +20511,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -30083,7 +30083,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -30510,7 +30510,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 95.0,
     "saldo": false,
@@ -37433,7 +37433,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "picadilly-grey-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Picadilly Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38014,7 +38014,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41066,7 +41066,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41320,5 +41320,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 15:31:49"
+ "ultimo_controllo": "2026-12-10 15:41:45"
 }
