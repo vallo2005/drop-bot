@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1305,6 +1304,10 @@
    },
    "209585704": {
     "p": 32.99,
+    "s": 0
+   },
+   "209585729": {
+    "p": 49.99,
     "s": 0
    },
    "209587062": {
@@ -2851,8 +2854,8 @@
     "s": 0
    },
    "211018767": {
-    "p": 49.99,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "211018793": {
     "p": 39.95,
@@ -5824,6 +5827,10 @@
    "211915614": {
     "p": 12.55,
     "s": 30
+   },
+   "211915637": {
+    "p": 17.99,
+    "s": 0
    },
    "211915658": {
     "p": 17.99,
@@ -12946,7 +12953,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -16313,7 +16320,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21276,7 +21283,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -26473,7 +26480,7 @@
     "tipo": "Hoodie"
    },
    "jinju-hoodie-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Jinju Hoodie Navy",
     "prezzo": 129.0,
     "saldo": false,
@@ -38587,7 +38594,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40827,7 +40834,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "worldwide-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Worldwide Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40906,5 +40913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 08:32:59"
+ "ultimo_controllo": "2026-12-10 08:41:25"
 }
