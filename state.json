@@ -3222,8 +3222,8 @@
     "s": 0
    },
    "211157981": {
-    "p": 119.99,
-    "s": 0
+    "p": 89.99,
+    "s": 25
    },
    "211157983": {
     "p": 69.99,
@@ -36571,7 +36571,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "original-grey-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Original Grey Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -40850,5 +40850,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 00:31:33"
+ "ultimo_controllo": "2026-12-10 00:41:17"
 }
