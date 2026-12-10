@@ -12946,7 +12946,7 @@
     "tipo": "Camisetas manga corta woman"
    },
    "cosmos-arc-crewneck-india-ink": {
-    "disp": true,
+    "disp": false,
     "nome": "COSMOS ARC CREWNECK INDIA INK",
     "prezzo": 79.0,
     "saldo": false,
@@ -14150,7 +14150,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -14745,7 +14745,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17307,7 +17307,7 @@
     "tipo": "Polo manga corta"
    },
    "loose-icon-bracelet-silver": {
-    "disp": true,
+    "disp": false,
     "nome": "LOOSE ICON BRACELET SILVER",
     "prezzo": 49.0,
     "saldo": false,
@@ -20653,7 +20653,7 @@
     "tipo": "Hoodies"
    },
    "sparkly-hoodie-pearl-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SPARKLY HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -27201,7 +27201,7 @@
     "tipo": "Shirts & Polos"
    },
    "macro-dakota-puffer-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OG Puffer Jacket Black",
     "prezzo": 249.0,
     "saldo": false,
@@ -40913,5 +40913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 09:22:13"
+ "ultimo_controllo": "2026-12-10 09:31:46"
 }
