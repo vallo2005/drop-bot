@@ -1334,6 +1334,10 @@
     "p": 216.99,
     "s": 0
    },
+   "209649883": {
+    "p": 204.99,
+    "s": 0
+   },
    "209657441": {
     "p": 215.0,
     "s": 0
@@ -1468,6 +1472,10 @@
    },
    "210041089": {
     "p": 234.99,
+    "s": 0
+   },
+   "210047275": {
+    "p": 251.99,
     "s": 0
    },
    "210047353": {
@@ -1783,6 +1791,10 @@
    "210582185": {
     "p": 525.0,
     "s": 0
+   },
+   "210599172": {
+    "p": 18.99,
+    "s": 65
    },
    "210611671": {
     "p": 44.99,
@@ -4983,8 +4995,9 @@
     "s": 0
    },
    "211686905": {
-    "p": 44.99,
-    "s": 0
+    "a": 27.45,
+    "p": 27.45,
+    "s": 45
    },
    "211698913": {
     "p": 39.99,
@@ -13361,7 +13374,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CRUNCHY WAFFLE KNIT BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14250,7 +14263,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -34273,7 +34286,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40862,5 +40875,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 07:21:24"
+ "ultimo_controllo": "2026-12-10 07:31:52"
 }
