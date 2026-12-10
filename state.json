@@ -4405,6 +4405,10 @@
     "p": 51.0,
     "s": 0
    },
+   "211525014": {
+    "p": 51.0,
+    "s": 0
+   },
    "211525023": {
     "p": 51.0,
     "s": 0
@@ -11266,7 +11270,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -13380,7 +13384,7 @@
     "tipo": "Camisetas manga larga"
    },
    "crown-longsleeve-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CROWN LONGSLEEVE HEATHER GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -14745,7 +14749,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21409,7 +21413,7 @@
     "tipo": "Hoodies"
    },
    "stellar-tee-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STELLAR TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -23278,7 +23282,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -40913,5 +40917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 09:31:46"
+ "ultimo_controllo": "2026-12-10 09:41:29"
 }
