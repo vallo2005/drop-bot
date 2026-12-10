@@ -117,6 +117,10 @@
     "p": 59.99,
     "s": 0
    },
+   "204897529": {
+    "p": 59.99,
+    "s": 0
+   },
    "204897536": {
     "p": 79.99,
     "s": 0
@@ -245,6 +249,10 @@
    "207217124": {
     "p": 67.0,
     "s": 29
+   },
+   "207277247": {
+    "p": 35.99,
+    "s": 0
    },
    "207277249": {
     "p": 52.99,
@@ -2080,6 +2088,10 @@
    "210753137": {
     "p": 29.99,
     "s": 0
+   },
+   "210753955": {
+    "p": 34.95,
+    "s": 30
    },
    "210766748": {
     "p": 41.99,
@@ -12114,7 +12126,7 @@
     "tipo": "Camisetas manga larga"
    },
    "camo-thermal-longsleeve-tee-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CAMO THERMAL LONGSLEEVE TEE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -12835,7 +12847,7 @@
     "tipo": "Camisetas manga corta"
    },
    "combo-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "COMBO TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -15537,7 +15549,7 @@
     "tipo": "Hoodies"
    },
    "flying-home-tee-dress-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "FLYING HOME TEE INDIA INK",
     "prezzo": 49.0,
     "saldo": false,
@@ -40893,5 +40905,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 08:01:53"
+ "ultimo_controllo": "2026-12-10 08:11:22"
 }
