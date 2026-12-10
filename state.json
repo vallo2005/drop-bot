@@ -2802,8 +2802,8 @@
     "s": 0
    },
    "211018267": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018319": {
     "p": 29.99,
@@ -13828,7 +13828,7 @@
     "tipo": "Zip Hoodies"
    },
    "dark-flames-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DARK FLAMES TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -17615,7 +17615,7 @@
     "tipo": "Camisetas manga corta"
    },
    "mix-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "MIX TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -18833,7 +18833,7 @@
     "tipo": "Shorts"
    },
    "poison-knit-black": {
-    "disp": true,
+    "disp": false,
     "nome": "POISON KNIT BLACK AND GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -19176,7 +19176,7 @@
     "tipo": "Camisetas manga larga"
    },
    "ranglan-bicolor-thermal-longsleeve-green": {
-    "disp": true,
+    "disp": false,
     "nome": "RANGLAN BICOLOR THERMAL LONGSLEEVE GREEN",
     "prezzo": 59.0,
     "saldo": false,
@@ -40913,5 +40913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 08:51:24"
+ "ultimo_controllo": "2026-12-10 09:01:58"
 }
