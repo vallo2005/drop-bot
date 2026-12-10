@@ -24121,6 +24121,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "solare-navy-oversized-tee": {
+    "disp": true,
+    "nome": "Solare Navy Oversized Tee",
+    "prezzo": 55.0,
+    "saldo": false
+   },
    "spark-pearl-oversized-tee": {
     "disp": true,
     "nome": "Spark Pearl Oversized Tee",
@@ -40844,5 +40850,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-10 00:01:51"
+ "ultimo_controllo": "2026-12-10 00:11:22"
 }
