@@ -13823,7 +13823,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 18:21:23"
+ "ultimo_controllo": "2026-12-11 18:31:43"
 }
