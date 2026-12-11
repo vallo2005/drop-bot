@@ -14008,7 +14008,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -20896,7 +20896,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 06:33:17"
+ "ultimo_controllo": "2026-12-11 06:43:08"
 }
