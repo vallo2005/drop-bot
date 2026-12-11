@@ -11827,6 +11827,13 @@
     "saldo": false,
     "tipo": "Camisetas manga larga"
    },
+   "boney-zip-hoodie-heather-grey": {
+    "disp": true,
+    "nome": "BONEY ZIP HOODIE HEATHER GREY",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies"
+   },
    "boom-tee-white": {
     "disp": false,
     "nome": "BOOM TEE WHITE",
@@ -14312,6 +14319,13 @@
     "saldo": false,
     "tipo": "Hoodies"
    },
+   "distress-curved-hoodie-military-green": {
+    "disp": true,
+    "nome": "DISTRESS CURVED HOODIE MILITARY GREEN",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
    "distress-curved-hoodie-pink": {
     "disp": true,
     "nome": "DISTRESS CURVED HOODIE PINK",
@@ -15039,6 +15053,13 @@
     "prezzo": 65.0,
     "saldo": false,
     "tipo": "Cinturones"
+   },
+   "end-road-knit-blue": {
+    "disp": true,
+    "nome": "END ROAD KNIT BLUE",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Knitwear"
    },
    "endlessly-hoodie-india-ink": {
     "disp": true,
@@ -16040,6 +16061,20 @@
     "prezzo": 95.0,
     "saldo": false,
     "tipo": "Zip Hoodies"
+   },
+   "grid-longsleeve-green": {
+    "disp": true,
+    "nome": "GRID LONGSLEEVE GREEN",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
+   },
+   "grid-longsleeve-grey": {
+    "disp": true,
+    "nome": "GRID LONGSLEEVE GREY",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "grid-swimshorts-pink": {
     "disp": true,
@@ -17630,6 +17665,13 @@
     "saldo": false,
     "tipo": "Cap"
    },
+   "member-zip-hoodie-black": {
+    "disp": true,
+    "nome": "MEMBER ZIP HOODIE BLACK",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies"
+   },
    "memphis-hooded-shirt-blue-denim": {
     "disp": false,
     "nome": "MEMPHIS HOODED SHIRT BLUE DENIM",
@@ -18308,6 +18350,20 @@
     "prezzo": 95.0,
     "saldo": false,
     "tipo": "Zip Hoodies"
+   },
+   "nocturne-longsleeve-blue": {
+    "disp": true,
+    "nome": "NOCTURNE LONGSLEEVE BLUE",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
+   },
+   "nocturne-longsleeve-pink": {
+    "disp": true,
+    "nome": "NOCTURNE LONGSLEEVE PINK",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
     "disp": false,
@@ -19527,6 +19583,13 @@
     "saldo": false,
     "tipo": "Hoodies"
    },
+   "riding-club-longsleeve-black": {
+    "disp": true,
+    "nome": "RIDING CLUB LONGSLEEVE BLACK",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
+   },
    "riding-club-polo-black": {
     "disp": false,
     "nome": "RIDING CLUB POLO BLACK",
@@ -20024,6 +20087,13 @@
     "saldo": false,
     "tipo": "Underwear"
    },
+   "sage-longsleeve-tee-black": {
+    "disp": true,
+    "nome": "SAGE LONGSLEEVE TEE BLACK",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga woman"
+   },
    "saintless-longsleeve-grey": {
     "disp": false,
     "nome": "SAINTLESS LONGSLEEVE GREY",
@@ -20492,6 +20562,20 @@
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
+   },
+   "sideband-longsleeve-camo": {
+    "disp": true,
+    "nome": "SIDEBAND LONGSLEEVE CAMO",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
+   },
+   "sideband-longsleeve-heather-grey": {
+    "disp": true,
+    "nome": "SIDEBAND LONGSLEEVE HEATHER GREY",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "sight-bootcut-jeans-denim": {
     "disp": true,
@@ -22886,6 +22970,20 @@
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
+   },
+   "vertical-longsleeve-black": {
+    "disp": true,
+    "nome": "VERTICAL LONGSLEEVE BLACK",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
+   },
+   "vertical-longsleeve-heather-grey": {
+    "disp": true,
+    "nome": "VERTICAL LONGSLEEVE HEATHER GREY",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "vertical-sweatpants-black": {
     "disp": true,
@@ -41483,5 +41581,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 12:43:01"
+ "ultimo_controllo": "2026-12-11 12:53:04"
 }
