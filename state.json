@@ -13007,7 +13007,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -15723,7 +15723,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fur-hoodie-brown-leopard": {
-    "disp": true,
+    "disp": false,
     "nome": "FUR HOODIE BROWN LEOPARD",
     "prezzo": 179.0,
     "saldo": false,
@@ -17389,7 +17389,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "LOVEPODS HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 05:43:00"
+ "ultimo_controllo": "2026-12-11 05:52:57"
 }
