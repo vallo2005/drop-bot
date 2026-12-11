@@ -11072,8 +11072,8 @@
    "academy-knitwear-india-ink": {
     "disp": false,
     "nome": "ACADEMY KNIT INDIA INK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "acid-black-boxy-tank": {
@@ -11198,8 +11198,8 @@
    "aloha-shirt-grey": {
     "disp": true,
     "nome": "ALOHA SHIRT GREY",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "aloha-swimshorts-pink": {
@@ -11212,8 +11212,8 @@
    "alpha-knit-beige-black": {
     "disp": true,
     "nome": "ALPHA KNIT BEIGE & BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "always-moving-tank-top-navy": {
@@ -11611,8 +11611,8 @@
    "baseball-double-sleeve-tee-whitered": {
     "disp": true,
     "nome": "BASEBALL DOUBLE SLEEVE TEE WHITE/RED",
-    "prezzo": 59.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga"
    },
    "basic-boxers-pack-black": {
@@ -11863,8 +11863,8 @@
    "bling-sweatpants-beige": {
     "disp": true,
     "nome": "BLING SWEATPANTS LEOPARD",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
@@ -12143,15 +12143,15 @@
    "brick-lane-shirt-blue-square": {
     "disp": true,
     "nome": "BRICK LANE SHIRT BLUE SQUARE",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "bridle-polo-blue": {
     "disp": false,
     "nome": "BRIDLE POLO BLUE",
-    "prezzo": 55.0,
-    "saldo": false,
+    "prezzo": 35.0,
+    "saldo": true,
     "tipo": "Polo woman"
    },
    "brighton-beanie-black-grey": {
@@ -12262,8 +12262,8 @@
    "butterfly-v2-shorts-grey-black-denim": {
     "disp": true,
     "nome": "BUTTERFLY V2 SHORTS GREY/BLACK DENIM",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Shorts"
    },
    "c-knit-blue-copia": {
@@ -12360,8 +12360,8 @@
    "camo-hoodie-zip-pink": {
     "disp": false,
     "nome": "CAMO ZIP HOODIE PINK",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "camo-knitwear-dark-green": {
@@ -12472,8 +12472,8 @@
    "casino-stripes-knit-pale-jade": {
     "disp": false,
     "nome": "CASINO STRIPES KNIT PALE JADE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "cc-flag-tee-white": {
@@ -12710,8 +12710,8 @@
    "cloud-armour-puffer-olive-green": {
     "disp": false,
     "nome": "CLOUD ARMOR PUFFER OLIVE GREEN",
-    "prezzo": 145.0,
-    "saldo": false,
+    "prezzo": 85.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "cloudy-knit-black": {
@@ -12745,8 +12745,8 @@
    "club-hoodie-blue-yellow-1": {
     "disp": false,
     "nome": "CLUB HOODIE BLUE & YELLOW",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "club-longsleeve-polo-black": {
@@ -12822,8 +12822,8 @@
    "cold-521-hoodie-yellow": {
     "disp": false,
     "nome": "COLD 521 HOODIE YELLOW",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "cold-beanie-black": {
@@ -12920,8 +12920,8 @@
    "cold-logos-hoodie-ash-green": {
     "disp": false,
     "nome": "COLD LOGOS HOODIE ASH GREEN",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "cold-s-gym-boxy-tee-grey": {
@@ -12948,8 +12948,8 @@
    "cold-sport-tank-top-white": {
     "disp": false,
     "nome": "COLD SPORT TANK TOP WHITE",
-    "prezzo": 35.0,
-    "saldo": false,
+    "prezzo": 19.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "cold-sport-zip-hoodie-grey": {
@@ -13130,8 +13130,8 @@
    "combo-tee-white-red": {
     "disp": false,
     "nome": "COMBO TEE WHITE/RED",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "command-baby-tee-black": {
@@ -13179,8 +13179,8 @@
    "cool-cap-hoodie-mid-blue-washed": {
     "disp": false,
     "nome": "COOL CAP HOODIE MID BLUE WASHED",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "cool-cold-knit-beige": {
@@ -13340,8 +13340,8 @@
    "cowboy-varsity-hoodie-white-blue": {
     "disp": true,
     "nome": "COWBOY VARSITY HOODIE WHITE/BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "cracked-wallet-black": {
@@ -14369,8 +14369,8 @@
    "dirty-skull-polo-dark-grey": {
     "disp": false,
     "nome": "DIRTY SKULL POLO DARK GREY",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "discharge-hoodie-black": {
@@ -15076,8 +15076,8 @@
    "driven-zip-hoodie-blue-white": {
     "disp": false,
     "nome": "DRIVEN ZIP HOODIE BLUE & WHITE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "driven-zip-hoodie-indigo-blue": {
@@ -15615,15 +15615,15 @@
    "fever-jacket-black": {
     "disp": true,
     "nome": "FEVER JACKET BLACK",
-    "prezzo": 135.0,
-    "saldo": false,
+    "prezzo": 79.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "fever-jacket-blue": {
     "disp": true,
     "nome": "FEVER JACKET BLUE",
-    "prezzo": 135.0,
-    "saldo": false,
+    "prezzo": 79.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "fever-jacket-brown": {
@@ -16259,8 +16259,8 @@
    "grubby-knit-black": {
     "disp": true,
     "nome": "GRUBBY KNIT BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "grubby-knit-grey": {
@@ -16350,8 +16350,8 @@
    "harper-knit-beige": {
     "disp": false,
     "nome": "HARPER KNIT BEIGE & BROWN",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "harper-knit-blue": {
@@ -16434,15 +16434,15 @@
    "heat-gym-polo-grey": {
     "disp": false,
     "nome": "HEAT GYM POLO GREY",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "heat-gym-polo-navy": {
     "disp": true,
     "nome": "HEAT GYM POLO NAVY",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "heavenly-ring": {
@@ -16714,8 +16714,8 @@
    "hook-knit-beige": {
     "disp": true,
     "nome": "HOOK KNIT BEIGE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "hook-sneakers-black": {
@@ -17225,8 +17225,8 @@
    "kisses-and-dollar-knit-black-1": {
     "disp": true,
     "nome": "KISSES AND DOLLAR KNIT BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "kisses-and-dollar-knit-pink-1": {
@@ -17372,8 +17372,8 @@
    "leather-hoodie-brown": {
     "disp": false,
     "nome": "FAUX LEATHER ZIP HOODIE BROWN",
-    "prezzo": 109.0,
-    "saldo": false,
+    "prezzo": 65.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "lebron-boxers-pack": {
@@ -17820,8 +17820,8 @@
    "memphis-hooded-shirt-blue-denim": {
     "disp": false,
     "nome": "MEMPHIS HOODED SHIRT BLUE DENIM",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "memphis-hooded-shirt-green-and-yellow": {
@@ -17848,8 +17848,8 @@
    "messy-knit-black": {
     "disp": true,
     "nome": "MESSY KNIT BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "metal-script-tee-black": {
@@ -17981,8 +17981,8 @@
    "moonline-longsleeve-top-grey": {
     "disp": false,
     "nome": "MOONLINE LONGSLEEVE TOP GREY",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga woman"
    },
    "moonveil-puffer-blue": {
@@ -18009,8 +18009,8 @@
    "mr-worldwide-tee-pink": {
     "disp": true,
     "nome": "MR WORLDWIDE TEE PINK",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "muddy-v3-pants-dirty-blue": {
@@ -18030,8 +18030,8 @@
    "multifunctional-puffer-jacket-pistachio-green": {
     "disp": true,
     "nome": "MULTIFUNCTIONAL PUFFER JACKET PISTACHIO GREEN",
-    "prezzo": 155.0,
-    "saldo": false,
+    "prezzo": 89.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "muse-sweatpants-lime": {
@@ -18779,8 +18779,8 @@
    "orbit-hoodie-baltic-blue": {
     "disp": false,
     "nome": "ORBIT HOODIE BALTIC BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "origin-v2-denim-pants-black": {
@@ -19115,8 +19115,8 @@
    "playing-horse-hoodie-black": {
     "disp": false,
     "nome": "PLAYING HORSE HOODIE BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "playing-horse-hoodie-nautical-blue": {
@@ -19493,8 +19493,8 @@
    "rainy-tartan-v3-pants": {
     "disp": true,
     "nome": "RAINY TARTAN V3 PANTS",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Pantalones"
    },
    "rake-shirt-pink": {
@@ -19759,8 +19759,8 @@
    "riding-club-quarter-zip-knit-dark-grey": {
     "disp": false,
     "nome": "RIDING CLUB QUARTER ZIP DARK GREY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "riding-club-sweatpants-black": {
@@ -19927,8 +19927,8 @@
    "ripped-zip-hoodie-white": {
     "disp": true,
     "nome": "RIPPED ZIP HOODIE WHITE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "riveted-stripe-polo-knit-woman-grey": {
@@ -20032,8 +20032,8 @@
    "roller-knit-blue": {
     "disp": false,
     "nome": "ROLLER KNIT BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "roller-longsleeve-tee-black": {
@@ -20200,8 +20200,8 @@
    "run-club-tee-white": {
     "disp": false,
     "nome": "RUN CLUB TEE WHITE",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "running-horse-shirt-blue-stripes": {
@@ -20242,8 +20242,8 @@
    "saintless-longsleeve-grey": {
     "disp": false,
     "nome": "SAINTLESS LONGSLEEVE GREY",
-    "prezzo": 59.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga"
    },
    "saintless-necklace-silver": {
@@ -20270,8 +20270,8 @@
    "savage-washed-jacket-black": {
     "disp": true,
     "nome": "SAVAGE WASHED JACKET BLACK",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "savage-washed-jacket-black-red": {
@@ -21033,8 +21033,8 @@
    "sparkly-script-knit-off-white": {
     "disp": false,
     "nome": "SPARKLY SCRIPT KNIT OFF WHITE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "sparkly-tee-cosmic-blue": {
@@ -21803,8 +21803,8 @@
    "stormwing-hoodie-light-grey": {
     "disp": false,
     "nome": "STORMWING HOODIE LIGHT GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "strapline-tank-top-dark-grey": {
@@ -22377,8 +22377,8 @@
    "thermal-zip-hoodie-blue": {
     "disp": true,
     "nome": "THERMAL ZIP HOODIE BLUE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "thorns-bracalet": {
@@ -22608,8 +22608,8 @@
    "trippy-stop-knit-electric-blue": {
     "disp": true,
     "nome": "TRIPPY STOP ZIP KNIT BLUE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "trippy-stop-zip-knit-grey": {
@@ -23021,8 +23021,8 @@
    "varsity-hoodie-dark-blue": {
     "disp": false,
     "nome": "VARSITY HOODIE NAVY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "varsity-hoodie-dark-blue-1": {
@@ -23441,8 +23441,8 @@
    "wild-camo-sweatpants-light-grey": {
     "disp": false,
     "nome": "WILD CAMO SWEATPANTS LIGHT GREY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Sweatpants"
    },
    "wild-hoodie-green": {
@@ -23637,8 +23637,8 @@
    "worldwide-long-sleeve-shirt-blue-white": {
     "disp": false,
     "nome": "WORLDWIDE LONGSLEEVE SHIRT BLUE & WHITE",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "worldwide-longsleeve-white": {
@@ -41721,10 +41721,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 0,
+  "https://coldcultureworldwide.com": 50,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 14:31:43"
+ "ultimo_controllo": "2026-12-11 14:41:30"
 }
