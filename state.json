@@ -15006,7 +15006,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-bright-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DOWN TO LUCK HOODIE BRIGHT BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -15041,7 +15041,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -18527,7 +18527,7 @@
     "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -19605,7 +19605,7 @@
     "tipo": "Polo manga corta"
    },
    "redline-knit-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "REDLINE KNIT RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -21201,7 +21201,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -28818,7 +28818,7 @@
    "rallitas-longlseeve-brown": {
     "disp": true,
     "nome": "Sailor Long-Sleeve Tee Brown",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 17:21:24"
+ "ultimo_controllo": "2026-12-11 17:31:46"
 }
