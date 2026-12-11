@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12246,7 +12245,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BUNKER BOMBER BROWN",
     "prezzo": 145.0,
     "saldo": false,
@@ -12729,7 +12728,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-olive-green": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER OLIVE GREEN",
     "prezzo": 85.0,
     "saldo": true,
@@ -14458,7 +14457,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15011,7 +15010,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-bright-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BRIGHT BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -20198,7 +20197,7 @@
     "tipo": "Outwear"
    },
    "route-pu-jacket-red-and-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "ROUTE JACKET RED AND BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -41761,5 +41760,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 19:41:56"
+ "ultimo_controllo": "2026-12-11 19:51:25"
 }
