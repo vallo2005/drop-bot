@@ -2287,6 +2287,10 @@
     "p": 69.99,
     "s": 0
    },
+   "210885643": {
+    "p": 69.99,
+    "s": 0
+   },
    "210885751": {
     "p": 59.99,
     "s": 0
@@ -20391,7 +20395,7 @@
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SHADOWCROSS KNIT DARK GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41382,5 +41386,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 02:03:24"
+ "ultimo_controllo": "2026-12-11 02:13:02"
 }
