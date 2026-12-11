@@ -12823,7 +12823,7 @@
     "tipo": "Sweatpants woman"
    },
    "college-love-sweatpants-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLLEGE LOVE SWEATPANTS RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -41374,5 +41374,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 00:33:17"
+ "ultimo_controllo": "2026-12-11 00:43:00"
 }
