@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-10 23:10"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14045,7 +14044,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -20128,7 +20127,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -36376,7 +36375,7 @@
     "tipo": "Man Belt"
    },
    "new-monogram-white-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "New Monogram White Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -41439,5 +41438,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 10:00:45"
+ "ultimo_controllo": "2026-12-11 10:03:27"
 }
