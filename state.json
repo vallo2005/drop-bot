@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-10 23:10"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -13058,7 +13057,7 @@
     "tipo": "Hoodies"
    },
    "cosmos-arc-hoodie-india-ink": {
-    "disp": true,
+    "disp": false,
     "nome": "COSMOS ARC HOODIE INDIA INK",
     "prezzo": 89.0,
     "saldo": false,
@@ -13429,7 +13428,7 @@
     "tipo": "Sweatpants"
    },
    "crossed-sweatpants-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "CROSSED SWEATPANTS PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -21038,7 +21037,7 @@
     "tipo": "Camisetas manga corta"
    },
    "starry-socks-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARRY SOCKS BLACK",
     "prezzo": 9.0,
     "saldo": false,
@@ -36651,7 +36650,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "nohole-ecru-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Nohole Ecru Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41427,5 +41426,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 08:44:19"
+ "ultimo_controllo": "2026-12-11 08:53:09"
 }
