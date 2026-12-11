@@ -11356,7 +11356,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -13547,7 +13547,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -13603,7 +13603,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-ash-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE ASH GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14247,7 +14247,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -38120,7 +38120,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41426,5 +41426,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 08:12:58"
+ "ultimo_controllo": "2026-12-11 08:22:57"
 }
