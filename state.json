@@ -12225,7 +12225,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BUNKER BOMBER BROWN",
     "prezzo": 145.0,
     "saldo": false,
@@ -13219,7 +13219,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -41726,5 +41726,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 14:51:26"
+ "ultimo_controllo": "2026-12-11 15:02:01"
 }
