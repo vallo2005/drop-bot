@@ -12720,7 +12720,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-olive-green": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER OLIVE GREEN",
     "prezzo": 85.0,
     "saldo": true,
@@ -17858,7 +17858,7 @@
     "tipo": "Sweatpants"
    },
    "messy-knit-black": {
-    "disp": true,
+    "disp": false,
     "nome": "MESSY KNIT BLACK",
     "prezzo": 49.0,
     "saldo": true,
@@ -41738,5 +41738,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 16:01:55"
+ "ultimo_controllo": "2026-12-11 16:11:22"
 }
