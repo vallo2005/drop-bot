@@ -21290,7 +21290,7 @@
     "tipo": "Hoodies"
    },
    "starlight-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -33758,7 +33758,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41768,5 +41768,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 21:41:31"
+ "ultimo_controllo": "2026-12-11 21:51:28"
 }
