@@ -21059,7 +21059,7 @@
     "tipo": "Hoodies"
    },
    "sparkly-script-knit-off-white": {
-    "disp": true,
+    "disp": false,
     "nome": "SPARKLY SCRIPT KNIT OFF WHITE",
     "prezzo": 49.0,
     "saldo": true,
@@ -41768,5 +41768,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 22:21:21"
+ "ultimo_controllo": "2026-12-11 22:31:40"
 }
