@@ -33746,7 +33746,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -35657,7 +35657,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39465,7 +39465,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 19:01:54"
+ "ultimo_controllo": "2026-12-11 19:11:22"
 }
