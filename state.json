@@ -1457,7 +1457,7 @@
     "s": 18
    },
    "209880009": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "209946349": {
@@ -2784,8 +2784,8 @@
     "s": 0
    },
    "211018113": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018115": {
     "p": 39.95,
@@ -12020,7 +12020,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BUNKER BOMBER BROWN",
     "prezzo": 145.0,
     "saldo": false,
@@ -14127,7 +14127,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dining-check-belt-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DINING CHECK BELT BLACK TARTAN",
     "prezzo": 65.0,
     "saldo": false,
@@ -16010,7 +16010,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -20896,7 +20896,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": true,
+    "disp": false,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 06:43:08"
+ "ultimo_controllo": "2026-12-11 06:53:07"
 }
