@@ -785,8 +785,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -1457,7 +1457,7 @@
     "s": 18
    },
    "209880009": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "209946349": {
@@ -1541,7 +1541,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -20938,7 +20938,7 @@
     "tipo": "Camisetas manga corta"
    },
    "stallion-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "STALLION TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -21169,7 +21169,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-black-red": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE BLACK & RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 06:03:28"
+ "ultimo_controllo": "2026-12-11 06:13:03"
 }
