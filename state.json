@@ -15223,7 +15223,7 @@
     "tipo": "Knitwear"
    },
    "endlessly-hoodie-india-ink": {
-    "disp": false,
+    "disp": true,
     "nome": "ENDLESSLY HOODIE INDIA INK",
     "prezzo": 89.0,
     "saldo": false,
@@ -39703,7 +39703,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41502,7 +41502,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 17:31:46"
+ "ultimo_controllo": "2026-12-11 17:41:30"
 }
