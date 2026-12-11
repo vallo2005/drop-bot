@@ -34885,7 +34885,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lof-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lof Pink Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 03:43:00"
+ "ultimo_controllo": "2026-12-11 03:51:55"
 }
