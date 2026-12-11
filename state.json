@@ -13791,7 +13791,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-ash-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE ASH GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15548,7 +15548,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fever-bag-black": {
-    "disp": true,
+    "disp": false,
     "nome": "FEVER BAG BLACK",
     "prezzo": 135.0,
     "saldo": false,
@@ -17760,7 +17760,7 @@
     "tipo": "Sweatpants"
    },
    "maison-street-zip-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "MAISON STREET ZIP HOODIE HEATHER GREY",
     "prezzo": 95.0,
     "saldo": false,
@@ -25053,7 +25053,7 @@
    "androgina-long-sleeve-tee": {
     "disp": true,
     "nome": "Androgina Long-Sleeve Tee",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -25081,7 +25081,7 @@
    "apres-hours-long-sleeve-tee": {
     "disp": true,
     "nome": "Apres Hours Long-Sleeve Tee",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -26775,14 +26775,14 @@
    "grand-ressort-long-sleeve-brown": {
     "disp": true,
     "nome": "Grand Ressort Long-Sleeve Brown",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "grand-ressort-long-sleeve-white": {
     "disp": true,
     "nome": "Grand Ressort Long-Sleeve White",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -27470,14 +27470,14 @@
    "long-island-long-sleeve-tee-beige": {
     "disp": true,
     "nome": "Long Island Long-Sleeve Tee Beige",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "long-island-long-sleeve-tee-olive": {
     "disp": true,
     "nome": "Long Island Long-Sleeve Tee Olive",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -28106,7 +28106,7 @@
    "mon-amour-long-sleeve-tee-white": {
     "disp": true,
     "nome": "Mon Amour Long-Sleeve Tee White",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -28880,7 +28880,7 @@
    "riverdale-long-sleeve-tee-navy": {
     "disp": false,
     "nome": "Riverdale Long-Sleeve Tee Navy",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -29226,14 +29226,14 @@
    "solid-long-sleeve-tee-ash": {
     "disp": true,
     "nome": "Solid Long-Sleeve Tee Ash",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "solid-long-sleeve-tee-pink": {
     "disp": true,
     "nome": "Solid Long-Sleeve Tee Pink",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -41738,5 +41738,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 16:41:28"
+ "ultimo_controllo": "2026-12-11 16:51:24"
 }
