@@ -16637,7 +16637,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -19199,7 +19199,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20382,7 +20382,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -22279,7 +22279,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -29584,6 +29584,13 @@
    "the-sabbatical-long-sleeve-tee": {
     "disp": true,
     "nome": "The Sabbatical Long-Sleeve Tee",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "the-sabbatical-long-sleeve-tee-ash": {
+    "disp": true,
+    "nome": "The Sabbatical Long-Sleeve Tee Ash",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
@@ -41749,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 17:11:27"
+ "ultimo_controllo": "2026-12-11 17:21:24"
 }
