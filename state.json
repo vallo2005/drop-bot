@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11621,7 +11622,7 @@
     "tipo": "Pantalones"
    },
    "baseball-double-sleeve-tee-whitered": {
-    "disp": true,
+    "disp": false,
     "nome": "BASEBALL DOUBLE SLEEVE TEE WHITE/RED",
     "prezzo": 29.0,
     "saldo": true,
@@ -17214,7 +17215,7 @@
     "tipo": "Hoodies"
    },
    "kiss-in-the-astros-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "KISS IN THE ASTROS TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -17648,7 +17649,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -41738,5 +41739,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 16:11:22"
+ "ultimo_controllo": "2026-12-11 16:22:43"
 }
