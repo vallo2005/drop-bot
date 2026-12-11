@@ -81,6 +81,7 @@
   "https://5mc2.com": "2026-12-10 23:10"
  },
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14807,7 +14808,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-bright-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DOWN TO LUCK HOODIE BRIGHT BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -18958,7 +18959,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -20127,7 +20128,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -38995,7 +38996,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41172,7 +41173,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41426,5 +41427,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 09:13:02"
+ "ultimo_controllo": "2026-12-11 09:23:53"
 }
