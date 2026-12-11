@@ -1152,6 +1152,10 @@
     "p": 52.5,
     "s": 65
    },
+   "209437654": {
+    "p": 20.99,
+    "s": 66
+   },
    "209441427": {
     "p": 47.69,
     "s": 10
@@ -13240,7 +13244,7 @@
     "tipo": "Camisetas manga larga"
    },
    "crossed-longsleeve-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CROSSED LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -41378,5 +41382,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 01:43:06"
+ "ultimo_controllo": "2026-12-11 01:53:03"
 }
