@@ -20142,7 +20142,7 @@
     "tipo": "Jewelry"
    },
    "script-double-side-scarf-black-white": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT DOUBLE SIDE SCARF BLACK & WHITE",
     "prezzo": 45.0,
     "saldo": false,
@@ -41378,5 +41378,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 01:13:01"
+ "ultimo_controllo": "2026-12-11 01:22:59"
 }
