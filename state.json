@@ -13547,7 +13547,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -13603,7 +13603,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-ash-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE ASH GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14247,7 +14247,7 @@
     "tipo": "Crewneck"
    },
    "distress-curved-crewneck-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED CREWNECK RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -20127,7 +20127,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -36062,7 +36062,7 @@
     "tipo": "Man Jacket Basic"
    },
    "nautica-navy-pinstripe-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Nautica Navy Pinstripe Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -41426,5 +41426,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 08:03:27"
+ "ultimo_controllo": "2026-12-11 08:12:58"
 }
