@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-10 23:10"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -13947,7 +13946,7 @@
     "tipo": "Knitwear"
    },
    "day-to-day-knit-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -14808,7 +14807,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-bright-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BRIGHT BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -18959,7 +18958,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -41427,5 +41426,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 09:23:53"
+ "ultimo_controllo": "2026-12-11 09:33:17"
 }
