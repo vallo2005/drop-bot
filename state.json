@@ -14710,7 +14710,7 @@
     "tipo": "Camisetas manga corta"
    },
    "distress-defense-tee-white-1": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS DEFENSE TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -38420,7 +38420,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41726,5 +41726,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 15:02:01"
+ "ultimo_controllo": "2026-12-11 15:11:28"
 }
