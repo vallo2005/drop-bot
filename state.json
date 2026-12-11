@@ -14236,7 +14236,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14355,7 +14355,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dining-check-belt-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DINING CHECK BELT BLACK TARTAN",
     "prezzo": 65.0,
     "saldo": false,
@@ -14453,7 +14453,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16854,7 +16854,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": false,
+    "disp": true,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20858,7 +20858,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -39437,7 +39437,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 19:11:22"
+ "ultimo_controllo": "2026-12-11 19:21:44"
 }
