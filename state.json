@@ -12260,7 +12260,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "BUNKER BOMBER OFF-WHITE",
     "prezzo": 145.0,
     "saldo": false,
@@ -16369,7 +16369,7 @@
     "tipo": "Hoodies"
    },
    "harper-jacket-faded-black-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "HARPER JACKET FADED BLACK DENIM",
     "prezzo": 135.0,
     "saldo": false,
@@ -18308,7 +18308,7 @@
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
-    "disp": false,
+    "disp": true,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
     "prezzo": 35.0,
     "saldo": false,
@@ -41768,5 +41768,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 20:41:28"
+ "ultimo_controllo": "2026-12-11 20:51:30"
 }
