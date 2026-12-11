@@ -81,7 +81,6 @@
   "https://5mc2.com": "2026-12-10 23:10"
  },
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -5087,6 +5086,10 @@
    },
    "211677618": {
     "p": 35.99,
+    "s": 0
+   },
+   "211679752": {
+    "p": 74.99,
     "s": 0
    },
    "211686661": {
@@ -41189,7 +41192,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41443,5 +41446,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 10:23:55"
+ "ultimo_controllo": "2026-12-11 10:33:18"
 }
