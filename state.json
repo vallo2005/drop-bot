@@ -20018,7 +20018,7 @@
     "tipo": "Jewelry"
    },
    "rose-hoodie-pearl-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "ROSE HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41588,5 +41588,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 13:13:01"
+ "ultimo_controllo": "2026-12-11 13:23:02"
 }
