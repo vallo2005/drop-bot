@@ -13466,7 +13466,7 @@
     "tipo": "Sweatpants"
    },
    "crossed-sweatpants-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "CROSSED SWEATPANTS PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -14201,7 +14201,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dining-check-belt-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DINING CHECK BELT BLACK TARTAN",
     "prezzo": 65.0,
     "saldo": false,
@@ -20039,7 +20039,7 @@
     "tipo": "Outwear"
    },
    "route-pu-jacket-red-and-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "ROUTE JACKET RED AND BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -41588,5 +41588,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 13:33:16"
+ "ultimo_controllo": "2026-12-11 13:43:09"
 }
