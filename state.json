@@ -20004,7 +20004,7 @@
     "tipo": "Camisas manga larga"
    },
    "rush-zipper-hoodie-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "RUSH ZIPPER HOODIE GREY",
     "prezzo": 95.0,
     "saldo": false,
@@ -26790,6 +26790,27 @@
     "prezzo": 119.0,
     "saldo": false,
     "tipo": "Shirt"
+   },
+   "item-test-ring-tr": {
+    "disp": true,
+    "nome": "Item Test RING-TR",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "item-test-un-de-tup": {
+    "disp": true,
+    "nome": "Item Test UN-DE-TUP",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
+   },
+   "item-test-un-fot-tus": {
+    "disp": true,
+    "nome": "Item Test UN-FOT-TUS",
+    "prezzo": null,
+    "saldo": false,
+    "tipo": ""
    },
    "jadore-belt-brown": {
     "disp": false,
@@ -41462,5 +41483,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 12:33:21"
+ "ultimo_controllo": "2026-12-11 12:43:01"
 }
