@@ -14624,7 +14624,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dogs-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOGS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -17389,7 +17389,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-hoodie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 05:33:12"
+ "ultimo_controllo": "2026-12-11 05:43:00"
 }
