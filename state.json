@@ -16637,7 +16637,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -19199,7 +19199,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -19290,7 +19290,7 @@
     "tipo": "Zip Hoodies"
    },
    "posh-zip-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "POSH ZIP HOODIE NAVY",
     "prezzo": 95.0,
     "saldo": false,
@@ -37456,7 +37456,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "original-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 18:31:43"
+ "ultimo_controllo": "2026-12-11 18:41:25"
 }
