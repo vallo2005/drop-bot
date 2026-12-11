@@ -11534,7 +11534,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -13739,7 +13739,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -15363,7 +15363,7 @@
     "tipo": "Outwear"
    },
    "everyday-puffer-gray-camo": {
-    "disp": true,
+    "disp": false,
     "nome": "EVERYDAY PUFFER GREY CAMO",
     "prezzo": 155.0,
     "saldo": false,
@@ -18527,7 +18527,7 @@
     "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 18:01:51"
+ "ultimo_controllo": "2026-12-11 18:11:21"
 }
