@@ -2759,6 +2759,10 @@
     "p": 144.0,
     "s": 0
    },
+   "211009105": {
+    "p": 162.0,
+    "s": 0
+   },
    "211009186": {
     "p": 174.0,
     "s": 0
@@ -13543,7 +13547,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -22405,7 +22409,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -41422,5 +41426,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 07:53:04"
+ "ultimo_controllo": "2026-12-11 08:00:59"
 }
