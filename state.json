@@ -2790,8 +2790,8 @@
     "s": 0
    },
    "211018065": {
-    "p": 29.99,
-    "s": 25
+    "p": 39.99,
+    "s": 0
    },
    "211018066": {
     "p": 36.99,
@@ -21227,7 +21227,7 @@
     "tipo": "Camisetas manga corta"
    },
    "stallion-tee-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "STALLION TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -41726,5 +41726,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 14:11:29"
+ "ultimo_controllo": "2026-12-11 14:21:28"
 }
