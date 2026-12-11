@@ -14240,7 +14240,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -15899,7 +15899,7 @@
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15969,7 +15969,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fur-hoodie-brown-leopard": {
-    "disp": false,
+    "disp": true,
     "nome": "FUR HOODIE BROWN LEOPARD",
     "prezzo": 179.0,
     "saldo": false,
@@ -17649,7 +17649,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "LOVEPODS HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -41760,5 +41760,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 19:51:25"
+ "ultimo_controllo": "2026-12-11 20:01:51"
 }
