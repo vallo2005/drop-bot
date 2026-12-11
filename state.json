@@ -77,9 +77,7 @@
   }
  },
  "chat_id": "6627528923",
- "chiusi": {
-  "https://5mc2.com": "2026-12-10 23:10"
- },
+ "chiusi": {},
  "errori": {
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
@@ -7194,6 +7192,20 @@
     "saldo": false,
     "tipo": ""
    },
+   "baby-blue-galaxy-beanie": {
+    "disp": true,
+    "nome": "Galaxy Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "baby-blue-galaxy-chunky-jacket": {
+    "disp": true,
+    "nome": "Galaxy Chunky Jacket",
+    "prezzo": 179.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "baby-blue-hoodie": {
     "disp": false,
     "nome": "Cloud Stepper Hoodie",
@@ -7369,6 +7381,13 @@
     "saldo": false,
     "tipo": ""
    },
+   "black-leather-memories-card-holder": {
+    "disp": true,
+    "nome": "Memories Card Holder",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "blooming-hoodie": {
     "disp": false,
     "nome": "Blooming Hoodie",
@@ -7384,7 +7403,7 @@
     "tipo": ""
    },
    "bootcut-denim-pants-sun-dust": {
-    "disp": false,
+    "disp": true,
     "nome": "Bootcut Denim Pants",
     "prezzo": 119.0,
     "saldo": false,
@@ -7401,6 +7420,13 @@
     "disp": false,
     "nome": "Cloud Stepper Full Zip Sweat",
     "prezzo": 99.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "bordeaux-cream-a-lovely-knit": {
+    "disp": true,
+    "nome": "A Lovely Knit",
+    "prezzo": 110.0,
     "saldo": false,
     "tipo": ""
    },
@@ -7495,6 +7521,20 @@
     "saldo": false,
     "tipo": ""
    },
+   "carbon-black-galaxy-beanie": {
+    "disp": true,
+    "nome": "Galaxy Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "carbon-black-galaxy-chunky-jacket": {
+    "disp": true,
+    "nome": "Galaxy Chunky Jacket",
+    "prezzo": 179.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "champ-grey-cloudstepper-crewneck": {
     "disp": true,
     "nome": "Cloud Stepper Crewneck",
@@ -7555,6 +7595,13 @@
     "disp": false,
     "nome": "Championship Tee",
     "prezzo": 52.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "check-mate-mohair-beanie": {
+    "disp": true,
+    "nome": "Mate Mohair Beanie",
+    "prezzo": 45.0,
     "saldo": false,
     "tipo": ""
    },
@@ -7670,10 +7717,24 @@
     "saldo": false,
     "tipo": "Sweatshorts"
    },
+   "coconut-scented-candle": {
+    "disp": true,
+    "nome": "Coconut Scented Candle",
+    "prezzo": 15.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "comic-sans-baby-tee": {
     "disp": true,
     "nome": "Comic Sans Baby Tee",
     "prezzo": 37.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "cookies-cream-college-zip-up-knit": {
+    "disp": true,
+    "nome": "College Zip-Up Knit",
+    "prezzo": 129.0,
     "saldo": false,
     "tipo": ""
    },
@@ -8167,6 +8228,13 @@
     "saldo": false,
     "tipo": "Zip Hoodie"
    },
+   "free-scented-candle": {
+    "disp": true,
+    "nome": "Free Scented Candle",
+    "prezzo": 19.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "freedom-tee-gym-grey": {
     "disp": false,
     "nome": "Freedom Tee",
@@ -8650,6 +8718,13 @@
     "saldo": false,
     "tipo": "Zip Hoodie"
    },
+   "mistletoe-green-galaxy-beanie": {
+    "disp": true,
+    "nome": "Galaxy Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "moka-necklace": {
     "disp": true,
     "nome": "Moka Necklace",
@@ -8670,6 +8745,13 @@
     "prezzo": 25.0,
     "saldo": false,
     "tipo": "underwear"
+   },
+   "monsieur-pleated-pants": {
+    "disp": true,
+    "nome": "Monsieur Pleated Pants",
+    "prezzo": 109.0,
+    "saldo": false,
+    "tipo": ""
    },
    "morphic-layered-shirt": {
     "disp": false,
@@ -9094,6 +9176,20 @@
     "saldo": false,
     "tipo": ""
    },
+   "red-leather-memories-card-holder": {
+    "disp": true,
+    "nome": "Memories Card Holder",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "red-velvet-college-zip-up-knit": {
+    "disp": true,
+    "nome": "College Zip-Up Knit",
+    "prezzo": 129.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "remedy-tee": {
     "disp": false,
     "nome": "Remedy Tee",
@@ -9186,14 +9282,14 @@
     "tipo": ""
    },
    "rust-black-shearling-aviator-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Shearling Aviator Jacket",
     "prezzo": 179.0,
     "saldo": false,
     "tipo": ""
    },
    "rust-brown-shearling-aviator-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Shearling Aviator Jacket",
     "prezzo": 179.0,
     "saldo": false,
@@ -9430,8 +9526,15 @@
     "saldo": false,
     "tipo": ""
    },
+   "sticker-pack-xmas-edition": {
+    "disp": true,
+    "nome": "Sticker Pack",
+    "prezzo": 8.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "straight-cut-aged-denim-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -9773,6 +9876,27 @@
     "saldo": false,
     "tipo": ""
    },
+   "vanilla-coconut-scented-candle": {
+    "disp": true,
+    "nome": "Vanilla & Coconut Scented Candle",
+    "prezzo": 15.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "vanilla-scented-candle": {
+    "disp": true,
+    "nome": "Vanilla Scented Candle",
+    "prezzo": 15.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "varsity-patchwork-hoodie": {
+    "disp": true,
+    "nome": "Varsity Patchwork Hoodie",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "vintage-black-waffle-double-sleeve": {
     "disp": false,
     "nome": "Vintage Black Waffle Double-Sleeve",
@@ -9927,10 +10051,24 @@
     "saldo": false,
     "tipo": ""
    },
+   "wild-cherry-mate-mohair-beanie": {
+    "disp": true,
+    "nome": "Mate Mohair Beanie",
+    "prezzo": 45.0,
+    "saldo": false,
+    "tipo": ""
+   },
    "wimbledon-green-dynasty-polo": {
     "disp": false,
     "nome": "Wimbledon Green Dynasty Polo",
     "prezzo": 110.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "wool-aviator-jacket": {
+    "disp": true,
+    "nome": "Wool Aviator Jacket",
+    "prezzo": 229.0,
     "saldo": false,
     "tipo": ""
    },
@@ -15006,7 +15144,7 @@
     "tipo": "Hoodies"
    },
    "dynamic-tee-black-and-orange": {
-    "disp": true,
+    "disp": false,
     "nome": "DYNAMIC TEE BLACK AND ORANGE",
     "prezzo": 49.0,
     "saldo": false,
@@ -18072,7 +18210,7 @@
     "tipo": "Knitwear"
    },
    "new-curved-knit-grey-white": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED KNIT GREY & WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -41588,5 +41726,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 13:55:10"
+ "ultimo_controllo": "2026-12-11 14:01:53"
 }
