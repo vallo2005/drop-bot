@@ -15883,7 +15883,7 @@
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20965,7 +20965,7 @@
     "tipo": "Pantalones"
    },
    "solid-cargo-pants-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "SOLID CARGO PANTS BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -27132,7 +27132,7 @@
     "tipo": "T-Shirt"
    },
    "kables-pant": {
-    "disp": false,
+    "disp": true,
     "nome": "Empire Knitted Jogger Pants",
     "prezzo": 139.0,
     "saldo": false,
@@ -41730,5 +41730,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 15:31:39"
+ "ultimo_controllo": "2026-12-11 15:41:26"
 }
