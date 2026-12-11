@@ -15671,7 +15671,7 @@
     "tipo": "Pantalones"
    },
    "fever-racer-jacket-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "FEVER RACER JACKET BLUE",
     "prezzo": 135.0,
     "saldo": false,
@@ -33186,7 +33186,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -35657,7 +35657,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -40431,7 +40431,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41756,5 +41756,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 18:51:27"
+ "ultimo_controllo": "2026-12-11 19:01:54"
 }
