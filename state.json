@@ -12020,7 +12020,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BUNKER BOMBER BROWN",
     "prezzo": 145.0,
     "saldo": false,
@@ -14127,7 +14127,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dining-check-belt-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DINING CHECK BELT BLACK TARTAN",
     "prezzo": 65.0,
     "saldo": false,
@@ -16010,7 +16010,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -16878,7 +16878,7 @@
     "tipo": "Zip Hoodies"
    },
    "jet-ski-tee-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "JET SKI TEE LIGHT GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -29529,7 +29529,7 @@
     "tipo": "Knitwear"
    },
    "westside-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Westside Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -41390,5 +41390,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 06:22:59"
+ "ultimo_controllo": "2026-12-11 06:33:17"
 }
