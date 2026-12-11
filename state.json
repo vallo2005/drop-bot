@@ -15839,7 +15839,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "gleenwood-plaid-tartan-shirt-black-white": {
-    "disp": true,
+    "disp": false,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT BLACK & WHITE",
     "prezzo": 85.0,
     "saldo": false,
@@ -41366,5 +41366,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-11 00:13:02"
+ "ultimo_controllo": "2026-12-11 00:23:03"
 }
