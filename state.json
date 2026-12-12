@@ -1579,7 +1579,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 65.99,
+    "p": 49.99,
     "s": 0
    },
    "210241536": {
@@ -3474,8 +3474,8 @@
     "s": 20
    },
    "211223361": {
-    "p": 33.95,
-    "s": 15
+    "p": 39.99,
+    "s": 0
    },
    "211223463": {
     "p": 49.99,
@@ -3643,7 +3643,7 @@
    },
    "211271279": {
     "p": 82.99,
-    "s": 0
+    "s": 24
    },
    "211295270": {
     "p": 61.99,
@@ -26874,7 +26874,7 @@
     "tipo": "T-Shirt"
    },
    "greene-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Greene Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -35686,7 +35686,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -41806,5 +41806,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 18:51:24"
+ "ultimo_controllo": "2026-12-12 19:01:52"
 }
