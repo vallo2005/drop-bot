@@ -22304,7 +22304,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -41794,5 +41794,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 10:01:59"
+ "ultimo_controllo": "2026-12-12 10:11:21"
 }
