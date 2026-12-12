@@ -19649,7 +19649,7 @@
     "tipo": "Polo manga corta"
    },
    "redline-knit-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "REDLINE KNIT RED",
     "prezzo": 95.0,
     "saldo": false,
@@ -41806,5 +41806,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 17:11:22"
+ "ultimo_controllo": "2026-12-12 17:21:24"
 }
