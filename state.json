@@ -20324,7 +20324,7 @@
     "tipo": "Cap"
    },
    "savage-washed-jacket-black": {
-    "disp": true,
+    "disp": false,
     "nome": "SAVAGE WASHED JACKET BLACK",
     "prezzo": 55.0,
     "saldo": true,
@@ -21682,7 +21682,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-blue-denim-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS V2 PANTS BLUE DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -41802,5 +41802,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 12:11:23"
+ "ultimo_controllo": "2026-12-12 12:21:24"
 }
