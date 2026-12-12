@@ -17258,7 +17258,7 @@
     "tipo": "Hoodies"
    },
    "kiss-in-the-astros-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "KISS IN THE ASTROS TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -41802,5 +41802,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 14:21:27"
+ "ultimo_controllo": "2026-12-12 14:31:37"
 }
