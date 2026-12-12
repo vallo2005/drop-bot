@@ -23387,7 +23387,7 @@
     "tipo": "Polo manga corta"
    },
    "whipped-cream-zip-longsleeve-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "WHIPPED CREAM ZIP LONGSLEEVE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -41772,5 +41772,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 05:11:23"
+ "ultimo_controllo": "2026-12-12 05:21:24"
 }
