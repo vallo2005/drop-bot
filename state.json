@@ -16397,7 +16397,7 @@
     "tipo": "Hoodies"
    },
    "harper-jacket-faded-black-denim": {
-    "disp": true,
+    "disp": false,
     "nome": "HARPER JACKET FADED BLACK DENIM",
     "prezzo": 135.0,
     "saldo": false,
@@ -41802,5 +41802,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 12:23:46"
+ "ultimo_controllo": "2026-12-12 12:31:39"
 }
