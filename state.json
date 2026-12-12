@@ -17283,7 +17283,7 @@
     "tipo": "Hoodies"
    },
    "kisses-and-dollar-knit-black-1": {
-    "disp": true,
+    "disp": false,
     "nome": "KISSES AND DOLLAR KNIT BLACK",
     "prezzo": 49.0,
     "saldo": true,
@@ -41806,5 +41806,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 16:21:14"
+ "ultimo_controllo": "2026-12-12 16:31:38"
 }
