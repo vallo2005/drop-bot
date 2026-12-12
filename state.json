@@ -21315,7 +21315,7 @@
     "tipo": "Beanie"
    },
    "starlight-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -41806,5 +41806,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 20:21:19"
+ "ultimo_controllo": "2026-12-12 20:31:37"
 }
