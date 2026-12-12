@@ -40110,7 +40110,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -41806,5 +41806,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 22:31:29"
+ "ultimo_controllo": "2026-12-12 22:41:23"
 }
