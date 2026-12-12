@@ -19543,7 +19543,7 @@
     "tipo": "Knitwear"
    },
    "rainy-tartan-v3-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "RAINY TARTAN V3 PANTS",
     "prezzo": 49.0,
     "saldo": true,
@@ -41798,5 +41798,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 11:21:23"
+ "ultimo_controllo": "2026-12-12 11:31:47"
 }
