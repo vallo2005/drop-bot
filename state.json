@@ -149,6 +149,10 @@
     "p": 32.99,
     "s": 0
    },
+   "206129232": {
+    "p": 32.99,
+    "s": 0
+   },
    "206317164": {
     "p": 32.99,
     "s": 0
@@ -8283,7 +8287,7 @@
    "free-scented-candle": {
     "disp": true,
     "nome": "Free Scented Candle",
-    "prezzo": 19.0,
+    "prezzo": 15.0,
     "saldo": false,
     "tipo": ""
    },
@@ -27100,7 +27104,7 @@
     "tipo": ""
    },
    "item-test-un-de-tup": {
-    "disp": true,
+    "disp": false,
     "nome": "Item Test UN-DE-TUP",
     "prezzo": null,
     "saldo": false,
@@ -41798,5 +41802,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 11:51:22"
+ "ultimo_controllo": "2026-12-12 12:01:51"
 }
