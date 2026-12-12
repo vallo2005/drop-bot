@@ -13827,7 +13827,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-ash-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE ASH GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -24778,6 +24778,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "uniform-off-sand-long-sleeve": {
+    "disp": true,
+    "nome": "Uniform Off Sand Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "uniform-shadow-long-sleeve": {
     "disp": true,
     "nome": "Uniform Shadow Long Sleeve",
@@ -25788,7 +25794,7 @@
     "saldo": true
    },
    "cerise-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Camden Barrel Jeans",
     "prezzo": 159.0,
     "saldo": false,
@@ -41788,5 +41794,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-12 08:31:55"
+ "ultimo_controllo": "2026-12-12 08:41:24"
 }
