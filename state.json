@@ -2954,8 +2954,8 @@
     "s": 20
    },
    "211018818": {
-    "p": 49.99,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "211018859": {
     "p": 39.99,
@@ -16468,7 +16468,7 @@
     "tipo": "Hoodies"
    },
    "heart-ashtray-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "HEART ASHTRAY TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -41817,5 +41817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-13 11:41:22"
+ "ultimo_controllo": "2026-12-13 11:51:22"
 }
