@@ -7124,7 +7124,7 @@
     "tipo": ""
    },
    "5mc2-shopper": {
-    "disp": true,
+    "disp": false,
     "nome": "5MC2 Shopper",
     "prezzo": 3.0,
     "saldo": false,
@@ -41817,5 +41817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-13 12:51:20"
+ "ultimo_controllo": "2026-12-13 13:01:50"
 }
