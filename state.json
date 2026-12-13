@@ -1579,7 +1579,7 @@
     "s": 10
    },
    "210239633": {
-    "p": 49.99,
+    "p": 65.99,
     "s": 0
    },
    "210241536": {
@@ -14697,7 +14697,7 @@
     "tipo": "Camisetas manga corta"
    },
    "distress-curved-tee-white-1": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -16468,7 +16468,7 @@
     "tipo": "Hoodies"
    },
    "heart-ashtray-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "HEART ASHTRAY TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -17595,7 +17595,7 @@
     "tipo": "Keychain"
    },
    "lollipop-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOLLIPOP TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -19933,7 +19933,7 @@
     "tipo": "Camisetas manga larga"
    },
    "riot-mesh-short-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RIOT MESH SHORT BLACK",
     "prezzo": 65.0,
     "saldo": false,
@@ -21319,7 +21319,7 @@
     "tipo": "Beanie"
    },
    "starlight-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -41810,5 +41810,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-13 08:51:21"
+ "ultimo_controllo": "2026-12-13 09:01:55"
 }
