@@ -5633,7 +5633,7 @@
     "s": 0
    },
    "211852924": {
-    "p": 32.99,
+    "p": 49.99,
     "s": 0
    },
    "211852940": {
@@ -30988,42 +30988,42 @@
    "bimbobox-black-jacket": {
     "disp": false,
     "nome": "Bimbobox Black Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-blue-jacket": {
     "disp": false,
     "nome": "Bimbobox Blue Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-burgundy-jacket": {
     "disp": false,
     "nome": "Bimbobox Burgundy Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
     "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
     "disp": false,
     "nome": "Bimbobox Ecru Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-pink-jacket": {
     "disp": true,
     "nome": "Bimbobox Pink Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -32577,21 +32577,21 @@
    "corduroy-flared-brown-jacket": {
     "disp": true,
     "nome": "Corduroy Flared Brown Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "corduroy-flared-camo-jacket": {
     "disp": false,
     "nome": "Corduroy Flared Camo Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "corduroy-flared-yellow-jacket": {
     "disp": true,
     "nome": "Corduroy Flared Yellow Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -33851,7 +33851,7 @@
    "grape-burgundy-jacket": {
     "disp": true,
     "nome": "Grape Burgundy Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -33970,7 +33970,7 @@
    "gvs-navy-jacket": {
     "disp": false,
     "nome": "GVS Navy Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -35902,7 +35902,7 @@
    "mice-burgundy-zipper": {
     "disp": false,
     "nome": "Mice Burgundy Zipper",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -36231,7 +36231,7 @@
    "mourice-brown-jacket": {
     "disp": false,
     "nome": "Mourice Brown Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -36245,7 +36245,7 @@
    "mourice-navy-jacket": {
     "disp": true,
     "nome": "Mourice Navy Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -36434,7 +36434,7 @@
    "nautica-black-pinstripe-jacket": {
     "disp": false,
     "nome": "Nautica Black Pinstripe Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -36455,7 +36455,7 @@
    "nautica-grey-pinstripe-jacket": {
     "disp": true,
     "nome": "Nautica Grey Pinstripe Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -38261,7 +38261,7 @@
    "pool-beige-zipper": {
     "disp": true,
     "nome": "Pool Beige Zipper",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -38275,7 +38275,7 @@
    "pool-navy-zipper": {
     "disp": true,
     "nome": "Pool Navy Zipper",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -39570,7 +39570,7 @@
    "sex-blue-jacket": {
     "disp": true,
     "nome": "Sex Blue Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -39591,7 +39591,7 @@
    "sex-camel-jacket": {
     "disp": true,
     "nome": "Sex Camel Jacket",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -40046,14 +40046,14 @@
    "snow-blue-zipper": {
     "disp": true,
     "nome": "Snow Blue Zipper",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
    "snow-light-grey-zipper": {
     "disp": true,
     "nome": "Snow Light Grey Zipper",
-    "prezzo": 95.0,
+    "prezzo": 105.0,
     "saldo": false,
     "tipo": "Man Jacket Basic"
    },
@@ -41824,5 +41824,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-13 18:31:36"
+ "ultimo_controllo": "2026-12-13 18:41:18"
 }
