@@ -21538,7 +21538,7 @@
     "tipo": "Crewneck"
    },
    "stars-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -41840,5 +41840,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-13 23:01:57"
+ "ultimo_controllo": "2026-12-13 23:11:20"
 }
