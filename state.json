@@ -1004,6 +1004,10 @@
     "p": 54.5,
     "s": 50
    },
+   "209070528": {
+    "p": 69.99,
+    "s": 11
+   },
    "209070536": {
     "p": 42.99,
     "s": 46
@@ -39294,7 +39298,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40274,7 +40278,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "special-green-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Special Green Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -41886,5 +41890,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 07:21:25"
+ "ultimo_controllo": "2026-12-14 07:31:39"
 }
