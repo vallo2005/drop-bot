@@ -179,7 +179,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 39.99,
@@ -268,8 +268,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 26.99,
-    "s": 25
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207912384": {
     "p": 14.99,
@@ -845,8 +845,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -5326,7 +5326,7 @@
     "s": 0
    },
    "211686898": {
-    "p": 35.99,
+    "p": 39.99,
     "s": 0
    },
    "211686905": {
@@ -17714,7 +17714,7 @@
     "tipo": "Hoodies"
    },
    "lip-combo-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "LIP COMBO TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -27749,7 +27749,7 @@
     "saldo": true
    },
    "lafayette-knit-sweater-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "Lafayette Knit Sweater Blue",
     "prezzo": 139.0,
     "saldo": false,
@@ -36006,7 +36006,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -41683,7 +41683,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 21:51:25"
+ "ultimo_controllo": "2026-12-14 22:01:56"
 }
