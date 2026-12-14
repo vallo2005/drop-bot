@@ -179,7 +179,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 39.99,
@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207912384": {
     "p": 14.99,
@@ -817,8 +817,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -12810,7 +12810,7 @@
     "tipo": "Pantalones"
    },
    "classic-raw-polo-longsleeve-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLASSIC RAW POLO LONGSLEEVE BURGUNDY",
     "prezzo": 79.0,
     "saldo": false,
@@ -40305,7 +40305,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "special-green-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Special Green Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -41411,7 +41411,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41917,5 +41917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 10:51:33"
+ "ultimo_controllo": "2026-12-14 11:02:05"
 }
