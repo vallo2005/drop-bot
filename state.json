@@ -12325,7 +12325,7 @@
     "tipo": "Camisas manga larga"
    },
    "brick-lane-shirt-blue-square": {
-    "disp": false,
+    "disp": true,
     "nome": "BRICK LANE SHIRT BLUE SQUARE",
     "prezzo": 55.0,
     "saldo": true,
@@ -18625,7 +18625,7 @@
     "tipo": "Zip Hoodies"
    },
    "no-risk-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "NO RISK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -21327,7 +21327,7 @@
     "tipo": "Camisetas manga corta"
    },
    "speed-zip-hoodie-washed-dust-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPEED ZIP HOODIE +WASHED DUST GREY",
     "prezzo": 55.0,
     "saldo": true,
@@ -21859,7 +21859,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -32945,7 +32945,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33974,7 +33974,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38699,7 +38699,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39119,7 +39119,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -40400,7 +40400,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41991,5 +41991,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 17:41:26"
+ "ultimo_controllo": "2026-12-14 17:51:26"
 }
