@@ -79,7 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11479,7 +11479,7 @@
     "tipo": "Beanie"
    },
    "armour-beanie-flames": {
-    "disp": false,
+    "disp": true,
     "nome": "ARMOUR BEANIE FLAMES",
     "prezzo": 35.0,
     "saldo": false,
@@ -12559,8 +12559,8 @@
    "camo-knitwear-pink": {
     "disp": true,
     "nome": "CAMO KNITWEAR PINK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "camo-tank-tee-yellow": {
@@ -14477,8 +14477,8 @@
    "detailed-hoodie-black": {
     "disp": false,
     "nome": "DETAILED HOODIE BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "detailed-hoodie-indigo-blue": {
@@ -15107,8 +15107,8 @@
    "double-sided-longsleeve-camo": {
     "disp": false,
     "nome": "DOUBLE SIDED LONGSLEEVE CAMO",
-    "prezzo": 59.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga"
    },
    "double-sided-longsleeve-dark-grey": {
@@ -15450,8 +15450,8 @@
    "essential-hoodie-moonless-night-grey": {
     "disp": true,
     "nome": "ESSENTIAL HOODIE MOONLESS NIGHT GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "essential-hoodie-ultimate-grey": {
@@ -15478,15 +15478,15 @@
    "essential-knit-heavy-grey": {
     "disp": false,
     "nome": "ESSENTIAL KNIT HEAVY GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "essential-knit-turbulence-blue": {
     "disp": false,
     "nome": "ESSENTIAL KNIT TURBULENCE BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "essential-knit-windward-blue": {
@@ -16787,8 +16787,8 @@
    "hockey-player-longsleeve-hockey-tee-navy-gloss-blue": {
     "disp": false,
     "nome": "HOCKEY PLAYER LONGSLEEVE TEE NAVY/GLOSS BLUE",
-    "prezzo": 59.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga"
    },
    "hockey-player-tee-brown-orange-red": {
@@ -16990,15 +16990,15 @@
    "hurracaine-longsleeve-knit-beige": {
     "disp": false,
     "nome": "HURRACAINE LONGSLEEVE KNIT BEIGE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "hurracaine-longsleeve-knit-brown": {
     "disp": true,
     "nome": "HURRACAINE LONGSLEEVE KNIT BROWN",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "hurracaine-zip-knit-black": {
@@ -19209,8 +19209,8 @@
    "patterned-knit-dust-grey": {
     "disp": false,
     "nome": "PATTERNED KNIT DUST GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "patterned-knit-light-blue": {
@@ -19636,8 +19636,8 @@
    "racing-leather-jacket-cream": {
     "disp": true,
     "nome": "RACING JACKET CREAM",
-    "prezzo": 135.0,
-    "saldo": false,
+    "prezzo": 79.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "rage-in-the-ring-bracelet-silver": {
@@ -20714,8 +20714,8 @@
    "script-studs-hoodie-navy": {
     "disp": false,
     "nome": "SCRIPT STUDS HOODIE BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "script-sweatpants-black": {
@@ -21078,8 +21078,8 @@
    "smoking-angel-hoodie-burgundy": {
     "disp": false,
     "nome": "SMOKING ANGEL HOODIE BURGUNDY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "smoking-hoodie-beige-red": {
@@ -21323,8 +21323,8 @@
    "speed-zip-hoodie-washed-dust-grey": {
     "disp": true,
     "nome": "SPEED ZIP HOODIE +WASHED DUST GREY",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "spider-knit-black": {
@@ -21428,8 +21428,8 @@
    "star-curved-zip-hoodie-black": {
     "disp": false,
     "nome": "STAR CURVED ZIP HOODIE BLACK",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "starlight-beanie-black": {
@@ -21701,15 +21701,15 @@
    "stars-hoodie-yellow": {
     "disp": true,
     "nome": "STARS HOODIE YELLOW",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "stars-jacket-brown": {
     "disp": false,
     "nome": "STARS OVER SHIRT BROWN",
-    "prezzo": 109.0,
-    "saldo": false,
+    "prezzo": 65.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "stars-jorts-red-white-and-blue": {
@@ -22905,8 +22905,8 @@
    "turbo-tee-khaki-green": {
     "disp": false,
     "nome": "TURBO TEE KHAKI GREEN",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "tuscany-jersey-white": {
@@ -22940,8 +22940,8 @@
    "twistter-zip-hoodie-blue": {
     "disp": false,
     "nome": "TWISTTER ZIP HOODIE BLUE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "twistter-zip-hoodie-pink": {
@@ -23878,8 +23878,8 @@
    "ww-club-jacket-green": {
     "disp": false,
     "nome": "WW CLUB JACKET GREEN",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "ww-club-jacket-grey": {
@@ -30812,7 +30812,7 @@
     "tipo": "Man Belt (piel)"
    },
    "bani-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Bani Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -33388,7 +33388,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -37049,7 +37049,7 @@
     "tipo": "Man Cap"
    },
    "night-black-wallet": {
-    "disp": false,
+    "disp": true,
     "nome": "Night Black Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -41459,7 +41459,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41960,10 +41960,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 49,
+  "https://coldcultureworldwide.com": 69,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 16:02:51"
+ "ultimo_controllo": "2026-12-14 16:12:41"
 }
