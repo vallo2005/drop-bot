@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -7603,7 +7604,7 @@
     "tipo": "Sweatshorts"
    },
    "bordeaux-zip-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Zip Hoodie",
     "prezzo": 99.0,
     "saldo": false,
@@ -39569,6 +39570,13 @@
     "saldo": false,
     "tipo": "Man Belt (piel)"
    },
+   "scuffersgiftcard": {
+    "disp": true,
+    "nome": "Scuffers Gift Card",
+    "prezzo": 100.0,
+    "saldo": false,
+    "tipo": "Man Small Pieces"
+   },
    "sea-ag-bracelet": {
     "disp": false,
     "nome": "Sea AG Bracelet",
@@ -39598,7 +39606,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39626,7 +39634,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41838,7 +41846,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "worldwide-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Worldwide Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41917,5 +41925,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 11:21:27"
+ "ultimo_controllo": "2026-12-14 11:31:41"
 }
