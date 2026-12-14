@@ -12797,7 +12797,7 @@
     "tipo": "Polo manga larga"
    },
    "classic-raw-polo-longsleeve-cream": {
-    "disp": false,
+    "disp": true,
     "nome": "CLASSIC RAW POLO LONGSLEEVE CREAM",
     "prezzo": 79.0,
     "saldo": false,
@@ -17487,7 +17487,7 @@
     "tipo": "Polo manga larga"
    },
    "layout-hoodie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "LAYOUT HOODIE BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -17767,7 +17767,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -19867,7 +19867,7 @@
     "tipo": "Camisetas manga larga"
    },
    "riding-club-polo-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RIDING CLUB POLO BLACK",
     "prezzo": 65.0,
     "saldo": false,
@@ -41897,5 +41897,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 08:11:21"
+ "ultimo_controllo": "2026-12-14 08:21:24"
 }
