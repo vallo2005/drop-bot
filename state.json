@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -25775,7 +25776,7 @@
     "tipo": "T-Shirt"
    },
    "bushwick-long-sleeve-tee-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Bushwick Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -31608,7 +31609,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "burnout-grey-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Burnout Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -32042,7 +32043,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -33974,7 +33975,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -35731,7 +35732,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40400,7 +40401,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41991,5 +41992,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 17:21:28"
+ "ultimo_controllo": "2026-12-14 17:32:36"
 }
