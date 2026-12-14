@@ -31372,7 +31372,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33143,7 +33143,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33192,7 +33192,7 @@
     "tipo": "Man Pants Denim"
    },
    "deira-camo-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Deira Camo Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -34046,7 +34046,7 @@
     "tipo": "Man Socks"
    },
    "full-white-socks-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Full White Socks",
     "prezzo": 12.0,
     "saldo": false,
@@ -34172,7 +34172,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38071,7 +38071,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39590,7 +39590,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40598,7 +40598,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41935,7 +41935,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 20:01:56"
+ "ultimo_controllo": "2026-12-14 20:11:24"
 }
