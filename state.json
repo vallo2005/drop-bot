@@ -79,7 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 3,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -24569,6 +24569,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "mute-muddy-shirt": {
+    "disp": true,
+    "nome": "Mute Muddy Shirt",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "mute-violet-shirt": {
     "disp": true,
     "nome": "Mute Violet Shirt",
@@ -25742,7 +25748,7 @@
     "saldo": true
    },
    "bushwick-long-sleeve-tee-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "Bushwick Long-Sleeve Tee Brown",
     "prezzo": 69.0,
     "saldo": false,
@@ -26329,7 +26335,7 @@
     "tipo": "T-Shirt"
    },
    "crosby-long-sleeve-tee-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Crosby Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -28997,7 +29003,7 @@
     "tipo": "T-Shirt"
    },
    "queens-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Queens Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -35838,7 +35844,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -39674,7 +39680,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41965,5 +41971,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 16:12:41"
+ "ultimo_controllo": "2026-12-14 16:21:51"
 }
