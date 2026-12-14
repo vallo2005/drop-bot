@@ -179,7 +179,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 39.99,
@@ -268,8 +268,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 26.99,
+    "s": 25
    },
    "207277459": {
     "p": 49.99,
@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207912384": {
     "p": 14.99,
@@ -817,8 +817,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -31030,7 +31030,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -32038,7 +32038,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "chamise-checkered-ecru-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Chamise Checkered Ecru Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -38709,7 +38709,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -40592,7 +40592,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41411,7 +41411,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41917,5 +41917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 11:11:26"
+ "ultimo_controllo": "2026-12-14 11:21:27"
 }
