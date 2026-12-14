@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -21268,7 +21267,7 @@
     "tipo": "Zip Hoodies"
    },
    "spider-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIDER KNIT BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -35715,7 +35714,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -41891,5 +41890,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 07:42:16"
+ "ultimo_controllo": "2026-12-14 07:51:24"
 }
