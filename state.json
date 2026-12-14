@@ -837,8 +837,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -17532,6 +17532,13 @@
     "saldo": false,
     "tipo": "Shorts"
    },
+   "late-tee-grey": {
+    "disp": false,
+    "nome": "LATE TEE GREY",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Camisetas manga corta"
+   },
    "lava-ring": {
     "disp": true,
     "nome": "LAVA RING",
@@ -33337,7 +33344,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -33407,7 +33414,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": true,
+    "disp": false,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -33694,7 +33701,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39371,7 +39378,7 @@
     "tipo": "Man Socks"
    },
    "scff-baby-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Baby Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -39693,7 +39700,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41984,5 +41991,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 17:02:00"
+ "ultimo_controllo": "2026-12-14 17:11:25"
 }
