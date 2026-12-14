@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207912384": {
     "p": 14.99,
@@ -817,8 +817,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -20989,7 +20989,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -21332,7 +21332,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -31026,7 +31026,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33126,7 +33126,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41267,7 +41267,7 @@
     "tipo": "Man Cap Premium"
    },
    "total-black-boxer-pack": {
-    "disp": false,
+    "disp": true,
     "nome": "Total Black Boxer Pack",
     "prezzo": 39.0,
     "saldo": false,
@@ -41913,5 +41913,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 10:01:54"
+ "ultimo_controllo": "2026-12-14 10:11:24"
 }
