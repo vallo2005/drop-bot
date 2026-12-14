@@ -12464,7 +12464,7 @@
     "tipo": "Outwear"
    },
    "bunker-bomber-off-white": {
-    "disp": true,
+    "disp": false,
     "nome": "BUNKER BOMBER OFF-WHITE",
     "prezzo": 145.0,
     "saldo": false,
@@ -33192,7 +33192,7 @@
     "tipo": "Man Pants Denim"
    },
    "deira-camo-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Deira Camo Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -34172,7 +34172,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -35929,7 +35929,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38176,7 +38176,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "pearl-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Pearl Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -40507,7 +40507,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41935,7 +41935,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42184,10 +42184,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 69,
+  "https://coldcultureworldwide.com": 68,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 20:41:22"
+ "ultimo_controllo": "2026-12-14 20:51:39"
 }
