@@ -268,8 +268,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 26.99,
-    "s": 25
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -16401,7 +16401,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -37421,7 +37421,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oak-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Oak Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -39486,7 +39486,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41917,5 +41917,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 11:02:53"
+ "ultimo_controllo": "2026-12-14 11:11:26"
 }
