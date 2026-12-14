@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -340,6 +339,10 @@
    "208020938": {
     "p": 69.99,
     "s": 22
+   },
+   "208021248": {
+    "p": 28.99,
+    "s": 45
    },
    "208036023": {
     "p": 18.99,
@@ -1462,7 +1465,7 @@
     "s": 0
    },
    "209741113": {
-    "p": 49.99,
+    "p": 46.99,
     "s": 0
    },
    "209741137": {
@@ -3104,6 +3107,10 @@
     "p": 149.99,
     "s": 16
    },
+   "211064197": {
+    "p": 99.0,
+    "s": 0
+   },
    "211064236": {
     "p": 119.0,
     "s": 0
@@ -3744,6 +3751,10 @@
    "211302332": {
     "p": 200.99,
     "s": 0
+   },
+   "211302362": {
+    "p": 169.99,
+    "s": 25
    },
    "211302438": {
     "p": 250.99,
@@ -5215,7 +5226,7 @@
     "s": 0
    },
    "211686898": {
-    "p": 35.99,
+    "p": 39.99,
     "s": 0
    },
    "211686905": {
@@ -11970,7 +11981,7 @@
     "tipo": "Camisetas manga corta"
    },
    "bling-sweatpants-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "BLING SWEATPANTS LEOPARD",
     "prezzo": 45.0,
     "saldo": true,
@@ -35776,7 +35787,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -41875,5 +41886,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 07:02:22"
+ "ultimo_controllo": "2026-12-14 07:11:27"
 }
