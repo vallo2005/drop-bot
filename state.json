@@ -837,8 +837,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -34632,7 +34632,7 @@
     "tipo": "Man Sneaker Iconic"
    },
    "iconic-white-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic White T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -41984,5 +41984,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 16:41:29"
+ "ultimo_controllo": "2026-12-14 16:49:34"
 }
