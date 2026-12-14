@@ -5009,7 +5009,7 @@
     "s": 0
    },
    "211613225": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "211613228": {
@@ -14547,7 +14547,7 @@
     "tipo": "Shorts"
    },
    "dirty-skull-polo-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DIRTY SKULL POLO DARK GREY",
     "prezzo": 39.0,
     "saldo": true,
@@ -16626,7 +16626,7 @@
     "tipo": "Polo manga corta"
    },
    "heat-gym-polo-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "HEAT GYM POLO NAVY",
     "prezzo": 39.0,
     "saldo": true,
@@ -25737,14 +25737,14 @@
     "saldo": true
    },
    "bushwick-long-sleeve-tee-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Bushwick Long-Sleeve Tee Brown",
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "bushwick-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Bushwick Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -26324,7 +26324,7 @@
     "tipo": "T-Shirt"
    },
    "crosby-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Crosby Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -27296,7 +27296,7 @@
     "tipo": "Hoodie"
    },
    "jinju-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Jinju Hoodie Navy",
     "prezzo": 129.0,
     "saldo": false,
@@ -27527,7 +27527,7 @@
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -28992,7 +28992,7 @@
     "tipo": "T-Shirt"
    },
    "queens-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Queens Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -33383,7 +33383,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -41454,7 +41454,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41622,7 +41622,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -41960,5 +41960,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 14:41:28"
+ "ultimo_controllo": "2026-12-14 14:51:31"
 }
