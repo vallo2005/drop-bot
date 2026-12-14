@@ -3857,8 +3857,8 @@
     "s": 0
    },
    "211313744": {
-    "p": 62.99,
-    "s": 0
+    "p": 54.99,
+    "s": 13
    },
    "211313768": {
     "p": 99.99,
@@ -14581,7 +14581,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -30309,7 +30309,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -30680,7 +30680,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39605,7 +39605,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41924,5 +41924,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 12:21:28"
+ "ultimo_controllo": "2026-12-14 12:31:44"
 }
