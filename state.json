@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 3,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -278,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -818,8 +817,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -5226,6 +5225,10 @@
     "p": 67.99,
     "s": 0
    },
+   "211679820": {
+    "p": 67.99,
+    "s": 0
+   },
    "211686661": {
     "p": 35.99,
     "s": 0
@@ -5280,6 +5283,10 @@
     "s": 0
    },
    "211726610": {
+    "p": 104.99,
+    "s": 0
+   },
+   "211726617": {
     "p": 104.99,
     "s": 0
    },
@@ -32023,7 +32030,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "chamise-checkered-ecru-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Ecru Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -38561,7 +38568,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41902,5 +41909,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 09:03:16"
+ "ultimo_controllo": "2026-12-14 09:11:27"
 }
