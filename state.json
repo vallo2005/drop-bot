@@ -12901,7 +12901,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -15043,7 +15043,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dogs-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DOGS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -18725,7 +18725,7 @@
     "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -41753,7 +41753,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42007,5 +42007,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 19:11:23"
+ "ultimo_controllo": "2026-12-14 19:21:24"
 }
