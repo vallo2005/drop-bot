@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -282,7 +281,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -838,8 +837,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1544,6 +1543,10 @@
    "209819569": {
     "p": 189.99,
     "s": 42
+   },
+   "209821996": {
+    "p": 19.99,
+    "s": 44
    },
    "209826075": {
     "p": 29.99,
@@ -16067,7 +16070,7 @@
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -31067,7 +31070,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37843,7 +37846,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38634,7 +38637,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39362,7 +39365,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -39460,7 +39463,7 @@
     "tipo": "Man Cap"
    },
    "scff-fitted-yellow-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Fitted Yellow Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -41455,7 +41458,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41961,5 +41964,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 15:12:47"
+ "ultimo_controllo": "2026-12-14 15:21:29"
 }
