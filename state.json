@@ -268,11 +268,11 @@
     "s": 0
    },
    "207277401": {
-    "p": 26.99,
-    "s": 25
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524347": {
@@ -27756,7 +27756,7 @@
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -30616,7 +30616,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "altered-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Altered Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40507,7 +40507,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 20:11:24"
+ "ultimo_controllo": "2026-12-14 20:21:31"
 }
