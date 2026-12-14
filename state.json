@@ -5326,7 +5326,7 @@
     "s": 0
    },
    "211686898": {
-    "p": 39.99,
+    "p": 35.99,
     "s": 0
    },
    "211686905": {
@@ -6057,7 +6057,7 @@
     "s": 30
    },
    "211901331": {
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "211901479": {
@@ -27856,7 +27856,7 @@
     "saldo": true
    },
    "little-italy-tee": {
-    "disp": true,
+    "disp": false,
     "nome": "Little Italy Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -38120,7 +38120,7 @@
     "tipo": "Man Pants Denim"
    },
    "paula-green-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Paula Yellow Zipper",
     "prezzo": 89.0,
     "saldo": false,
@@ -39450,7 +39450,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41935,7 +41935,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 21:21:25"
+ "ultimo_controllo": "2026-12-14 21:31:46"
 }
