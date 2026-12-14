@@ -22498,7 +22498,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -29119,7 +29119,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": true,
+    "disp": false,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 79.0,
     "saldo": false,
@@ -31113,7 +31113,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -32184,7 +32184,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -34207,7 +34207,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -39135,7 +39135,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -40542,7 +40542,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -41501,7 +41501,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42007,5 +42007,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 18:51:29"
+ "ultimo_controllo": "2026-12-14 19:01:58"
 }
