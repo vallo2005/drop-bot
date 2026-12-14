@@ -12893,7 +12893,7 @@
     "tipo": "Polo manga larga"
    },
    "club-longsleeve-polo-white": {
-    "disp": false,
+    "disp": true,
     "nome": "CLUB LONGSLEEVE POLO WHITE",
     "prezzo": 79.0,
     "saldo": false,
@@ -41909,5 +41909,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 09:11:27"
+ "ultimo_controllo": "2026-12-14 09:21:26"
 }
