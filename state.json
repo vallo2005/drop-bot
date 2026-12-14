@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12326,7 +12325,7 @@
     "tipo": "Camisas manga larga"
    },
    "brick-lane-shirt-blue-square": {
-    "disp": true,
+    "disp": false,
     "nome": "BRICK LANE SHIRT BLUE SQUARE",
     "prezzo": 55.0,
     "saldo": true,
@@ -18626,7 +18625,7 @@
     "tipo": "Zip Hoodies"
    },
    "no-risk-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "NO RISK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -21216,7 +21215,7 @@
     "tipo": "Hoodies"
    },
    "sparkly-hoodie-pearl-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPARKLY HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21860,7 +21859,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -30524,7 +30523,7 @@
     "tipo": "Woman Top Standard"
    },
    "andy-green-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Andy Green Polo",
     "prezzo": 65.0,
     "saldo": false,
@@ -35480,7 +35479,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lof-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lof Pink Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -37209,7 +37208,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "nohole-ecru-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Nohole Ecru Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -38700,7 +38699,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39078,7 +39077,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "roots-ecru-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Roots Ecru Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -39120,7 +39119,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -40401,7 +40400,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41486,7 +41485,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41992,5 +41991,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 17:32:36"
+ "ultimo_controllo": "2026-12-14 17:41:26"
 }
