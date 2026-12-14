@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 0
+    "s": 8
    },
    "207912384": {
     "p": 14.99,
@@ -845,8 +845,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -1228,6 +1228,10 @@
     "p": 59.99,
     "s": 22
    },
+   "209398343": {
+    "p": 25.99,
+    "s": 66
+   },
    "209398344": {
     "p": 59.99,
     "s": 32
@@ -1380,6 +1384,10 @@
     "p": 43.99,
     "s": 30
    },
+   "209533925": {
+    "p": 29.99,
+    "s": 50
+   },
    "209534018": {
     "p": 49.99,
     "s": 17
@@ -1452,6 +1460,10 @@
     "p": 39.99,
     "s": 13
    },
+   "209649056": {
+    "p": 164.99,
+    "s": 40
+   },
    "209649137": {
     "p": 193.99,
     "s": 0
@@ -1459,6 +1471,10 @@
    "209649437": {
     "p": 204.99,
     "s": 0
+   },
+   "209649553": {
+    "p": 164.99,
+    "s": 40
    },
    "209649554": {
     "p": 216.99,
@@ -1479,6 +1495,10 @@
    "209657490": {
     "p": 234.99,
     "s": 0
+   },
+   "209665388": {
+    "p": 25.99,
+    "s": 28
    },
    "209672260": {
     "p": 20.99,
@@ -1503,6 +1523,10 @@
    "209717262": {
     "p": 75.59,
     "s": 28
+   },
+   "209717339": {
+    "p": 89.24,
+    "s": 15
    },
    "209725614": {
     "p": 199.99,
@@ -1591,6 +1615,10 @@
    "209952909": {
     "p": 149.99,
     "s": 31
+   },
+   "209962965": {
+    "p": 137.49,
+    "s": 50
    },
    "210029275": {
     "p": 186.99,
@@ -13864,7 +13892,7 @@
     "tipo": "Camisetas manga larga"
    },
    "crunchy-waffle-knit-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CRUNCHY WAFFLE KNIT BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -15467,7 +15495,7 @@
     "tipo": "Hoodies"
    },
    "essential-hoodie-moonless-night-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "ESSENTIAL HOODIE MOONLESS NIGHT GREY",
     "prezzo": 49.0,
     "saldo": true,
@@ -18953,7 +18981,7 @@
     "tipo": "Camisas manga corta"
    },
    "one-pocket-shirt-square-motif": {
-    "disp": false,
+    "disp": true,
     "nome": "ONE POCKET SHIRT SQUARE MOTIF",
     "prezzo": 79.0,
     "saldo": false,
@@ -24015,6 +24043,24 @@
    }
   },
   "https://emestudios.com/it/it": {
+   "abbys-denim-pant": {
+    "disp": true,
+    "nome": "Abbys Denim Pant",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "abyss-chestnut-jacket": {
+    "disp": true,
+    "nome": "Abyss Chestnut Jacket",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "abyss-squared-jacket": {
+    "disp": true,
+    "nome": "Abyss Squared Jacket",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "adelin-black-oversized-hoodie": {
     "disp": true,
     "nome": "Adelin Black Oversized Hoodie",
@@ -24153,6 +24199,18 @@
     "prezzo": 75.0,
     "saldo": false
    },
+   "beisic-light-blue-denim": {
+    "disp": true,
+    "nome": "Beisic Light Blue Denim",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "beisic-raw-denim": {
+    "disp": true,
+    "nome": "Beisic Raw Denim",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "betty-navy-zipper-knit": {
     "disp": true,
     "nome": "Betty Navy Zipper Knit",
@@ -24237,6 +24295,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "delta-navy-long-sleeve": {
+    "disp": true,
+    "nome": "Delta Navy Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "depot-forest-carpenter-pants": {
     "disp": true,
     "nome": "Depot Forest Carpenter Pants",
@@ -24259,6 +24323,18 @@
     "disp": true,
     "nome": "Dicey Cherry Coat",
     "prezzo": 169.0,
+    "saldo": false
+   },
+   "dreamer-pearl-long-sleeve-pijama": {
+    "disp": true,
+    "nome": "Dreamer Pearl Long Sleeve Pijama",
+    "prezzo": 55.0,
+    "saldo": false
+   },
+   "drift-forest-polo": {
+    "disp": true,
+    "nome": "Drift Forest Polo",
+    "prezzo": 89.0,
     "saldo": false
    },
    "duke-sand-jacket": {
@@ -24339,6 +24415,12 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "fox-grey-flared-pants": {
+    "disp": true,
+    "nome": "Fox Grey Flared Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "gap-grey-polar-half-zip": {
     "disp": true,
     "nome": "Gap Grey Reverse Polar Half Zip",
@@ -24393,6 +24475,18 @@
     "prezzo": 49.5,
     "saldo": true
    },
+   "hanbal-fawn-knit-sweater": {
+    "disp": true,
+    "nome": "Hanbal Fawn Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "hanbal-navy-knit-sweater": {
+    "disp": true,
+    "nome": "Hanbal Navy Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "hanbal-navy-waffle-long-sleeve": {
     "disp": true,
     "nome": "Hanbal Navy Waffle Long Sleeve",
@@ -24427,6 +24521,12 @@
     "disp": true,
     "nome": "Irissii Heather Grey Oversized Crewneck",
     "prezzo": 79.0,
+    "saldo": false
+   },
+   "isa-shadow-henley-long-sleeve": {
+    "disp": true,
+    "nome": "Isa Shadow Henley Long Sleeve",
+    "prezzo": 65.0,
     "saldo": false
    },
    "ivy-boxy-shirt": {
@@ -24639,6 +24739,24 @@
     "prezzo": 69.0,
     "saldo": false
    },
+   "noir-scarab-jacket": {
+    "disp": true,
+    "nome": "Noir Scarab Jacket",
+    "prezzo": 109.0,
+    "saldo": false
+   },
+   "noir-scarab-skirt": {
+    "disp": true,
+    "nome": "Noir Scarab Skirt",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "nouvelle-black-jacket": {
+    "disp": true,
+    "nome": "Nouvelle Black Jacket",
+    "prezzo": 109.0,
+    "saldo": false
+   },
    "over-camo-long-sleeve": {
     "disp": true,
     "nome": "Over Camo Long Sleeve",
@@ -24693,6 +24811,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "raptor-fawn-leather-jacket": {
+    "disp": true,
+    "nome": "Raptor Fawn Leather Jacket",
+    "prezzo": 189.0,
+    "saldo": false
+   },
    "regent-navy-knit-sweater": {
     "disp": true,
     "nome": "Regent Navy Knit Sweater",
@@ -24705,9 +24829,27 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "ridge-fawn-half-zip": {
+    "disp": true,
+    "nome": "Ridge Fawn Half Zip",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "roguish-heather-grey-striped-long-sleeve": {
     "disp": true,
     "nome": "Roguish Heather Grey Striped Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "rosie-burgundy-top": {
+    "disp": true,
+    "nome": "Rosie Burgundy Top",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "rosie-stone-top": {
+    "disp": true,
+    "nome": "Rosie Stone Top",
     "prezzo": 65.0,
     "saldo": false
    },
@@ -24831,6 +24973,12 @@
     "prezzo": 215.0,
     "saldo": false
    },
+   "snuupy-muddy-pijama": {
+    "disp": true,
+    "nome": "Snuupy Muddy Pijama",
+    "prezzo": 69.0,
+    "saldo": false
+   },
    "solan-black-pants": {
     "disp": true,
     "nome": "Solan Black Pants",
@@ -24864,6 +25012,12 @@
    "speedway-white-full-zip": {
     "disp": true,
     "nome": "Speedway White Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "spy-gummy-knit-sweater": {
+    "disp": true,
+    "nome": "Spy Gummy Knit Sweater",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -24981,6 +25135,18 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "trace-navy-hoodie": {
+    "disp": true,
+    "nome": "Trace Navy Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "twofold-lilac-oversized-hoodie": {
+    "disp": true,
+    "nome": "Twofold Lilac Oversized Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "uniform-off-sand-long-sleeve": {
     "disp": true,
     "nome": "Uniform Off Sand Long Sleeve",
@@ -25020,6 +25186,12 @@
    "waffle-navy-croped-boxy-full-zip": {
     "disp": true,
     "nome": "Waffle Navy Croped Boxy Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "wax-forest-oversized-crewneck": {
+    "disp": true,
+    "nome": "Wax Forest Oversized Crewneck",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -39958,7 +40130,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42011,5 +42183,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 19:41:22"
+ "ultimo_controllo": "2026-12-14 19:51:26"
 }
