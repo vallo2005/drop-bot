@@ -9578,7 +9578,7 @@
     "tipo": ""
    },
    "signature-work-jacket-memories-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Signature Work Jacket",
     "prezzo": 169.0,
     "saldo": false,
@@ -41991,5 +41991,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 17:11:25"
+ "ultimo_controllo": "2026-12-14 17:21:28"
 }
