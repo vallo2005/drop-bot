@@ -38209,7 +38209,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "pinstripe-green-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Pinstripe Green Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -41956,5 +41956,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 12:51:25"
+ "ultimo_controllo": "2026-12-14 12:54:03"
 }
