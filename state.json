@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 3,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -19361,7 +19360,7 @@
     "tipo": "Shorts"
    },
    "poison-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT BLACK AND GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -21431,6 +21430,20 @@
     "prezzo": 55.0,
     "saldo": true,
     "tipo": "Zip Hoodies"
+   },
+   "starfall-hoodie-black": {
+    "disp": true,
+    "nome": "STARFALL HOODIE BLACK",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
+   "starfall-hoodie-heather-grey-and-red": {
+    "disp": true,
+    "nome": "STARFALL HOODIE HEATHER GREY AND RED",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
    },
    "starlight-beanie-black": {
     "disp": true,
@@ -32925,7 +32938,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33324,7 +33337,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -33681,7 +33694,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39652,7 +39665,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41971,5 +41984,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 16:21:51"
+ "ultimo_controllo": "2026-12-14 16:31:43"
 }
