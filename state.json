@@ -179,7 +179,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 39.99,
@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -290,7 +290,7 @@
    },
    "207524539": {
     "p": 59.99,
-    "s": 8
+    "s": 0
    },
    "207912384": {
     "p": 14.99,
@@ -845,8 +845,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -22498,7 +22498,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -31113,7 +31113,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -32184,7 +32184,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -34207,7 +34207,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -38680,7 +38680,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40542,7 +40542,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -41501,7 +41501,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41753,7 +41753,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42007,5 +42007,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 19:01:58"
+ "ultimo_controllo": "2026-12-14 19:11:23"
 }
