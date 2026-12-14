@@ -268,11 +268,11 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 26.99,
+    "s": 25
    },
    "207277459": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "207524347": {
@@ -432,6 +432,10 @@
     "p": 15.99,
     "s": 48
    },
+   "208058334": {
+    "p": 13.99,
+    "s": 46
+   },
    "208058374": {
     "p": 10.99,
     "s": 58
@@ -507,6 +511,10 @@
    "208179042": {
     "p": 19.59,
     "s": 30
+   },
+   "208185081": {
+    "p": 26.39,
+    "s": 45
    },
    "208229384": {
     "p": 24.99,
@@ -6029,7 +6037,7 @@
     "s": 0
    },
    "211901733": {
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "211902798": {
@@ -12893,7 +12901,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -15539,7 +15547,7 @@
     "tipo": "Crewneck"
    },
    "everyday-puffer-black": {
-    "disp": true,
+    "disp": false,
     "nome": "EVERYDAY PUFFER BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -21286,7 +21294,7 @@
     "tipo": "Crewneck"
    },
    "speed-spoke-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPEED SPOKE TEE BLACK & HEATHER GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -41999,5 +42007,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 18:41:25"
+ "ultimo_controllo": "2026-12-14 18:51:29"
 }
