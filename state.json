@@ -12373,7 +12373,7 @@
     "tipo": "Camisas manga larga"
    },
    "brick-lane-shirt-blue-square": {
-    "disp": true,
+    "disp": false,
     "nome": "BRICK LANE SHIRT BLUE SQUARE",
     "prezzo": 55.0,
     "saldo": true,
@@ -17077,7 +17077,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": true,
+    "disp": false,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -34025,7 +34025,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -35523,7 +35523,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -37413,7 +37413,7 @@
     "tipo": "Man Beanie"
    },
    "nohole-ecru-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Nohole Ecru Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 20:51:39"
+ "ultimo_controllo": "2026-12-14 21:02:06"
 }
