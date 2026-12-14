@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -23487,7 +23486,7 @@
     "tipo": "Camisetas manga corta"
    },
    "wave-beanie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WAVE BEANIE BLACK",
     "prezzo": 35.0,
     "saldo": false,
@@ -30808,7 +30807,7 @@
     "tipo": "Man Belt (piel)"
    },
    "bani-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Bani Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -41455,7 +41454,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -41961,5 +41960,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 14:21:32"
+ "ultimo_controllo": "2026-12-14 14:31:50"
 }
