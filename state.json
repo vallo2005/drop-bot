@@ -277,11 +277,11 @@
    },
    "207524347": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -837,8 +837,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -15251,7 +15251,7 @@
     "tipo": "Zip Hoodies"
    },
    "driven-zip-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DRIVEN ZIP HOODIE BLUE",
     "prezzo": 95.0,
     "saldo": false,
@@ -31070,7 +31070,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -32939,7 +32939,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "decoy-navy-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Decoy Navy Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -33023,7 +33023,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "denim-blue-crewneck": {
-    "disp": false,
+    "disp": true,
     "nome": "Denim Blue Crewneck",
     "prezzo": 89.0,
     "saldo": false,
@@ -36838,7 +36838,7 @@
     "tipo": "Woman Top Standard"
    },
    "new-laurent-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "New Laurent Grey Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -39897,7 +39897,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "sign-dark-grey-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Dark Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -41964,5 +41964,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 15:41:30"
+ "ultimo_controllo": "2026-12-14 15:51:31"
 }
