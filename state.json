@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11402,7 +11403,7 @@
     "tipo": "Swimwear"
    },
    "alpha-knit-beige-black": {
-    "disp": true,
+    "disp": false,
     "nome": "ALPHA KNIT BEIGE & BLACK",
     "prezzo": 49.0,
     "saldo": true,
@@ -13285,7 +13286,7 @@
     "tipo": "Camisetas manga larga"
    },
    "combat-longsleeve-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "COMBAT LONGSLEEVE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -14167,7 +14168,7 @@
     "tipo": "Camisetas manga corta"
    },
    "curved-tee-green-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED TEE GREEN & YELLOW",
     "prezzo": 49.0,
     "saldo": false,
@@ -14629,7 +14630,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -33002,7 +33003,7 @@
     "tipo": "Man Pants Denim"
    },
    "deira-camo-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Deira Camo Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -39400,7 +39401,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41409,7 +41410,7 @@
     "tipo": "Man Trench"
    },
    "trench-ecru-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Trench Ecru Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -41999,5 +42000,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 18:21:26"
+ "ultimo_controllo": "2026-12-14 18:32:13"
 }
