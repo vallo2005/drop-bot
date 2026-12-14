@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -2133,8 +2132,8 @@
     "s": 0
    },
    "210745360": {
-    "p": 49.99,
-    "s": 24
+    "p": 65.99,
+    "s": 0
    },
    "210745361": {
     "p": 79.99,
@@ -4574,8 +4573,8 @@
     "s": 25
    },
    "211514949": {
-    "p": 31.99,
-    "s": 0
+    "p": 23.99,
+    "s": 25
    },
    "211515008": {
     "p": 159.99,
@@ -21337,7 +21336,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": true,
+    "disp": false,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -30681,7 +30680,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "back-ibiza-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Back Ibiza Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41925,5 +41924,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 11:42:38"
+ "ultimo_controllo": "2026-12-14 11:51:26"
 }
