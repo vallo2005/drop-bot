@@ -18673,7 +18673,7 @@
     "tipo": "Zip Hoodies"
    },
    "no-risk-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "NO RISK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -31295,7 +31295,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -31372,7 +31372,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -34172,7 +34172,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -34389,7 +34389,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "harper-black-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Harper Black Belt",
     "prezzo": 59.0,
     "saldo": false,
@@ -37784,7 +37784,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -38974,7 +38974,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -39590,7 +39590,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40493,7 +40493,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -40864,7 +40864,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42189,5 +42189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-14 20:32:58"
+ "ultimo_controllo": "2026-12-14 20:41:22"
 }
