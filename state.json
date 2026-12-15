@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 3,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -3398,8 +3397,8 @@
     "s": 21
    },
    "211133395": {
-    "p": 62.99,
-    "s": 0
+    "p": 49.99,
+    "s": 21
    },
    "211133428": {
     "p": 39.99,
@@ -21767,7 +21766,7 @@
     "tipo": "Crewneck"
    },
    "stars-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -33799,7 +33798,7 @@
     "tipo": "Man Windbreaker"
    },
    "essex-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35997,7 +35996,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42003,7 +42002,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42257,5 +42256,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 16:22:44"
+ "ultimo_controllo": "2026-12-15 16:31:43"
 }
