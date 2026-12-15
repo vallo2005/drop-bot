@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -850,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -5834,7 +5833,7 @@
     "s": 0
    },
    "211852924": {
-    "p": 32.99,
+    "p": 49.99,
     "s": 0
    },
    "211852940": {
@@ -13952,7 +13951,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CRUNCHY WAFFLE KNIT BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14722,7 +14721,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20483,7 +20482,7 @@
     "tipo": "Outwear"
    },
    "route-pu-jacket-red-and-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "ROUTE JACKET RED AND BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -39053,7 +39052,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -39347,7 +39346,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "roots-ecru-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Roots Ecru Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42261,5 +42260,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 18:33:03"
+ "ultimo_controllo": "2026-12-15 18:41:23"
 }
