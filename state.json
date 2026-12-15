@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -850,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -33951,7 +33950,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35841,7 +35840,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "loyal-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Loyal Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -42241,5 +42240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 13:02:27"
+ "ultimo_controllo": "2026-12-15 13:11:22"
 }
