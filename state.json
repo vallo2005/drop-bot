@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -5530,6 +5530,10 @@
     "p": 44.99,
     "s": 25
    },
+   "211777114": {
+    "p": 59.99,
+    "s": 0
+   },
    "211777128": {
     "a": 39.99,
     "p": 44.99,
@@ -5825,7 +5829,7 @@
     "s": 0
    },
    "211852924": {
-    "p": 49.99,
+    "p": 32.99,
     "s": 0
    },
    "211852940": {
@@ -15899,7 +15903,7 @@
     "tipo": "Outwear"
    },
    "fever-jacket-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "FEVER JACKET BLUE",
     "prezzo": 79.0,
     "saldo": true,
@@ -33202,7 +33206,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -34231,7 +34235,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -34364,7 +34368,7 @@
     "tipo": "Man Sandals"
    },
    "gvs-burgundy-swimpants": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS Burgundy Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -42248,5 +42252,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:51:24"
+ "ultimo_controllo": "2026-12-15 14:59:25"
 }
