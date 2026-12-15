@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -25838,7 +25837,7 @@
     "tipo": "Hoodie"
    },
    "beast-zipper-grey-melange-fw25": {
-    "disp": true,
+    "disp": false,
     "nome": "Beast Zip-up Hoodie Grey Melange",
     "prezzo": 129.0,
     "saldo": false,
@@ -38710,7 +38709,7 @@
     "tipo": "Man Jacket Basic"
    },
    "posser-blue-swimpants": {
-    "disp": true,
+    "disp": false,
     "nome": "Posser Blue Swimpants",
     "prezzo": 65.0,
     "saldo": false,
@@ -42261,5 +42260,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 19:21:27"
+ "ultimo_controllo": "2026-12-15 19:31:46"
 }
