@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -215,8 +214,8 @@
     "s": 10
    },
    "206945674": {
-    "p": 59.99,
-    "s": 25
+    "p": 79.99,
+    "s": 0
    },
    "207040974": {
     "p": 54.99,
@@ -846,8 +845,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -2485,8 +2484,8 @@
     "s": 0
    },
    "210885807": {
-    "p": 69.99,
-    "s": 0
+    "p": 49.99,
+    "s": 29
    },
    "210885836": {
     "p": 54.99,
@@ -2981,8 +2980,8 @@
     "s": 0
    },
    "211018113": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018115": {
     "p": 39.95,
@@ -3013,8 +3012,8 @@
     "s": 0
    },
    "211018225": {
-    "p": 35.95,
-    "s": 10
+    "p": 39.99,
+    "s": 0
    },
    "211018226": {
     "p": 39.99,
@@ -3169,8 +3168,8 @@
     "s": 0
    },
    "211060318": {
-    "p": 67.99,
-    "s": 0
+    "p": 59.99,
+    "s": 12
    },
    "211060325": {
     "p": 67.99,
@@ -5335,7 +5334,7 @@
     "s": 0
    },
    "211686898": {
-    "p": 39.99,
+    "p": 35.99,
     "s": 0
    },
    "211686905": {
@@ -5730,8 +5729,8 @@
     "s": 27
    },
    "211838128": {
-    "p": 33.99,
-    "s": 26
+    "p": 45.95,
+    "s": 0
    },
    "211838175": {
     "p": 75.0,
@@ -6026,7 +6025,7 @@
     "s": 0
    },
    "211887721": {
-    "p": 79.99,
+    "p": 108.99,
     "s": 0
    },
    "211887833": {
@@ -6066,7 +6065,7 @@
     "s": 30
    },
    "211901331": {
-    "p": 59.99,
+    "p": 64.99,
     "s": 0
    },
    "211901479": {
@@ -15588,7 +15587,7 @@
     "tipo": "Crewneck"
    },
    "everyday-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "EVERYDAY PUFFER BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -31297,7 +31296,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34181,7 +34180,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42198,5 +42197,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 07:22:18"
+ "ultimo_controllo": "2026-12-15 07:31:39"
 }
