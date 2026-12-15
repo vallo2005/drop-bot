@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -850,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -3343,6 +3342,10 @@
    },
    "211106855": {
     "p": 185.0,
+    "s": 0
+   },
+   "211106871": {
+    "p": 251.99,
     "s": 0
    },
    "211107408": {
@@ -31471,7 +31474,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "blade-purple-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Blade Purple Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -42253,5 +42256,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 15:21:54"
+ "ultimo_controllo": "2026-12-15 15:31:43"
 }
