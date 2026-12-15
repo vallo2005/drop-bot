@@ -12344,7 +12344,7 @@
     "tipo": "Beanie"
    },
    "brambles-socks-black-red": {
-    "disp": true,
+    "disp": false,
     "nome": "BRAMBLES SOCKS BLACK & RED",
     "prezzo": 9.0,
     "saldo": false,
@@ -31474,7 +31474,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "blade-purple-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Blade Purple Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -33462,7 +33462,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37340,7 +37340,7 @@
     "tipo": "Man Cap"
    },
    "night-black-wallet": {
-    "disp": true,
+    "disp": false,
     "nome": "Night Black Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -39517,7 +39517,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40665,7 +40665,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -40931,7 +40931,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42256,5 +42256,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 15:31:43"
+ "ultimo_controllo": "2026-12-15 15:41:30"
 }
