@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -18357,14 +18357,14 @@
    "mystery-hoodie": {
     "disp": true,
     "nome": "MYSTERY BOX HOODIE",
-    "prezzo": 55.0,
+    "prezzo": 65.0,
     "saldo": true,
     "tipo": ""
    },
    "mystery-longsleeve": {
     "disp": true,
     "nome": "MYSTERY BOX LONGSLEEVE",
-    "prezzo": 45.0,
+    "prezzo": 49.0,
     "saldo": true,
     "tipo": ""
    },
@@ -32410,7 +32410,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -38941,7 +38941,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42228,10 +42228,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 68,
+  "https://coldcultureworldwide.com": 70,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 12:21:27"
+ "ultimo_controllo": "2026-12-15 12:31:44"
 }
