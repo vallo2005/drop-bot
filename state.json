@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -33263,7 +33263,7 @@
     "tipo": "Man Pants Denim"
    },
    "deira-camo-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Deira Camo Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -39052,7 +39052,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -42260,5 +42260,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 18:21:25"
+ "ultimo_controllo": "2026-12-15 18:29:10"
 }
