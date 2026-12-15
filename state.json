@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -15897,7 +15896,7 @@
     "tipo": "Jewelry"
    },
    "fever-jacket-black": {
-    "disp": false,
+    "disp": true,
     "nome": "FEVER JACKET BLACK",
     "prezzo": 79.0,
     "saldo": true,
@@ -21763,7 +21762,7 @@
     "tipo": "Crewneck"
    },
    "stars-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21959,7 +21958,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -27307,7 +27306,7 @@
     "saldo": true
    },
    "greene-tee-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Greene Tee Grey",
     "prezzo": 54.0,
     "saldo": false,
@@ -32192,7 +32191,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -33459,7 +33458,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42253,5 +42252,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 15:03:13"
+ "ultimo_controllo": "2026-12-15 15:11:23"
 }
