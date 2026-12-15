@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14704,7 +14705,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-camo-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CAMO GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -33281,7 +33282,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -33547,7 +33548,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37824,7 +37825,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42229,5 +42230,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 11:21:26"
+ "ultimo_controllo": "2026-12-15 11:32:59"
 }
