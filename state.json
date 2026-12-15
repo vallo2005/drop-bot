@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -850,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -3937,6 +3936,10 @@
     "p": 163.99,
     "s": 0
    },
+   "211311569": {
+    "p": 204.99,
+    "s": 0
+   },
    "211311650": {
     "p": 109.99,
     "s": 33
@@ -4519,6 +4522,10 @@
    },
    "211473496": {
     "p": 37.99,
+    "s": 0
+   },
+   "211477003": {
+    "p": 35.99,
     "s": 0
    },
    "211477027": {
@@ -5818,7 +5825,7 @@
     "s": 0
    },
    "211852924": {
-    "p": 32.99,
+    "p": 49.99,
     "s": 0
    },
    "211852940": {
@@ -17915,7 +17922,7 @@
     "tipo": "Hoodies"
    },
    "lovepods-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOVEPODS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -17950,7 +17957,7 @@
     "tipo": "Camisetas manga corta"
    },
    "low-key-basic-tee-2-pack-white-black": {
-    "disp": false,
+    "disp": true,
     "nome": "LOW KEY BASIC TEE 2 PACK WHITE & BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -19035,7 +19042,7 @@
     "tipo": "Hoodies"
    },
    "oops-tee-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "OOPS! TEE BLUE",
     "prezzo": 49.0,
     "saldo": false,
@@ -33951,7 +33958,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -41777,7 +41784,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "two-brown-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Two Brown Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -42241,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 13:51:52"
+ "ultimo_controllo": "2026-12-15 14:01:58"
 }
