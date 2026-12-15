@@ -14506,7 +14506,7 @@
     "tipo": "Hoodies"
    },
    "defense-hoodie-pink-red": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE PINK AND RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -22458,7 +22458,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -31354,7 +31354,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33727,7 +33727,7 @@
     "tipo": "Man Wallet"
    },
    "essential-burgundy-pullover": {
-    "disp": true,
+    "disp": false,
     "nome": "Essential Burgundy Pullover",
     "prezzo": 129.0,
     "saldo": false,
@@ -37332,7 +37332,7 @@
     "tipo": "Man Cap"
    },
    "night-black-wallet": {
-    "disp": false,
+    "disp": true,
     "nome": "Night Black Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -42248,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:41:28"
+ "ultimo_controllo": "2026-12-15 14:51:24"
 }
