@@ -845,8 +845,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -25988,14 +25988,14 @@
    "bushwick-long-sleeve-tee-brown": {
     "disp": false,
     "nome": "Bushwick Long-Sleeve Tee Brown",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "bushwick-long-sleeve-tee-navy": {
     "disp": false,
     "nome": "Bushwick Long-Sleeve Tee Navy",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -29995,7 +29995,7 @@
    "thames-long-sleeve-tee": {
     "disp": true,
     "nome": "Thames Long-Sleeve Tee",
-    "prezzo": 69.0,
+    "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
@@ -31553,7 +31553,7 @@
     "tipo": "Woman Top Standard"
    },
    "boucle-essential-ecru-windbreaker": {
-    "disp": true,
+    "disp": false,
     "nome": "Boucle Essential Ecru Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -39967,7 +39967,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "sex-brown-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Sex Brown Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -42209,5 +42209,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 09:41:24"
+ "ultimo_controllo": "2026-12-15 09:51:21"
 }
