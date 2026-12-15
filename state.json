@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12572,7 +12571,7 @@
     "tipo": "Knitwear"
    },
    "call-ur-mom-zip-knit-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CALL UR MOM ZIP KNIT BLUE",
     "prezzo": 95.0,
     "saldo": false,
@@ -23695,7 +23694,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -37801,7 +37800,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -38571,7 +38570,7 @@
     "tipo": "Man T-Shirt Football"
    },
    "polar-brown-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Polar Brown Scarf",
     "prezzo": 69.0,
     "saldo": false,
@@ -41868,7 +41867,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -42206,5 +42205,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 08:12:41"
+ "ultimo_controllo": "2026-12-15 08:21:20"
 }
