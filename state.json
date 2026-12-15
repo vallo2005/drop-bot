@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -4238,8 +4237,8 @@
     "s": 0
    },
    "211414545": {
-    "p": 54.99,
-    "s": 27
+    "p": 75.0,
+    "s": 0
    },
    "211417996": {
     "p": 139.99,
@@ -20654,7 +20653,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -30698,7 +30697,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "ambar-camel-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Ambar Camel Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -36333,7 +36332,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -42257,5 +42256,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 16:51:52"
+ "ultimo_controllo": "2026-12-15 17:01:58"
 }
