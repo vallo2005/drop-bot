@@ -39969,7 +39969,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41754,7 +41754,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42260,5 +42260,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 18:11:26"
+ "ultimo_controllo": "2026-12-15 18:21:25"
 }
