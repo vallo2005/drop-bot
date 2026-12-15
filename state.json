@@ -18354,6 +18354,13 @@
     "saldo": false,
     "tipo": "Shorts"
    },
+   "mystery-box-zip-hoodie": {
+    "disp": true,
+    "nome": "MYSTERY BOX ZIP HOODIE",
+    "prezzo": 79.0,
+    "saldo": true,
+    "tipo": ""
+   },
    "mystery-hoodie": {
     "disp": true,
     "nome": "MYSTERY BOX HOODIE",
@@ -42228,10 +42235,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 70,
+  "https://coldcultureworldwide.com": 71,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 12:31:44"
+ "ultimo_controllo": "2026-12-15 12:41:27"
 }
