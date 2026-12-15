@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -19609,7 +19609,7 @@
     "tipo": "Pantalones"
    },
    "precious-v3-pants-blue-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "PRECIOUS V3 PANTS BLUE & PINK",
     "prezzo": 89.0,
     "saldo": false,
@@ -22458,7 +22458,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -25614,7 +25614,7 @@
     "tipo": "Knitwear"
    },
    "aspen-knit-sweater": {
-    "disp": true,
+    "disp": false,
     "nome": "Aspen Knit Sweater",
     "prezzo": 159.0,
     "saldo": false,
@@ -33454,7 +33454,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -33797,7 +33797,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35848,7 +35848,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "loyal-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Loyal Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -39649,7 +39649,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40657,7 +40657,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -42248,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:31:42"
+ "ultimo_controllo": "2026-12-15 14:41:28"
 }
