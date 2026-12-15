@@ -183,7 +183,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 39.99,
@@ -280,11 +280,11 @@
     "s": 0
    },
    "207524347": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524369": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "207524510": {
@@ -293,7 +293,7 @@
     "s": 31
    },
    "207524539": {
-    "p": 59.99,
+    "p": 64.99,
     "s": 0
    },
    "207912384": {
@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -11802,7 +11802,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -22470,7 +22470,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -34096,7 +34096,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42302,5 +42302,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 21:51:22"
+ "ultimo_controllo": "2026-12-15 22:02:00"
 }
