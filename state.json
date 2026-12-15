@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948768": {
     "p": 47.95,
@@ -18265,7 +18265,7 @@
     "tipo": "Camisas manga larga"
    },
    "moonline-longsleeve-top-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "MOONLINE LONGSLEEVE TOP GREY",
     "prezzo": 29.0,
     "saldo": true,
@@ -19476,7 +19476,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -19868,7 +19868,7 @@
     "tipo": "Hoodies"
    },
    "rebel-hoodie-shady-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "REBEL HOODIE SHADY BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21478,7 +21478,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -21954,7 +21954,7 @@
     "tipo": "Pantalones"
    },
    "stars-v2-pants-green-wash-denim": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS V2 PANTS GREEN DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -24565,7 +24565,7 @@
     "saldo": false
    },
    "helm-off-sand-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Helm Off Sand Beanie",
     "prezzo": 49.0,
     "saldo": false
@@ -31354,7 +31354,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -39929,7 +39929,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42248,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:01:58"
+ "ultimo_controllo": "2026-12-15 14:11:25"
 }
