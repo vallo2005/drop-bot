@@ -849,8 +849,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -25020,8 +25020,8 @@
    "solan-black-pants": {
     "disp": true,
     "nome": "Solan Black Pants",
-    "prezzo": 74.0,
-    "saldo": true
+    "prezzo": 99.0,
+    "saldo": false
    },
    "solan-denim-pants": {
     "disp": true,
@@ -32284,7 +32284,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -42233,5 +42233,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 12:11:27"
+ "ultimo_controllo": "2026-12-15 12:21:27"
 }
