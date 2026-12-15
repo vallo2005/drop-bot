@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11795,7 +11796,7 @@
     "tipo": "Sweatpants woman"
    },
    "ballet-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BALLET SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -23982,7 +23983,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -36447,6 +36448,20 @@
     "saldo": false,
     "tipo": "Man Cap"
    },
+   "monogram-beige-suitcase": {
+    "disp": true,
+    "nome": "Monogram Ecru Suitcase",
+    "prezzo": 299.0,
+    "saldo": false,
+    "tipo": "Man Suitcase"
+   },
+   "monogram-beige-travel-pouch": {
+    "disp": false,
+    "nome": "Monogram Ecru Travel Pouch",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Travel Pouch"
+   },
    "monogram-black-cap": {
     "disp": true,
     "nome": "Monogram Black Cap",
@@ -36474,6 +36489,13 @@
     "prezzo": 29.0,
     "saldo": false,
     "tipo": "Woman Underwear"
+   },
+   "monogram-black-scarf": {
+    "disp": true,
+    "nome": "Monogram Black Scarf",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Scarf"
    },
    "monogram-black-top": {
     "disp": true,
@@ -36510,6 +36532,13 @@
     "saldo": false,
     "tipo": "Man Duffle"
    },
+   "monogram-brown-sneaker": {
+    "disp": true,
+    "nome": "Monogram Brown Sneaker",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Man Sneaker Raw"
+   },
    "monogram-burgundy-suede-duffle-bag": {
     "disp": true,
     "nome": "Monogram Burgundy Suede Duffle Bag",
@@ -36523,6 +36552,13 @@
     "prezzo": 159.0,
     "saldo": false,
     "tipo": "Man Duffle"
+   },
+   "monogram-ecru-scarf": {
+    "disp": true,
+    "nome": "Monogram Ecru Scarf",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Scarf"
    },
    "monogram-ecru-suede-duffle-bag": {
     "disp": true,
@@ -36593,6 +36629,13 @@
     "prezzo": 39.0,
     "saldo": false,
     "tipo": "Man Beanie"
+   },
+   "monogram-pink-sneaker": {
+    "disp": true,
+    "nome": "Monogram Pink Sneaker",
+    "prezzo": 139.0,
+    "saldo": false,
+    "tipo": "Man Sneaker Raw"
    },
    "monogram-shell-beige-pants": {
     "disp": true,
@@ -42006,7 +42049,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42260,5 +42303,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 19:51:21"
+ "ultimo_controllo": "2026-12-15 20:02:25"
 }
