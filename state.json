@@ -15115,7 +15115,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dogs-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DOGS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -16620,7 +16620,7 @@
     "tipo": "Hoodies"
    },
    "harper-jacket-faded-black-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "HARPER JACKET FADED BLACK DENIM",
     "prezzo": 135.0,
     "saldo": false,
@@ -19868,7 +19868,7 @@
     "tipo": "Hoodies"
    },
    "rebel-hoodie-shady-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "REBEL HOODIE SHADY BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21478,7 +21478,7 @@
     "tipo": "Cinturones"
    },
    "spiral-puffer-glossy-black": {
-    "disp": true,
+    "disp": false,
     "nome": "SPIRAL PUFFER GLOSSY BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -32362,7 +32362,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "chamise-checkered-ecru-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Ecru Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33300,7 +33300,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -37507,7 +37507,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39509,7 +39509,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39649,7 +39649,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42248,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:11:25"
+ "ultimo_controllo": "2026-12-15 14:21:27"
 }
