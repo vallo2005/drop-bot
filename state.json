@@ -27263,7 +27263,7 @@
     "saldo": true
    },
    "greene-tee-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Greene Tee Grey",
     "prezzo": 54.0,
     "saldo": false,
@@ -42209,5 +42209,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 09:01:56"
+ "ultimo_controllo": "2026-12-15 09:11:28"
 }
