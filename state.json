@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -26033,7 +26034,7 @@
     "saldo": true
    },
    "bushwick-long-sleeve-tee-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Bushwick Long-Sleeve Tee Brown",
     "prezzo": 79.0,
     "saldo": false,
@@ -27585,7 +27586,7 @@
     "tipo": "Bags & Leather Gods"
    },
    "jinju-hoodie-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Jinju Hoodie Green",
     "prezzo": 129.0,
     "saldo": false,
@@ -27923,7 +27924,7 @@
     "saldo": true
    },
    "little-italy-tee": {
-    "disp": false,
+    "disp": true,
     "nome": "Little Italy Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -29288,7 +29289,7 @@
     "tipo": "T-Shirt"
    },
    "queens-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Queens Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -29368,7 +29369,7 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 79.0,
     "saldo": false,
@@ -33735,7 +33736,7 @@
     "tipo": "Man Wallet"
    },
    "essential-burgundy-pullover": {
-    "disp": false,
+    "disp": true,
     "nome": "Essential Burgundy Pullover",
     "prezzo": 129.0,
     "saldo": false,
@@ -39643,7 +39644,7 @@
     "tipo": "Man Socks"
    },
    "scff-baby-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Baby Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -40791,7 +40792,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -42256,5 +42257,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 15:51:23"
+ "ultimo_controllo": "2026-12-15 16:02:28"
 }
