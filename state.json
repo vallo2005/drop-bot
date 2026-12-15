@@ -21114,7 +21114,7 @@
     "tipo": "Jewelry"
    },
    "slider-longsleeve-tee-green": {
-    "disp": false,
+    "disp": true,
     "nome": "SLIDER LONGSLEEVE TEE BLACK & RED",
     "prezzo": 59.0,
     "saldo": false,
@@ -26032,7 +26032,7 @@
     "tipo": "T-Shirt"
    },
    "bushwick-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Bushwick Long-Sleeve Tee Navy",
     "prezzo": 79.0,
     "saldo": false,
@@ -27302,7 +27302,7 @@
     "saldo": true
    },
    "greene-tee-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Greene Tee Grey",
     "prezzo": 54.0,
     "saldo": false,
@@ -33300,7 +33300,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -34231,7 +34231,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -39929,7 +39929,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41994,7 +41994,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42248,5 +42248,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 14:21:27"
+ "ultimo_controllo": "2026-12-15 14:31:42"
 }
