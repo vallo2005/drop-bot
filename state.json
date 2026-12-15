@@ -23349,7 +23349,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -40128,7 +40128,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-brown-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Brown Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -42223,5 +42223,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 11:01:56"
+ "ultimo_controllo": "2026-12-15 11:11:25"
 }
