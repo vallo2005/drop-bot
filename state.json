@@ -40142,7 +40142,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "sign-dark-grey-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Dark Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -42209,5 +42209,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 09:12:12"
+ "ultimo_controllo": "2026-12-15 09:21:27"
 }
