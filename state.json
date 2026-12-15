@@ -15867,7 +15867,7 @@
     "tipo": "Outwear"
    },
    "fever-jacket-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "FEVER JACKET BLUE",
     "prezzo": 79.0,
     "saldo": true,
@@ -38870,7 +38870,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-dots-white-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dots White Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42197,5 +42197,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-15 06:21:31"
+ "ultimo_controllo": "2026-12-15 06:31:41"
 }
