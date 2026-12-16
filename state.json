@@ -14773,7 +14773,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-camo-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CAMO GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -23796,7 +23796,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -31507,7 +31507,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -32270,7 +32270,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34678,7 +34678,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39774,7 +39774,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40677,7 +40677,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 16:41:27"
+ "ultimo_controllo": "2026-12-16 16:51:26"
 }
