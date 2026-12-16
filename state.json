@@ -36064,7 +36064,7 @@
     "tipo": "Woman Pants Premium"
    },
    "marea-navy-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Marea Navy T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -40250,7 +40250,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-brown-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Brown Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -42345,5 +42345,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 11:54:20"
+ "ultimo_controllo": "2026-12-16 12:02:09"
 }
