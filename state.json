@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14550,7 +14549,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -18423,7 +18422,7 @@
    "mystery-box-zip-hoodie": {
     "disp": true,
     "nome": "MYSTERY BOX ZIP HOODIE",
-    "prezzo": 79.0,
+    "prezzo": 75.0,
     "saldo": true,
     "tipo": ""
    },
@@ -19905,7 +19904,7 @@
     "tipo": "Polo manga corta"
    },
    "raw-state-longsleeve-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "RAW STATE LONGSLEEVE GREY",
     "prezzo": 59.0,
     "saldo": false,
@@ -21935,7 +21934,7 @@
     "tipo": "Knitwear"
    },
    "stars-knit-india-ink": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS KNIT INDIA INK",
     "prezzo": 89.0,
     "saldo": false,
@@ -23797,7 +23796,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -34910,7 +34909,7 @@
     "tipo": "Man Socks Pack"
    },
    "iconic-pink-and-brown-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Pink and Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -37633,7 +37632,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41868,7 +41867,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42036,7 +42035,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -42374,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 16:21:50"
+ "ultimo_controllo": "2026-12-16 16:31:52"
 }
