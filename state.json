@@ -11327,8 +11327,8 @@
    "55-sweat-shorts-light-grey": {
     "disp": true,
     "nome": "55 SWEAT SHORTS LIGHT GREY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Shorts"
    },
    "55-sweatpants-dark-black": {
@@ -11670,8 +11670,8 @@
    "aslant-stripes-polo-tee-blue": {
     "disp": true,
     "nome": "ASLANT STRIPES POLO TEE BLUE",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "assorted-v2-pants-brown": {
@@ -11843,7 +11843,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -12062,8 +12062,8 @@
    "biker-polo-navy": {
     "disp": true,
     "nome": "BIKER POLO LIGHT BLUE",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "biker-zip-hoodie-black": {
@@ -12419,8 +12419,8 @@
    "brave-short-burgundy": {
     "disp": true,
     "nome": "BRAVE SHORT BURGUNDY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Shorts"
    },
    "brave-shorts-pu-black": {
@@ -12461,8 +12461,8 @@
    "brick-lane-shirt-black-square": {
     "disp": true,
     "nome": "BRICK LANE SHIRT BLACK SQUARE",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "brick-lane-shirt-blue-square": {
@@ -12615,8 +12615,8 @@
    "c-v2-dirty-denim-shorts": {
     "disp": true,
     "nome": "C V2 DIRTY DENIM SHORTS",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Shorts"
    },
    "c-v2-dirty-pants-black": {
@@ -12706,8 +12706,8 @@
    "camo-tank-tee-yellow": {
     "disp": true,
     "nome": "CAMO TANK TEE YELLOW",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta"
    },
    "camo-thermal-longsleeve-tee-green-1": {
@@ -15499,8 +15499,8 @@
    "elliot-polo-brown": {
     "disp": true,
     "nome": "ELLIOT POLO BROWN",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "elliot-polo-pink": {
@@ -16479,8 +16479,8 @@
    "good-boy-polo-white": {
     "disp": true,
     "nome": "GOOD BOY POLO WHITE",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Polo manga larga"
    },
    "gothic-curved-tee-green": {
@@ -17459,8 +17459,8 @@
    "jr-folks-polo-white": {
     "disp": true,
     "nome": "JR FOLKS POLO WHITE",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Polo manga corta"
    },
    "juicy-tee-pink-1": {
@@ -17501,8 +17501,8 @@
    "kappa-x-cold-culture-longsleeve-blue": {
     "disp": true,
     "nome": "KAPPA X COLD CULTURE LONGSLEEVE BLUE",
-    "prezzo": 99.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga"
    },
    "kappa-x-cold-culture-longsleeve-red": {
@@ -17851,8 +17851,8 @@
    "lo-life-polo-brown-pink-stripes": {
     "disp": true,
     "nome": "LO LIFE POLO PINK",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Polo manga larga"
    },
    "lollipop-hoodie-light-grey": {
@@ -18362,8 +18362,8 @@
    "multi-pocket-shorts-pistachio-green": {
     "disp": true,
     "nome": "MULTI-POCKET SHORTS PISTACHIO GREEN",
-    "prezzo": 65.0,
-    "saldo": false,
+    "prezzo": 39.0,
+    "saldo": true,
     "tipo": "Shorts"
    },
    "multifunctional-puffer-jacket-pistachio-green": {
@@ -18551,8 +18551,8 @@
    "new-curved-knit-blue": {
     "disp": true,
     "nome": "CURVED KNIT BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "new-curved-knit-grey-white": {
@@ -18635,8 +18635,8 @@
    "newspaper-longsleeve-shirt-baby-blue": {
     "disp": true,
     "nome": "NEWSPAPER LONGSLEEVE SHIRT BABY BLUE",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "newspaper-longsleeve-shirt-white": {
@@ -19069,8 +19069,8 @@
    "one-pocket-shirt-blurred-blue": {
     "disp": true,
     "nome": "ONE POCKET SHIRT BLURRED BLUE",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Camisas manga corta"
    },
    "one-pocket-shirt-blurred-green": {
@@ -19762,8 +19762,8 @@
    "puzzle-zip-hoodie-green-navy": {
     "disp": true,
     "nome": "PUZZLE ZIP HOODIE GREEN & NAVY",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "racing-crewneck-camo-grey": {
@@ -19986,8 +19986,8 @@
    "reserved-v1-regular-pants-medium-denim": {
     "disp": true,
     "nome": "REVERSED V1 REGULAR PANTS MEDIUM DENIM",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Pantalones"
    },
    "reverse-fleece-sweatpants-heather-grey": {
@@ -20819,8 +20819,8 @@
    "script-shirt-blue-white": {
     "disp": true,
     "nome": "SCRIPT SHIRT BLUE & WHITE",
-    "prezzo": 85.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Camisas manga larga"
    },
    "script-short-antracite-grey": {
@@ -22723,8 +22723,8 @@
    "terra-shirt-caper-green": {
     "disp": true,
     "nome": "TERRA SHIRT CAPER GREEN",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
@@ -23899,8 +23899,8 @@
    "winner-knit-beige-and-brown": {
     "disp": true,
     "nome": "WINNER KNIT GREY, BLACK AND WHITE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "winner-knit-beige-dark-blue-yellow": {
@@ -34744,7 +34744,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42024,7 +42024,7 @@
     "tipo": "Woman Longsleeve Basic"
    },
    "void-black-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Void Dark Longsleeve",
     "prezzo": 39.0,
     "saldo": false,
@@ -42350,10 +42350,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 95,
+  "https://coldcultureworldwide.com": 116,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 12:41:27"
+ "ultimo_controllo": "2026-12-16 12:51:34"
 }
