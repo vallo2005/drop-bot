@@ -17279,7 +17279,7 @@
     "tipo": "Shorts"
    },
    "icon-pendant-silver": {
-    "disp": true,
+    "disp": false,
     "nome": "ICON PENDANT SILVER",
     "prezzo": 79.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 18:02:03"
+ "ultimo_controllo": "2026-12-16 18:11:26"
 }
