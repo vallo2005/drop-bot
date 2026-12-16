@@ -3016,8 +3016,8 @@
     "s": 0
    },
    "211018147": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018187": {
     "p": 36.99,
@@ -36036,7 +36036,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -38983,7 +38983,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 15:51:21"
+ "ultimo_controllo": "2026-12-16 16:02:00"
 }
