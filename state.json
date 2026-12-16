@@ -9826,7 +9826,7 @@
     "tipo": ""
    },
    "straight-cut-aged-denim-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -33753,7 +33753,7 @@
     "tipo": "Man Wallet"
    },
    "essential-burgundy-pullover": {
-    "disp": true,
+    "disp": false,
     "nome": "Essential Burgundy Pullover",
     "prezzo": 129.0,
     "saldo": false,
@@ -42316,5 +42316,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 08:51:25"
+ "ultimo_controllo": "2026-12-16 09:01:56"
 }
