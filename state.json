@@ -2444,8 +2444,8 @@
     "s": 24
    },
    "210874751": {
-    "p": 33.99,
-    "s": 19
+    "p": 42.0,
+    "s": 0
    },
    "210874771": {
     "p": 30.0,
@@ -11843,7 +11843,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -15672,7 +15672,7 @@
     "tipo": "Crewneck"
    },
    "everyday-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "EVERYDAY PUFFER BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -35920,7 +35920,7 @@
     "tipo": "Man Pants Denim"
    },
    "loyal-leopard-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Loyal Leopard Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -42355,5 +42355,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 12:51:34"
+ "ultimo_controllo": "2026-12-16 13:02:06"
 }
