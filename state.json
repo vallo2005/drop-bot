@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -18828,7 +18829,7 @@
     "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -36354,7 +36355,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -42320,5 +42321,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 09:51:46"
+ "ultimo_controllo": "2026-12-16 09:59:54"
 }
