@@ -2163,6 +2163,10 @@
     "p": 80.0,
     "s": 0
    },
+   "210686164": {
+    "p": 110.0,
+    "s": 0
+   },
    "210686237": {
     "p": 120.0,
     "s": 0
@@ -11918,8 +11922,8 @@
    "barna-zip-hoodie-red-dar-blue": {
     "disp": true,
     "nome": "BARNA ZIP HOODIE RED & DARK BLUE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Zip Hoodies"
    },
    "barrel-v4-pants-green": {
@@ -12247,8 +12251,8 @@
    "body-language-knitted-short-blue-1": {
     "disp": true,
     "nome": "BODY LANGUAGE KNITTED SHORT BLUE",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Shorts woman"
    },
    "bones-bracelet": {
@@ -12919,8 +12923,8 @@
    "chipped-waffle-hoodie-beige": {
     "disp": true,
     "nome": "CHIPPED WAFFLE HOODIE BEIGE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "cibercat-tee-electric-blue": {
@@ -15635,8 +15639,8 @@
    "essential-longsleeve-tee-grey": {
     "disp": true,
     "nome": "ESSENTIAL LONGSLEEVE TEE GREY",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga woman"
    },
    "essential-longsleeve-tee-white": {
@@ -15978,8 +15982,8 @@
    "fever-pants-v3-brown": {
     "disp": true,
     "nome": "FEVER PANTS V3 BROWN",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Pantalones"
    },
    "fever-racer-jacket-blue": {
@@ -16202,8 +16206,8 @@
    "fortune-hoodie-pale-grey": {
     "disp": true,
     "nome": "FORTUNE HOODIE PALE GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
@@ -17084,8 +17088,8 @@
    "horseshoe-wedding-pants-statue-bronze": {
     "disp": true,
     "nome": "HORSESHOE WEDDING PANTS STATUE BRONZE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Pantalones"
    },
    "hot-tee-black": {
@@ -18491,8 +18495,8 @@
    "neo-zip-hoodie-white-blue": {
     "disp": true,
     "nome": "NEO ZIP JACKET WHITE & BLUE",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "neo-zip-hoodie-white-red": {
@@ -18680,8 +18684,8 @@
    "nia-set-polo-white-black": {
     "disp": true,
     "nome": "NIA SET POLO WHITE & BLACK",
-    "prezzo": 55.0,
-    "saldo": false,
+    "prezzo": 35.0,
+    "saldo": true,
     "tipo": "Polo woman"
    },
    "nia-set-sweatpants-white-black": {
@@ -18925,8 +18929,8 @@
    "nova-bear-hoodie-greyish-white": {
     "disp": true,
     "nome": "NOVA BEAR HOODIE GREYISH WHITE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "novel-hoodie-heather-grey": {
@@ -19765,8 +19769,8 @@
    "racing-crewneck-camo-grey": {
     "disp": true,
     "nome": "RACING CREWNECK CAMO GREY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Crewneck"
    },
    "racing-crewneck-red": {
@@ -20010,8 +20014,8 @@
    "rhombus-baby-tee-pink": {
     "disp": true,
     "nome": "RHOMBUS BABY TEE PINK",
-    "prezzo": 45.0,
-    "saldo": false,
+    "prezzo": 25.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta woman"
    },
    "rhombus-skirt-pink": {
@@ -20031,8 +20035,8 @@
    "ribbon-top-almond-brown": {
     "disp": true,
     "nome": "RIBBON TOP ALMOND BROWN",
-    "prezzo": 35.0,
-    "saldo": false,
+    "prezzo": 19.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta woman"
    },
    "rich-farmer-baby-tee-leopard": {
@@ -20976,8 +20980,8 @@
    "seawaves-knit-blue-stripes": {
     "disp": true,
     "nome": "SEAWAVES KNIT BLUE STRIPES",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "second-skin-v3-pants-raw-denim": {
@@ -21116,8 +21120,8 @@
    "silicone-detail-hoodie-ultra-light-grey": {
     "disp": true,
     "nome": "SILICONE DETAIL HOODIE ULTRA LIGHT GREY",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "silicone-detail-knit-dark-brown": {
@@ -21256,8 +21260,8 @@
    "snake-zip-knit-brown": {
     "disp": true,
     "nome": "SNAKE ZIP KNIT BROWN",
-    "prezzo": 95.0,
-    "saldo": false,
+    "prezzo": 55.0,
+    "saldo": true,
     "tipo": "Knitwear"
    },
    "snake-zip-knit-dark-blue": {
@@ -21417,8 +21421,8 @@
    "speed-shine-crewneck-grey": {
     "disp": true,
     "nome": "SPEED & SHINE CREWNECK GREY",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Crewneck"
    },
    "speed-spoke-heather-grey": {
@@ -21501,8 +21505,8 @@
    "spider-pants-option-1-beige-camo": {
     "disp": true,
     "nome": "SPIDER PANTS BEIGE & CAMO",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Sweatpants"
    },
    "spider-tee-blue": {
@@ -22390,8 +22394,8 @@
    "survivor-longsleeve-black": {
     "disp": true,
     "nome": "SURVIVOR LONGSLEEVE BLACK",
-    "prezzo": 49.0,
-    "saldo": false,
+    "prezzo": 29.0,
+    "saldo": true,
     "tipo": "Camisetas manga larga woman"
    },
    "survivor-longsleeve-pink": {
@@ -22950,8 +22954,8 @@
    "tribal-sweatpants-grey-off-white": {
     "disp": true,
     "nome": "TRIBAL SWEATPANTS GREY & OFF WHITE",
-    "prezzo": 79.0,
-    "saldo": false,
+    "prezzo": 45.0,
+    "saldo": true,
     "tipo": "Sweatpants"
    },
    "tribe-hoodie-black": {
@@ -23097,8 +23101,8 @@
    "twisted-jeans-v3-black": {
     "disp": true,
     "nome": "TWISTED JEANS V3 BLACK",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Pantalones"
    },
    "twistter-zip-hoodie-blue": {
@@ -23237,8 +23241,8 @@
    "united-hoodie-regalia-blue": {
     "disp": true,
     "nome": "UNITED HOODIE REGALIA BLUE",
-    "prezzo": 89.0,
-    "saldo": false,
+    "prezzo": 49.0,
+    "saldo": true,
     "tipo": "Hoodies"
    },
    "untrue-waffle-reversible-zip-hoodie-blue": {
@@ -23755,8 +23759,8 @@
    "whispers-vest-top-black-1": {
     "disp": true,
     "nome": "WHISPERS VEST TOP BLACK",
-    "prezzo": 35.0,
-    "saldo": false,
+    "prezzo": 19.0,
+    "saldo": true,
     "tipo": "Camisetas manga corta woman"
    },
    "who-the-f-crewneck-black": {
@@ -23965,8 +23969,8 @@
    "work-zip-jacket-realtree-white": {
     "disp": true,
     "nome": "WORK ZIP JACKET REALTREE WHITE",
-    "prezzo": 135.0,
-    "saldo": false,
+    "prezzo": 79.0,
+    "saldo": true,
     "tipo": "Outwear"
    },
    "world-logo-metal-keychain": {
@@ -41845,7 +41849,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42346,10 +42350,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 71,
+  "https://coldcultureworldwide.com": 95,
   "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 12:31:45"
+ "ultimo_controllo": "2026-12-16 12:41:27"
 }
