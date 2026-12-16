@@ -19392,6 +19392,20 @@
     "saldo": false,
     "tipo": "Polo manga larga"
    },
+   "pearl-necklace-gold": {
+    "disp": true,
+    "nome": "PEARL NECKLACE GOLD",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Jewelry"
+   },
+   "pearl-necklace-silver": {
+    "disp": true,
+    "nome": "PEARL NECKLACE SILVER",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Jewelry"
+   },
    "perfect-longsleeve-top-off-white": {
     "disp": true,
     "nome": "PERFECT LONGSLEEVE TOP OFF WHITE",
@@ -21815,7 +21829,7 @@
     "tipo": "Crewneck"
    },
    "stars-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -33523,7 +33537,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42359,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 15:41:32"
+ "ultimo_controllo": "2026-12-16 15:49:58"
 }
