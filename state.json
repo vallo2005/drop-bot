@@ -5877,8 +5877,8 @@
     "s": 0
    },
    "211853144": {
-    "p": 75.0,
-    "s": 0
+    "p": 59.99,
+    "s": 20
    },
    "211853153": {
     "p": 65.0,
@@ -32274,7 +32274,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37601,7 +37601,7 @@
     "tipo": "Man Beanie"
    },
    "nohole-ecru-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Nohole Ecru Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42377,5 +42377,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 22:01:58"
+ "ultimo_controllo": "2026-12-16 22:11:27"
 }
