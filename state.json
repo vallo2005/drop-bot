@@ -34913,7 +34913,7 @@
     "tipo": "Man Socks Pack"
    },
    "iconic-pink-and-brown-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Pink and Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -39064,7 +39064,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42377,5 +42377,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 21:51:20"
+ "ultimo_controllo": "2026-12-16 22:01:58"
 }
