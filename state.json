@@ -5277,8 +5277,8 @@
     "s": 0
    },
    "211654001": {
-    "p": 75.0,
-    "s": 0
+    "p": 54.99,
+    "s": 27
    },
    "211654070": {
     "p": 65.0,
@@ -13975,7 +13975,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "crown-longsleeve-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CROWN LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -14773,7 +14773,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-camo-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE CAMO GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 18:21:28"
+ "ultimo_controllo": "2026-12-16 18:31:45"
 }
