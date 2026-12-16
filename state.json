@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1582,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 49.99,
+    "p": 46.99,
     "s": 0
    },
    "209746536": {
@@ -11848,7 +11847,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -16286,7 +16285,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fur-hoodie-brown-leopard": {
-    "disp": false,
+    "disp": true,
     "nome": "FUR HOODIE BROWN LEOPARD",
     "prezzo": 179.0,
     "saldo": false,
@@ -21851,7 +21850,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-dust-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE DUST GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -34315,7 +34314,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38984,7 +38983,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39166,7 +39165,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -42374,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 19:32:43"
+ "ultimo_controllo": "2026-12-16 19:41:31"
 }
