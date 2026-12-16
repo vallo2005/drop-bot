@@ -14136,7 +14136,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14997,7 +14997,7 @@
     "tipo": "Zip Hoodies"
    },
    "distress-curved-zip-hoodie-green-1": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED ZIP HOODIE GREEN LIGHT",
     "prezzo": 95.0,
     "saldo": false,
@@ -21493,7 +21493,7 @@
     "tipo": "Camisetas manga corta"
    },
    "speed-zip-hoodie-washed-dust-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SPEED ZIP HOODIE +WASHED DUST GREY",
     "prezzo": 55.0,
     "saldo": true,
@@ -21850,7 +21850,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-dust-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS HOODIE DUST GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -22543,7 +22543,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -23796,7 +23796,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -32438,7 +32438,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "chamise-checkered-burgundy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Burgundy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -34314,7 +34314,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 18:41:30"
+ "ultimo_controllo": "2026-12-16 18:51:25"
 }
