@@ -14545,7 +14545,7 @@
     "tipo": "Crewneck"
    },
    "defense-hoodie-electric-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "DEFENSE HOODIE ELECTRIC BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14559,7 +14559,7 @@
     "tipo": "Hoodies"
    },
    "defense-hoodie-pink-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE HOODIE PINK AND RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -32973,7 +32973,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "condal-light-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Condal Light Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39441,7 +39441,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "roots-ecru-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Roots Ecru Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -39756,7 +39756,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42355,5 +42355,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 13:41:24"
+ "ultimo_controllo": "2026-12-16 13:51:25"
 }
