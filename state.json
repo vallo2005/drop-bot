@@ -1581,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 46.99,
+    "p": 49.99,
     "s": 0
    },
    "209746536": {
@@ -12197,7 +12197,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -13975,7 +13975,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "crown-longsleeve-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CROWN LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -16285,7 +16285,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fur-hoodie-brown-leopard": {
-    "disp": true,
+    "disp": false,
     "nome": "FUR HOODIE BROWN LEOPARD",
     "prezzo": 179.0,
     "saldo": false,
@@ -21206,7 +21206,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -33684,7 +33684,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -33880,7 +33880,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -38983,7 +38983,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39634,7 +39634,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40054,7 +40054,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 19:41:31"
+ "ultimo_controllo": "2026-12-16 19:47:51"
 }
