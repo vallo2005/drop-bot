@@ -33537,7 +33537,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -33558,7 +33558,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37632,7 +37632,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 17:31:52"
+ "ultimo_controllo": "2026-12-16 17:41:29"
 }
