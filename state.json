@@ -857,8 +857,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -12356,7 +12356,7 @@
     "tipo": "Beanie"
    },
    "brambles-socks-black-red": {
-    "disp": false,
+    "disp": true,
     "nome": "BRAMBLES SOCKS BLACK & RED",
     "prezzo": 9.0,
     "saldo": false,
@@ -16276,7 +16276,7 @@
     "tipo": "Zip Hoodies"
    },
    "gear-link-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "GEAR-LINK HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -42316,5 +42316,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 09:11:26"
+ "ultimo_controllo": "2026-12-16 09:21:23"
 }
