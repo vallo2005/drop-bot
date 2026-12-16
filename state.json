@@ -1581,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 46.99,
+    "p": 49.99,
     "s": 0
    },
    "209746536": {
@@ -32270,7 +32270,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -33810,7 +33810,7 @@
     "tipo": "Man Wallet"
    },
    "essential-burgundy-pullover": {
-    "disp": false,
+    "disp": true,
     "nome": "Essential Burgundy Pullover",
     "prezzo": 129.0,
     "saldo": false,
@@ -40054,7 +40054,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40782,7 +40782,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 20:21:27"
+ "ultimo_controllo": "2026-12-16 20:31:40"
 }
