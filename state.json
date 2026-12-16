@@ -21834,7 +21834,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-yellow": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS HOODIE YELLOW",
     "prezzo": 49.0,
     "saldo": true,
@@ -32213,7 +32213,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35874,7 +35874,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "loyal-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Loyal Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -42316,5 +42316,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 08:41:27"
+ "ultimo_controllo": "2026-12-16 08:51:25"
 }
