@@ -11784,7 +11784,7 @@
     "tipo": "Camisetas manga larga woman"
    },
    "badges-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "BADGES HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -30772,7 +30772,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "ambar-camel-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Ambar Camel Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -33537,7 +33537,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38983,7 +38983,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 19:11:25"
+ "ultimo_controllo": "2026-12-16 19:21:28"
 }
