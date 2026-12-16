@@ -31507,7 +31507,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -34762,7 +34762,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -35665,7 +35665,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -37968,7 +37968,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -40054,7 +40054,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 17:44:38"
+ "ultimo_controllo": "2026-12-16 17:51:35"
 }
