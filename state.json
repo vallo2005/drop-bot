@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -11847,7 +11848,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -12393,7 +12394,7 @@
     "tipo": "Beanie"
    },
    "brambles-socks-black-red": {
-    "disp": true,
+    "disp": false,
     "nome": "BRAMBLES SOCKS BLACK & RED",
     "prezzo": 9.0,
     "saldo": false,
@@ -14136,7 +14137,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -34762,7 +34763,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38983,7 +38984,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42373,5 +42374,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 19:21:28"
+ "ultimo_controllo": "2026-12-16 19:32:43"
 }
