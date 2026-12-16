@@ -776,6 +776,10 @@
     "p": 39.99,
     "s": 0
    },
+   "208878095": {
+    "p": 31.99,
+    "s": 20
+   },
    "208878111": {
     "p": 39.99,
     "s": 0
@@ -3814,7 +3818,7 @@
    },
    "211271279": {
     "p": 82.99,
-    "s": 0
+    "s": 24
    },
    "211295270": {
     "p": 61.99,
@@ -5769,8 +5773,8 @@
     "s": 0
    },
    "211838211": {
-    "p": 59.95,
-    "s": 0
+    "p": 49.99,
+    "s": 17
    },
    "211838224": {
     "p": 59.95,
@@ -15131,7 +15135,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dogs-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOGS HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21781,7 +21785,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-black-red": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE BLACK & RED",
     "prezzo": 89.0,
     "saldo": false,
@@ -42306,5 +42310,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 07:21:20"
+ "ultimo_controllo": "2026-12-16 07:31:43"
 }
