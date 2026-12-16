@@ -39126,7 +39126,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -39469,7 +39469,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -42341,5 +42341,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 10:41:26"
+ "ultimo_controllo": "2026-12-16 10:51:23"
 }
