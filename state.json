@@ -1581,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 49.99,
+    "p": 46.99,
     "s": 0
    },
    "209746536": {
@@ -13979,7 +13979,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "crown-longsleeve-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CROWN LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -22547,7 +22547,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -31441,7 +31441,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -31511,7 +31511,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -34171,7 +34171,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36075,7 +36075,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37636,7 +37636,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39169,7 +39169,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -42377,5 +42377,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 20:51:38"
+ "ultimo_controllo": "2026-12-16 21:02:00"
 }
