@@ -1729,8 +1729,8 @@
     "s": 0
    },
    "210254050": {
-    "p": 64.99,
-    "s": 28
+    "p": 89.95,
+    "s": 0
    },
    "210254152": {
     "p": 90.99,
@@ -35598,7 +35598,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -42306,5 +42306,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 04:41:24"
+ "ultimo_controllo": "2026-12-16 04:51:24"
 }
