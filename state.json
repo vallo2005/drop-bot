@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -21493,7 +21494,7 @@
     "tipo": "Camisetas manga corta"
    },
    "speed-zip-hoodie-washed-dust-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPEED ZIP HOODIE +WASHED DUST GREY",
     "prezzo": 55.0,
     "saldo": true,
@@ -33880,7 +33881,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39165,7 +39166,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -42373,5 +42374,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 19:47:51"
+ "ultimo_controllo": "2026-12-16 19:52:16"
 }
