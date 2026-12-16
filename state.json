@@ -34314,7 +34314,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -36036,7 +36036,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -37247,7 +37247,7 @@
     "tipo": "Woman Top Standard"
    },
    "new-laurent-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "New Laurent Grey Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -38983,7 +38983,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40782,7 +40782,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 17:02:04"
+ "ultimo_controllo": "2026-12-16 17:11:22"
 }
