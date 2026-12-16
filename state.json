@@ -13975,7 +13975,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "crown-longsleeve-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CROWN LONGSLEEVE BLUE",
     "prezzo": 59.0,
     "saldo": false,
@@ -14136,7 +14136,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-blue-new": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED HOODIE NEW BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -21808,7 +21808,7 @@
     "tipo": "Cap"
    },
    "stars-crewneck-dust-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARS CREWNECK DUST GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -21850,7 +21850,7 @@
     "tipo": "Hoodies"
    },
    "stars-hoodie-dust-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARS HOODIE DUST GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -22529,7 +22529,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -22543,7 +22543,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 18:31:45"
+ "ultimo_controllo": "2026-12-16 18:41:30"
 }
