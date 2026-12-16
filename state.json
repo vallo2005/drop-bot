@@ -6726,6 +6726,10 @@
     "p": 29.99,
     "s": 0
    },
+   "211988461": {
+    "p": 28.99,
+    "s": 0
+   },
    "211988480": {
     "p": 28.99,
     "s": 0
@@ -33428,7 +33432,7 @@
     "tipo": "Man Puffer Premium"
    },
    "donatello-light-grey-puffer": {
-    "disp": false,
+    "disp": true,
     "nome": "Donatello Light Grey Puffer",
     "prezzo": 169.0,
     "saldo": false,
@@ -33505,7 +33509,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36375,7 +36379,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -42341,5 +42345,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 11:11:28"
+ "ultimo_controllo": "2026-12-16 11:21:26"
 }
