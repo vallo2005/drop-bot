@@ -1581,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 46.99,
+    "p": 49.99,
     "s": 0
    },
    "209746536": {
@@ -23630,7 +23630,7 @@
     "tipo": "Zip Hoodies"
    },
    "washed-casino-v1-pants-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "WASHED CASINO V1 PANTS BEIGE",
     "prezzo": 89.0,
     "saldo": false,
@@ -33652,7 +33652,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -33848,7 +33848,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -34282,7 +34282,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -34415,7 +34415,7 @@
     "tipo": "Man Sandals"
    },
    "gvs-burgundy-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Burgundy Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -40645,7 +40645,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -42341,5 +42341,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 11:02:05"
+ "ultimo_controllo": "2026-12-16 11:11:28"
 }
