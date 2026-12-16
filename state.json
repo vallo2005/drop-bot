@@ -1581,7 +1581,7 @@
     "s": 0
    },
    "209741225": {
-    "p": 49.99,
+    "p": 46.99,
     "s": 0
    },
    "209746536": {
@@ -14933,7 +14933,7 @@
     "tipo": "Camisetas manga corta"
    },
    "distress-curved-tee-navy-1": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE NAVY",
     "prezzo": 49.0,
     "saldo": false,
@@ -15864,7 +15864,7 @@
     "tipo": "Camisetas manga corta"
    },
    "fever-bag-black": {
-    "disp": false,
+    "disp": true,
     "nome": "FEVER BAG BLACK",
     "prezzo": 135.0,
     "saldo": false,
@@ -18006,7 +18006,7 @@
     "tipo": "Camisetas manga corta"
    },
    "low-key-basic-tee-2-pack-white-black": {
-    "disp": true,
+    "disp": false,
     "nome": "LOW KEY BASIC TEE 2 PACK WHITE & BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -21667,7 +21667,7 @@
     "tipo": "Socks"
    },
    "starry-socks-full-red": {
-    "disp": true,
+    "disp": false,
     "nome": "STARRY SOCKS FULL RED",
     "prezzo": 9.0,
     "saldo": false,
@@ -23585,7 +23585,7 @@
     "tipo": "Hoodies"
    },
    "walker-hoodie-dark-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "WALKER HOODIE DARK BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -33656,7 +33656,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "effortless-green-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -39606,7 +39606,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42345,5 +42345,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 11:21:26"
+ "ultimo_controllo": "2026-12-16 11:31:41"
 }
