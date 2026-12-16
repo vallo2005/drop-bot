@@ -17279,7 +17279,7 @@
     "tipo": "Shorts"
    },
    "icon-pendant-silver": {
-    "disp": false,
+    "disp": true,
     "nome": "ICON PENDANT SILVER",
     "prezzo": 79.0,
     "saldo": false,
@@ -33537,7 +33537,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -34314,7 +34314,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -40320,7 +40320,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40782,7 +40782,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -42373,5 +42373,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 16:52:15"
+ "ultimo_controllo": "2026-12-16 17:02:04"
 }
