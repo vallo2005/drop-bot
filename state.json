@@ -35942,7 +35942,7 @@
     "tipo": "Man Pants Denim"
    },
    "loyal-leopard-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Loyal Leopard Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -42377,5 +42377,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-16 23:21:24"
+ "ultimo_controllo": "2026-12-16 23:31:44"
 }
