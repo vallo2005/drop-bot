@@ -10014,7 +10014,7 @@
     "tipo": ""
    },
    "teddy-the-bear": {
-    "disp": true,
+    "disp": false,
     "nome": "Teddy The Bear",
     "prezzo": 20.0,
     "saldo": false,
@@ -13223,7 +13223,7 @@
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD BEANIE RED",
     "prezzo": 35.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 20:51:25"
+ "ultimo_controllo": "2026-12-17 21:01:48"
 }
