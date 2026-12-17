@@ -14315,7 +14315,7 @@
     "tipo": "Camisetas manga larga"
    },
    "curved-tee-amparo-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED TEE AMPARO BLUE",
     "prezzo": 49.0,
     "saldo": false,
@@ -14826,7 +14826,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15687,7 +15687,7 @@
     "tipo": "Knitwear"
    },
    "essential-knit-turbulence-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "ESSENTIAL KNIT TURBULENCE BLUE",
     "prezzo": 49.0,
     "saldo": true,
@@ -18585,7 +18585,7 @@
     "tipo": "Camisetas manga larga"
    },
    "neotribal-v2-pants-washed-black": {
-    "disp": false,
+    "disp": true,
     "nome": "NEOTRIBAL V2 PANTS WASHED BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -20776,7 +20776,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -36653,7 +36653,7 @@
     "tipo": "Man Suitcase"
    },
    "monogram-beige-travel-pouch": {
-    "disp": false,
+    "disp": true,
     "nome": "Monogram Ecru Travel Pouch",
     "prezzo": 65.0,
     "saldo": false,
@@ -37913,7 +37913,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39110,7 +39110,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42500,5 +42500,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 16:02:00"
+ "ultimo_controllo": "2026-12-17 16:11:31"
 }
