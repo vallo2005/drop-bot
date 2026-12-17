@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -4101,6 +4100,14 @@
     "p": 30.0,
     "s": 0
    },
+   "211331935": {
+    "p": 30.0,
+    "s": 0
+   },
+   "211332039": {
+    "p": 30.0,
+    "s": 0
+   },
    "211332072": {
     "p": 36.0,
     "s": 0
@@ -7314,6 +7321,10 @@
    },
    "212311349": {
     "p": 45.99,
+    "s": 0
+   },
+   "212311381": {
+    "p": 39.99,
     "s": 0
    },
    "212311445": {
@@ -15337,7 +15348,7 @@
     "tipo": "Hoodies"
    },
    "down-to-luck-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DOWN TO LUCK HOODIE BLACK AND WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -24462,6 +24473,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "desire-black-full-zip-v2": {
+    "disp": true,
+    "nome": "Desire Black Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "desire-heather-grey-full-zip-v2": {
     "disp": true,
     "nome": "Desire Heather Grey Full Zip",
@@ -24672,6 +24689,12 @@
     "prezzo": 49.0,
     "saldo": false
    },
+   "hudson-shadow-half-zip": {
+    "disp": true,
+    "nome": "Hudson Shadow Half Zip",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "irissii-heather-grey-oversized-crewneck": {
     "disp": true,
     "nome": "Irissii Heather Grey Oversized Crewneck",
@@ -24821,6 +24844,12 @@
     "nome": "Master Navy Knit Sweater",
     "prezzo": 64.0,
     "saldo": true
+   },
+   "master-off-sand-knit-sweater": {
+    "disp": true,
+    "nome": "Master Off Sand Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
    },
    "meno-black-long-sleeve": {
     "disp": true,
@@ -42440,5 +42469,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 08:42:54"
+ "ultimo_controllo": "2026-12-17 08:51:27"
 }
