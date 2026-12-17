@@ -7631,7 +7631,7 @@
     "tipo": "Hoodie"
    },
    "baby-pink-sweatpants": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Sweatpants",
     "prezzo": 94.0,
     "saldo": false,
@@ -8023,7 +8023,7 @@
     "tipo": "Sweatpants"
    },
    "choco-brown-sweatshorts": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Sweatshorts",
     "prezzo": 67.0,
     "saldo": false,
@@ -8079,7 +8079,7 @@
     "tipo": ""
    },
    "cloud-white-sweatshorts": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Sweatshorts",
     "prezzo": 67.0,
     "saldo": false,
@@ -22827,7 +22827,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -33685,7 +33685,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39782,7 +39782,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40251,7 +40251,7 @@
     "tipo": "Woman Shirt Basic"
    },
    "semi-burgundy-crewneck": {
-    "disp": true,
+    "disp": false,
     "nome": "Semi Burgundy Crewneck",
     "prezzo": 79.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 20:31:38"
+ "ultimo_controllo": "2026-12-17 20:41:24"
 }
