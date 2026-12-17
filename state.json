@@ -13356,7 +13356,7 @@
     "tipo": "Knitwear"
    },
    "cold-university-knit-warm-green": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD UNIVERSITY KNIT WARM GREEN",
     "prezzo": 89.0,
     "saldo": false,
@@ -13608,7 +13608,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -14952,7 +14952,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -16016,7 +16016,7 @@
     "tipo": "Outwear"
    },
    "fever-jacket-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "FEVER JACKET BLUE",
     "prezzo": 79.0,
     "saldo": true,
@@ -19971,7 +19971,7 @@
     "tipo": "Camisetas manga larga"
    },
    "raw-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -22582,7 +22582,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -22603,7 +22603,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -31564,7 +31564,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37073,7 +37073,7 @@
     "tipo": "Woman Longsleeve Basic"
    },
    "nation-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Nation Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -42500,5 +42500,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 15:41:27"
+ "ultimo_controllo": "2026-12-17 15:49:11"
 }
