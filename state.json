@@ -12869,7 +12869,7 @@
     "tipo": "Camisetas manga corta"
    },
    "chains-camo-baby-zip-tee-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "CHAINS CAMO BABY ZIP TEE BEIGE",
     "prezzo": 65.0,
     "saldo": false,
@@ -17629,7 +17629,7 @@
     "tipo": "Knitwear"
    },
    "knotting-hill-longsleeve-white": {
-    "disp": false,
+    "disp": true,
     "nome": "KNOTTING HILL LONGSLEEVE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -38441,7 +38441,7 @@
     "tipo": "Man Jewelry Necklace"
    },
    "peach-blue-underwear": {
-    "disp": false,
+    "disp": true,
     "nome": "Peach Blue Underwear",
     "prezzo": 29.0,
     "saldo": false,
@@ -39176,7 +39176,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 13:51:30"
+ "ultimo_controllo": "2026-12-17 14:01:58"
 }
