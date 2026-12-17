@@ -79,7 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -16428,6 +16428,20 @@
     "prezzo": 49.0,
     "saldo": false,
     "tipo": "Camisetas manga corta"
+   },
+   "gift-card-12": {
+    "disp": true,
+    "nome": "GIFT CARD",
+    "prezzo": 60.0,
+    "saldo": false,
+    "tipo": ""
+   },
+   "gift-card-13": {
+    "disp": true,
+    "nome": "GIFT CARD",
+    "prezzo": 70.0,
+    "saldo": false,
+    "tipo": ""
    },
    "gift-card-4": {
     "disp": true,
@@ -37921,7 +37935,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42503,10 +42517,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 116,
+  "https://coldcultureworldwide.com": 4,
   "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 17:32:36"
+ "ultimo_controllo": "2026-12-17 17:42:08"
 }
