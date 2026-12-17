@@ -12399,7 +12399,7 @@
     "tipo": "Beanie"
    },
    "brambles-beanie-dark-gold": {
-    "disp": true,
+    "disp": false,
     "nome": "BRAMBLES BEANIE DARK GOLD",
     "prezzo": 35.0,
     "saldo": false,
@@ -13043,14 +13043,14 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BLUE",
     "prezzo": 145.0,
     "saldo": false,
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -15696,7 +15696,7 @@
     "tipo": "Crewneck"
    },
    "everyday-puffer-black": {
-    "disp": true,
+    "disp": false,
     "nome": "EVERYDAY PUFFER BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -39003,7 +39003,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39080,7 +39080,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40074,7 +40074,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42393,5 +42393,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 07:31:41"
+ "ultimo_controllo": "2026-12-17 07:41:27"
 }
