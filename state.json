@@ -12903,7 +12903,7 @@
     "tipo": "Cinturones"
    },
    "cheers-hoodie-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "CHEERS HOODIE NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15843,7 +15843,7 @@
     "tipo": "Hoodies"
    },
    "faded-age-buzo-purple": {
-    "disp": false,
+    "disp": true,
     "nome": "FADED AGE BUZO PURPLE",
     "prezzo": 89.0,
     "saldo": false,
@@ -22591,7 +22591,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -39882,7 +39882,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42481,5 +42481,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 12:01:57"
+ "ultimo_controllo": "2026-12-17 12:11:27"
 }
