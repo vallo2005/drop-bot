@@ -11938,7 +11938,7 @@
     "tipo": "Bolsos"
    },
    "bandal-bag-off-white": {
-    "disp": false,
+    "disp": true,
     "nome": "BANDAL BAG OFF-WHITE",
     "prezzo": 99.0,
     "saldo": false,
@@ -17230,7 +17230,7 @@
     "tipo": "Hoodies"
    },
    "hyperchrome-hoodie-pearl-grey-1": {
-    "disp": false,
+    "disp": true,
     "nome": "HYPERCHROME HOODIE PEARL GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -39176,7 +39176,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39750,7 +39750,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 14:21:32"
+ "ultimo_controllo": "2026-12-17 14:31:48"
 }
