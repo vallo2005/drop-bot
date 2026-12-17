@@ -39072,7 +39072,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39786,7 +39786,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42385,5 +42385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 06:41:29"
+ "ultimo_controllo": "2026-12-17 06:51:31"
 }
