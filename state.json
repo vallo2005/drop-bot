@@ -6891,6 +6891,10 @@
     "p": 85.0,
     "s": 0
    },
+   "212075503": {
+    "p": 39.95,
+    "s": 0
+   },
    "212075504": {
     "p": 39.95,
     "s": 0
@@ -13280,7 +13284,7 @@
     "tipo": "Camisetas manga larga"
    },
    "cold-hearts-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD HEARTS TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -13588,7 +13592,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -18817,7 +18821,7 @@
     "tipo": "Zip Hoodies"
    },
    "no-risk-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "NO RISK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -22569,7 +22573,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -39734,7 +39738,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42473,5 +42477,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 10:01:54"
+ "ultimo_controllo": "2026-12-17 10:11:33"
 }
