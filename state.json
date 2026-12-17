@@ -8562,7 +8562,7 @@
     "tipo": ""
    },
    "forest-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Hoodie",
     "prezzo": 94.0,
     "saldo": false,
@@ -8590,7 +8590,7 @@
     "tipo": "Sweatshorts"
    },
    "forest-grenn-zip-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Zip Hoodie",
     "prezzo": 99.0,
     "saldo": false,
@@ -19334,7 +19334,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -33685,7 +33685,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36184,7 +36184,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -38403,7 +38403,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 20:21:14"
+ "ultimo_controllo": "2026-12-17 20:31:38"
 }
