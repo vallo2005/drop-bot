@@ -6149,7 +6149,7 @@
     "s": 0
    },
    "211901733": {
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "211902798": {
@@ -37732,7 +37732,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39083,7 +39083,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39160,7 +39160,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42473,5 +42473,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 09:41:31"
+ "ultimo_controllo": "2026-12-17 09:51:26"
 }
