@@ -13078,7 +13078,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -22696,7 +22696,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -34870,7 +34870,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39168,7 +39168,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42481,5 +42481,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 11:02:03"
+ "ultimo_controllo": "2026-12-17 11:11:25"
 }
