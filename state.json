@@ -24017,7 +24017,7 @@
     "tipo": "Socks"
    },
    "world-stars-socks-white": {
-    "disp": false,
+    "disp": true,
     "nome": "WORLD STARS SOCKS WHITE",
     "prezzo": 9.0,
     "saldo": false,
@@ -42377,5 +42377,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 01:41:22"
+ "ultimo_controllo": "2026-12-17 01:51:27"
 }
