@@ -22696,7 +22696,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -39882,7 +39882,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40113,7 +40113,7 @@
     "tipo": "Man Belt (piel)"
    },
    "script-brown-wallet": {
-    "disp": true,
+    "disp": false,
     "nome": "Script Brown Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -42481,5 +42481,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 11:11:25"
+ "ultimo_controllo": "2026-12-17 11:21:28"
 }
