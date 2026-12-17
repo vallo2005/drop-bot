@@ -3424,6 +3424,10 @@
     "p": 49.99,
     "s": 21
    },
+   "211133299": {
+    "p": 74.99,
+    "s": 0
+   },
    "211133395": {
     "p": 49.99,
     "s": 21
@@ -14100,7 +14104,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -18916,7 +18920,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "nocturne-zip-hoodie-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -19595,7 +19599,7 @@
     "tipo": "Knitwear"
    },
    "poison-knit-cream-and-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "POISON KNIT CREAM AND BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -21254,7 +21258,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -27782,7 +27786,7 @@
     "tipo": "Hoodie"
    },
    "jones-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Jones Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -30072,7 +30076,7 @@
     "tipo": ""
    },
    "sweet-knit-jogger-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Sweet Knit Jogger Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -36144,7 +36148,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -41863,7 +41867,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "treck-beige-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Treck Beige Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -42481,5 +42485,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 12:41:28"
+ "ultimo_controllo": "2026-12-17 12:51:27"
 }
