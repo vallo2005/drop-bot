@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -2965,6 +2964,10 @@
     "s": 0
    },
    "211009105": {
+    "p": 162.0,
+    "s": 0
+   },
+   "211009125": {
     "p": 162.0,
     "s": 0
    },
@@ -22550,7 +22553,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -23460,7 +23463,7 @@
     "tipo": "Pantalones woman"
    },
    "vera-loose-pants-mid-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "VERA LOOSE PANTS MID BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -24830,6 +24833,18 @@
     "prezzo": 65.0,
     "saldo": false
    },
+   "metro-shadow-long-sleeve": {
+    "disp": true,
+    "nome": "Metro Shadow Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "metro-white-long-sleeve": {
+    "disp": true,
+    "nome": "Metro White Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "miin-burgundy-top": {
     "disp": true,
     "nome": "Miin Burgundy Top",
@@ -25343,6 +25358,12 @@
    "uniform-off-sand-long-sleeve": {
     "disp": true,
     "nome": "Uniform Off Sand Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
+   "uniform-pearl-long-sleeve": {
+    "disp": true,
+    "nome": "Uniform Pearl Long Sleeve",
     "prezzo": 65.0,
     "saldo": false
    },
@@ -31559,7 +31580,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33799,7 +33820,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": true,
+    "disp": false,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -34177,7 +34198,7 @@
     "tipo": "Man Cap"
    },
    "fog-black-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fog Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -34296,7 +34317,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "garden-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Garden Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -39105,7 +39126,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40736,7 +40757,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42414,9 +42435,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 116,
-  "https://emestudios.com/it/it": 2,
+  "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 08:21:52"
+ "ultimo_controllo": "2026-12-17 08:31:46"
 }
