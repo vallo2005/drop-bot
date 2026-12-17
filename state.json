@@ -14500,7 +14500,7 @@
     "tipo": "Shorts"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -17097,7 +17097,7 @@
     "tipo": "Hoodies"
    },
    "hoodie-tribe-white": {
-    "disp": false,
+    "disp": true,
     "nome": "TRIBE HOODIE WHITE",
     "prezzo": 89.0,
     "saldo": false,
@@ -18686,7 +18686,7 @@
     "tipo": "Beanie"
    },
    "newsboy-visor-beanie-grey-and-white-tartan": {
-    "disp": false,
+    "disp": true,
     "nome": "NEWSBOY VISOR BEANIE GREY AND WHITE TARTAN",
     "prezzo": 35.0,
     "saldo": false,
@@ -18917,7 +18917,7 @@
     "tipo": "Camisetas manga larga"
    },
    "nocturne-zip-hoodie-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOCTURNE ZIP HOODIE DARK GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -19540,7 +19540,7 @@
     "tipo": "Hoodies"
    },
    "playing-horse-hoodie-nautical-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "PLAYING HORSE HOODIE NAUTICAL BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -28042,7 +28042,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -31637,7 +31637,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33429,7 +33429,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "decoy-navy-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Decoy Navy Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -39897,7 +39897,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -42496,5 +42496,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 15:21:29"
+ "ultimo_controllo": "2026-12-17 15:31:43"
 }
