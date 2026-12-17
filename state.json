@@ -11867,7 +11867,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -13043,7 +13043,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUD ARMOR PUFFER BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -40102,7 +40102,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40186,7 +40186,7 @@
     "tipo": "Man Pants Denim"
    },
    "shell-burgundy-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Shell Burgundy Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -41887,7 +41887,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "tube-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Tube Black Pants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42393,5 +42393,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 07:41:27"
+ "ultimo_controllo": "2026-12-17 07:51:27"
 }
