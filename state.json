@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -12875,7 +12876,7 @@
     "tipo": "Cinturones"
    },
    "cheers-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "CHEERS HOODIE NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20225,7 +20226,7 @@
     "tipo": "Outwear"
    },
    "riot-mesh-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RIOT MESH LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -20715,7 +20716,7 @@
     "tipo": "Jewelry"
    },
    "script-bag-black": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BAG BLACK",
     "prezzo": 99.0,
     "saldo": false,
@@ -21261,7 +21262,7 @@
     "tipo": "Keychain"
    },
    "smoking-angel-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SMOKING ANGEL GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -24697,6 +24698,12 @@
     "prezzo": 69.0,
     "saldo": true
    },
+   "kai-lollipop-zipper-knit": {
+    "disp": true,
+    "nome": "Kai Lollipop Zipper Knit",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "kai-navy-zipper-knit": {
     "disp": true,
     "nome": "Kai Navy Zipper Knit",
@@ -24736,6 +24743,12 @@
    "ledger-raw-denim-pants": {
     "disp": true,
     "nome": "Ledger Raw Denim Pants",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "liz-striped-cropped-sweater": {
+    "disp": true,
+    "nome": "Liz Striped Cropped",
     "prezzo": 99.0,
     "saldo": false
    },
@@ -27930,7 +27943,7 @@
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -33912,7 +33925,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39806,7 +39819,7 @@
     "tipo": "Man Jacket Premium"
    },
    "scff-black-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Black Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40723,7 +40736,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42405,5 +42418,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 08:11:27"
+ "ultimo_controllo": "2026-12-17 08:21:52"
 }
