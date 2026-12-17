@@ -861,8 +861,8 @@
     "s": 0
    },
    "208948736": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948768": {
     "p": 47.95,
@@ -14588,7 +14588,7 @@
     "tipo": "Outwear"
    },
    "deep-grid-jacket-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DEEP GRID JACKET LIGHT GREY",
     "prezzo": 109.0,
     "saldo": false,
@@ -20783,7 +20783,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -20797,7 +20797,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -22813,7 +22813,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -32537,7 +32537,7 @@
     "tipo": "Man Beanie"
    },
    "casona-pink-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Pink Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -40454,7 +40454,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42507,5 +42507,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 16:53:08"
+ "ultimo_controllo": "2026-12-17 17:01:59"
 }
