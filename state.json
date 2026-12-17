@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14584,7 +14585,7 @@
     "tipo": "Outwear"
    },
    "deep-grid-jacket-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DEEP GRID JACKET LIGHT GREY",
     "prezzo": 109.0,
     "saldo": false,
@@ -14822,7 +14823,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16236,7 +16237,7 @@
     "tipo": "Hoodies"
    },
    "flying-home-tee-dress-blues": {
-    "disp": false,
+    "disp": true,
     "nome": "FLYING HOME TEE INDIA INK",
     "prezzo": 49.0,
     "saldo": false,
@@ -16271,7 +16272,7 @@
     "tipo": "Hoodies"
    },
    "fourth-of-july-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "FOURTH OF JULY HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -20786,7 +20787,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -22585,7 +22586,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLUE",
     "prezzo": 145.0,
     "saldo": false,
@@ -23103,7 +23104,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -23530,7 +23531,7 @@
     "tipo": "Hoodies"
    },
    "vertical-hoodie-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "VERTICAL HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -25629,7 +25630,7 @@
    "alcaraz-jacket": {
     "disp": true,
     "nome": "Alcaraz Jacket",
-    "prezzo": 219.0,
+    "prezzo": 199.0,
     "saldo": false,
     "tipo": "Outerwear"
    },
@@ -30320,7 +30321,7 @@
    "tommy-flanel-wool-jacket": {
     "disp": true,
     "nome": "Tommy Flanel Wool Jacket",
-    "prezzo": 219.0,
+    "prezzo": 199.0,
     "saldo": false,
     "tipo": "Outerwear"
    },
@@ -38441,7 +38442,7 @@
     "tipo": "Man Jewelry Necklace"
    },
    "peach-blue-underwear": {
-    "disp": false,
+    "disp": true,
     "nome": "Peach Blue Underwear",
     "prezzo": 29.0,
     "saldo": false,
@@ -39099,7 +39100,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42490,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 15:01:59"
+ "ultimo_controllo": "2026-12-17 15:12:19"
 }
