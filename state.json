@@ -19135,7 +19135,7 @@
     "tipo": "Hoodies"
    },
    "oops-tee-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "OOPS! TEE BLUE",
     "prezzo": 49.0,
     "saldo": false,
@@ -34858,7 +34858,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36300,7 +36300,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -39156,7 +39156,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42469,5 +42469,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 09:01:53"
+ "ultimo_controllo": "2026-12-17 09:11:25"
 }
