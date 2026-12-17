@@ -15513,7 +15513,7 @@
     "tipo": "Hoodies"
    },
    "dynamic-tee-black-and-orange": {
-    "disp": true,
+    "disp": false,
     "nome": "DYNAMIC TEE BLACK AND ORANGE",
     "prezzo": 49.0,
     "saldo": false,
@@ -24081,7 +24081,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -36136,7 +36136,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -37732,7 +37732,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40777,7 +40777,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -42473,5 +42473,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 09:21:30"
+ "ultimo_controllo": "2026-12-17 09:31:46"
 }
