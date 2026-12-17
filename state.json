@@ -14948,7 +14948,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -16327,7 +16327,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -17881,7 +17881,7 @@
     "tipo": "Camisetas manga corta woman"
    },
    "lisa-baby-tee-dark-green": {
-    "disp": false,
+    "disp": true,
     "nome": "LISA BABY TEE DARK GREEN",
     "prezzo": 45.0,
     "saldo": false,
@@ -32421,7 +32421,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "carrera-brown-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Carrera Brown Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -38441,7 +38441,7 @@
     "tipo": "Man Jewelry Necklace"
    },
    "peach-blue-underwear": {
-    "disp": true,
+    "disp": false,
     "nome": "Peach Blue Underwear",
     "prezzo": 29.0,
     "saldo": false,
@@ -39176,7 +39176,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39750,7 +39750,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 14:01:58"
+ "ultimo_controllo": "2026-12-17 14:05:01"
 }
