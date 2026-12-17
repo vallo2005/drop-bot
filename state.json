@@ -22558,7 +22558,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -41753,7 +41753,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "tobacco-duffle-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Tobacco Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -42469,5 +42469,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 08:51:27"
+ "ultimo_controllo": "2026-12-17 08:59:12"
 }
