@@ -16327,7 +16327,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -17888,7 +17888,7 @@
     "tipo": "Camisetas manga corta woman"
    },
    "lisa-zip-hoodie-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "LISA ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -18539,7 +18539,7 @@
     "tipo": "Hoodies"
    },
    "necessary-hoodie-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "NECESSARY HOODIE NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -21199,7 +21199,7 @@
     "tipo": "Hoodies"
    },
    "silicone-detail-knit-dark-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "SILICONE DETAIL KNIT DARK BROWN",
     "prezzo": 89.0,
     "saldo": false,
@@ -32421,7 +32421,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "carrera-brown-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Carrera Brown Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -39176,7 +39176,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 14:11:32"
+ "ultimo_controllo": "2026-12-17 14:21:32"
 }
