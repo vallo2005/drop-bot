@@ -6153,7 +6153,7 @@
     "s": 0
    },
    "211901479": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "211901481": {
@@ -21798,7 +21798,7 @@
     "tipo": "Socks"
    },
    "starry-socks-ultra-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARRY SOCKS ULTRA LIGHT GREY",
     "prezzo": 9.0,
     "saldo": false,
@@ -30864,7 +30864,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -39229,7 +39229,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 18:11:13"
+ "ultimo_controllo": "2026-12-17 18:21:14"
 }
