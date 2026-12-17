@@ -14785,7 +14785,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-camo-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE CAMO GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -34326,7 +34326,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38995,7 +38995,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40066,7 +40066,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40094,7 +40094,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42385,5 +42385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 06:02:01"
+ "ultimo_controllo": "2026-12-17 06:11:26"
 }
