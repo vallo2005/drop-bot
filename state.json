@@ -7323,6 +7323,10 @@
     "p": 45.99,
     "s": 0
    },
+   "212311366": {
+    "p": 39.99,
+    "s": 0
+   },
    "212311381": {
     "p": 39.99,
     "s": 0
@@ -17847,7 +17851,7 @@
     "tipo": "Hoodies"
    },
    "lip-combo-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "LIP COMBO TEE WHITE",
     "prezzo": 49.0,
     "saldo": false,
@@ -31610,7 +31614,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-ecru-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Ecru Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33633,7 +33637,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37728,7 +37732,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39156,7 +39160,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40150,7 +40154,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41753,7 +41757,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "tobacco-duffle-bag": {
-    "disp": true,
+    "disp": false,
     "nome": "Tobacco Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -42469,5 +42473,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 09:11:25"
+ "ultimo_controllo": "2026-12-17 09:21:30"
 }
