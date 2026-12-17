@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -4297,6 +4296,10 @@
     "p": 139.99,
     "s": 26
    },
+   "211418020": {
+    "p": 217.99,
+    "s": 0
+   },
    "211418054": {
     "p": 119.99,
     "s": 25
@@ -6110,7 +6113,7 @@
     "s": 0
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -21799,7 +21802,7 @@
     "tipo": "Socks"
    },
    "starry-socks-ultra-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARRY SOCKS ULTRA LIGHT GREY",
     "prezzo": 9.0,
     "saldo": false,
@@ -42522,5 +42525,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 21:32:32"
+ "ultimo_controllo": "2026-12-17 21:41:22"
 }
