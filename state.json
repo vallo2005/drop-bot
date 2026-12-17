@@ -21696,7 +21696,7 @@
     "tipo": "Hoodies"
    },
    "starlight-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -22578,7 +22578,7 @@
     "tipo": "Zip Hoodies"
    },
    "take-off-fleece-black-1": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE OFF FLEECE BLACK",
     "prezzo": 145.0,
     "saldo": false,
@@ -22704,7 +22704,7 @@
     "tipo": "Hoodies"
    },
    "tartan-hoodie-white-mix-of-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN HOODIE WHITE & MIX OF BLUES",
     "prezzo": 89.0,
     "saldo": false,
@@ -33576,7 +33576,7 @@
     "tipo": "Man Puffer Premium"
    },
    "donatello-light-grey-puffer": {
-    "disp": true,
+    "disp": false,
     "nome": "Donatello Light Grey Puffer",
     "prezzo": 169.0,
     "saldo": false,
@@ -37118,7 +37118,7 @@
     "tipo": "Man Jacket Basic"
    },
    "nautica-navy-pinstripe-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Nautica Navy Pinstripe Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 14:41:31"
+ "ultimo_controllo": "2026-12-17 14:51:29"
 }
