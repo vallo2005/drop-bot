@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -24470,6 +24469,12 @@
     "prezzo": 169.0,
     "saldo": false
    },
+   "dist-boat-navy-tee": {
+    "disp": true,
+    "nome": "Dist Boat Navy Tee",
+    "prezzo": 49.0,
+    "saldo": false
+   },
    "dreamer-pearl-long-sleeve-pijama": {
     "disp": true,
     "nome": "Dreamer Pearl Long Sleeve Pijama",
@@ -24957,7 +24962,7 @@
     "saldo": false
    },
    "pompeya-raw-denim-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Pompeya Raw Denim Pants",
     "prezzo": 99.0,
     "saldo": false
@@ -25074,6 +25079,12 @@
     "disp": true,
     "nome": "Selvedge Navy Knit Sweater",
     "prezzo": 99.0,
+    "saldo": false
+   },
+   "serena-lise-dress": {
+    "disp": true,
+    "nome": "Serena Lise Dress",
+    "prezzo": 75.0,
     "saldo": false
    },
    "shadow-knit-balaclava": {
@@ -42390,9 +42401,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 116,
-  "https://emestudios.com/it/it": 3,
+  "https://emestudios.com/it/it": 2,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 08:07:58"
+ "ultimo_controllo": "2026-12-17 08:11:27"
 }
