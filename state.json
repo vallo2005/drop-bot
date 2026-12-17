@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -13349,7 +13350,7 @@
     "tipo": "Zip Hoodies"
    },
    "cold-university-knit-dark-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD UNIVERSITY KNIT DARK BLUE",
     "prezzo": 89.0,
     "saldo": false,
@@ -14063,7 +14064,7 @@
     "tipo": "Knitwear"
    },
    "crunchy-waffle-knit-navy-and-yellow": {
-    "disp": true,
+    "disp": false,
     "nome": "CRUNCHY WAFFLE KNIT NAVY AND YELLOW",
     "prezzo": 89.0,
     "saldo": false,
@@ -15456,7 +15457,7 @@
     "tipo": "Zip Hoodies"
    },
    "driven-zip-hoodie-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "DRIVEN ZIP HOODIE BLUE",
     "prezzo": 95.0,
     "saldo": false,
@@ -26815,7 +26816,7 @@
     "saldo": true
    },
    "crosby-long-sleeve-tee-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Crosby Long-Sleeve Tee Brown",
     "prezzo": 69.0,
     "saldo": false,
@@ -28018,14 +28019,14 @@
     "saldo": true
    },
    "lafayette-knit-sweater-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "Lafayette Knit Sweater Blue",
     "prezzo": 139.0,
     "saldo": false,
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -29570,14 +29571,14 @@
     "saldo": true
    },
    "riverdale-long-sleeve-tee-ivory": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Ivory",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "riverdale-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Navy",
     "prezzo": 79.0,
     "saldo": false,
@@ -29909,7 +29910,7 @@
     "tipo": "Knitwear"
    },
    "soho-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Soho Tee Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -30590,7 +30591,7 @@
     "tipo": "Knitwear"
    },
    "westside-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Westside Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -34959,7 +34960,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "iconic-dark-grey-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Dark Grey T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -35659,7 +35660,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "lay-green-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Lay Green T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -37129,7 +37130,7 @@
     "tipo": "Man Jacket Basic"
    },
    "nautica-navy-pinstripe-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Nautica Navy Pinstripe Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -37759,7 +37760,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42500,5 +42501,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 16:41:26"
+ "ultimo_controllo": "2026-12-17 16:52:16"
 }
