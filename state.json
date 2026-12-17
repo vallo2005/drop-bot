@@ -22591,7 +22591,7 @@
     "tipo": "Outwear"
    },
    "take-off-fleece-italy": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE OFF FLEECE ITALY",
     "prezzo": 145.0,
     "saldo": false,
@@ -33666,7 +33666,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35773,7 +35773,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -37740,7 +37740,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39091,7 +39091,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39168,7 +39168,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40428,7 +40428,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42481,5 +42481,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 10:52:09"
+ "ultimo_controllo": "2026-12-17 11:02:03"
 }
