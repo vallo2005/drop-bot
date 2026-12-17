@@ -292,7 +292,7 @@
     "s": 0
    },
    "207524369": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "207524510": {
@@ -12712,7 +12712,7 @@
     "tipo": "Knitwear"
    },
    "call-ur-mom-zip-knit-blue": {
-    "disp": true,
+    "disp": false,
     "nome": "CALL UR MOM ZIP KNIT BLUE",
     "prezzo": 95.0,
     "saldo": false,
@@ -14112,7 +14112,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 17:51:14"
+ "ultimo_controllo": "2026-12-17 18:01:42"
 }
