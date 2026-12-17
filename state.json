@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -14585,7 +14584,7 @@
     "tipo": "Outwear"
    },
    "deep-grid-jacket-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DEEP GRID JACKET LIGHT GREY",
     "prezzo": 109.0,
     "saldo": false,
@@ -14823,7 +14822,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -16237,7 +16236,7 @@
     "tipo": "Hoodies"
    },
    "flying-home-tee-dress-blues": {
-    "disp": true,
+    "disp": false,
     "nome": "FLYING HOME TEE INDIA INK",
     "prezzo": 49.0,
     "saldo": false,
@@ -23104,7 +23103,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -23531,7 +23530,7 @@
     "tipo": "Hoodies"
    },
    "vertical-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "VERTICAL HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -26432,6 +26431,13 @@
     "nome": "Cereza Top Yellow",
     "prezzo": 19.0,
     "saldo": true
+   },
+   "cerise-jacket": {
+    "disp": true,
+    "nome": "Chelsea Jacket",
+    "prezzo": 189.0,
+    "saldo": false,
+    "tipo": "Outerwear"
    },
    "cerise-pants": {
     "disp": true,
@@ -32422,7 +32428,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "carrera-brown-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Carrera Brown Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -42490,5 +42496,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 15:12:19"
+ "ultimo_controllo": "2026-12-17 15:21:29"
 }
