@@ -9024,14 +9024,14 @@
     "tipo": ""
    },
    "metal-logo-pin-midnight": {
-    "disp": true,
+    "disp": false,
     "nome": "Metal Logo Pin",
     "prezzo": 5.0,
     "saldo": false,
     "tipo": ""
    },
    "metal-logo-pin-rust-bronze": {
-    "disp": true,
+    "disp": false,
     "nome": "Metal Logo Pin",
     "prezzo": 5.0,
     "saldo": false,
@@ -9979,7 +9979,7 @@
     "tipo": ""
    },
    "tartan-shopper-yellow": {
-    "disp": true,
+    "disp": false,
     "nome": "Tartan Shopper",
     "prezzo": 3.0,
     "saldo": false,
@@ -10182,7 +10182,7 @@
     "tipo": ""
    },
    "true-black-universal-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Universal Belt",
     "prezzo": 77.0,
     "saldo": false,
@@ -22827,7 +22827,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -23128,7 +23128,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -39131,7 +39131,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39782,7 +39782,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42521,5 +42521,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 20:41:24"
+ "ultimo_controllo": "2026-12-17 20:49:06"
 }
