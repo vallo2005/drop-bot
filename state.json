@@ -11840,7 +11840,7 @@
     "tipo": "Camisetas manga larga woman"
    },
    "badges-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BADGES HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -14822,7 +14822,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": true,
+    "disp": false,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -14948,7 +14948,7 @@
     "tipo": "Pantalones woman"
    },
    "distress-curved-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -20772,7 +20772,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BLUE",
     "prezzo": 35.0,
     "saldo": false,
@@ -20786,7 +20786,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -21724,7 +21724,7 @@
     "tipo": "Camisetas manga corta"
    },
    "starry-socks-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARRY SOCKS BLACK",
     "prezzo": 9.0,
     "saldo": false,
@@ -33653,7 +33653,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39099,7 +39099,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42489,5 +42489,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 14:51:29"
+ "ultimo_controllo": "2026-12-17 14:56:43"
 }
