@@ -13050,7 +13050,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -14786,7 +14786,7 @@
     "tipo": "Hoodies"
    },
    "distress-curved-hoodie-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "DISTRESS CURVED HOODIE BURGUNDY",
     "prezzo": 89.0,
     "saldo": false,
@@ -15696,7 +15696,7 @@
     "tipo": "Crewneck"
    },
    "everyday-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "EVERYDAY PUFFER BLACK",
     "prezzo": 155.0,
     "saldo": false,
@@ -39003,7 +39003,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41775,7 +41775,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "treck-beige-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Treck Beige Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -42393,5 +42393,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 07:21:26"
+ "ultimo_controllo": "2026-12-17 07:31:41"
 }
