@@ -13592,7 +13592,7 @@
     "tipo": "Crewneck"
    },
    "cosmos-arc-crewneck-smokey-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "COSMOS ARC CREWNECK SMOKEY GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -42477,5 +42477,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 10:11:33"
+ "ultimo_controllo": "2026-12-17 10:21:24"
 }
