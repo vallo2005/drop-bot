@@ -6137,7 +6137,7 @@
     "s": 30
    },
    "211901331": {
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "211901479": {
@@ -7333,6 +7333,10 @@
    },
    "212311381": {
     "p": 39.99,
+    "s": 0
+   },
+   "212311406": {
+    "p": 45.99,
     "s": 0
    },
    "212311445": {
@@ -13074,7 +13078,7 @@
     "tipo": "Outwear"
    },
    "cloud-armour-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "CLOUD ARMOR PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -14348,7 +14352,7 @@
     "tipo": "Camisetas manga corta"
    },
    "curved-tee-green-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "CURVED TEE GREEN & YELLOW",
     "prezzo": 49.0,
     "saldo": false,
@@ -21488,7 +21492,7 @@
     "tipo": "Crewneck"
    },
    "speed-spoke-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SPEED SPOKE TEE BLACK & HEATHER GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -39087,7 +39091,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40186,7 +40190,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41019,7 +41023,7 @@
     "tipo": "Man Sweatshirt Standard"
    },
    "sport-tech-green-tank-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Green Tank Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -42477,5 +42481,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 10:41:25"
+ "ultimo_controllo": "2026-12-17 10:51:26"
 }
