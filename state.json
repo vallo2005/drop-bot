@@ -11907,7 +11907,7 @@
     "tipo": "Sweatpants woman"
    },
    "bambi-cap-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "BAMBI CAP BROWN",
     "prezzo": 45.0,
     "saldo": false,
@@ -14644,7 +14644,7 @@
     "tipo": "Camisetas manga corta"
    },
    "defense-tee-red": {
-    "disp": true,
+    "disp": false,
     "nome": "DEFENSE TEE RED",
     "prezzo": 49.0,
     "saldo": false,
@@ -21273,7 +21273,7 @@
     "tipo": "Knitwear woman"
    },
    "slope-puffer-burgundy": {
-    "disp": false,
+    "disp": true,
     "nome": "SLOPE PUFFER BURGUNDY",
     "prezzo": 145.0,
     "saldo": false,
@@ -21560,7 +21560,7 @@
     "tipo": "Camisetas manga corta"
    },
    "speed-zip-hoodie-washed-dust-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SPEED ZIP HOODIE +WASHED DUST GREY",
     "prezzo": 55.0,
     "saldo": true,
@@ -24108,7 +24108,7 @@
     "tipo": "Jewelry"
    },
    "worldwide-stars-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WORLDWIDE STARS TEE BLACK",
     "prezzo": 49.0,
     "saldo": false,
@@ -42507,5 +42507,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-17 17:11:25"
+ "ultimo_controllo": "2026-12-17 17:21:26"
 }
