@@ -29974,14 +29974,14 @@
     "tipo": "T-Shirt"
    },
    "sophisticated-pleasure-long-sleeve-tee-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Sophisticated Pleasure Long-Sleeve Tee Brown",
     "prezzo": 54.0,
     "saldo": false,
     "tipo": "T-Shirt"
    },
    "sophisticated-pleasure-long-sleeve-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Sophisticated Pleasure Long-Sleeve Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -42537,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 06:51:17"
+ "ultimo_controllo": "2026-12-18 07:01:46"
 }
