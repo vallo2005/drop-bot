@@ -32705,7 +32705,7 @@
     "tipo": "Woman Top Standard"
    },
    "check-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -33587,7 +33587,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -35652,7 +35652,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "latte-zipper-light-blue-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Latte Zipper Light Blue Knit",
     "prezzo": 109.0,
     "saldo": false,
@@ -38774,7 +38774,7 @@
     "tipo": "Man Trunks"
    },
    "pinstripe-blue-work-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Pinstripe Dark Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -39285,7 +39285,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39369,7 +39369,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -39705,7 +39705,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -39838,7 +39838,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40286,7 +40286,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42428,7 +42428,7 @@
     "tipo": "Man Beanie"
    },
    "withlove-leopard-mesh-shorts": {
-    "disp": true,
+    "disp": false,
     "nome": "Withlove Leopard Mesh Shorts",
     "prezzo": 69.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 19:31:36"
+ "ultimo_controllo": "2026-12-18 19:41:19"
 }
