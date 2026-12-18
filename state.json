@@ -26192,7 +26192,7 @@
     "tipo": ""
    },
    "block-zip-up-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Block Zip-Up Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -36023,7 +36023,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lof-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lof Pink Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -36275,7 +36275,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39369,7 +39369,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -39705,7 +39705,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -42428,7 +42428,7 @@
     "tipo": "Man Beanie"
    },
    "withlove-leopard-mesh-shorts": {
-    "disp": false,
+    "disp": true,
     "nome": "Withlove Leopard Mesh Shorts",
     "prezzo": 69.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 19:21:20"
+ "ultimo_controllo": "2026-12-18 19:31:36"
 }
