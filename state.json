@@ -532,6 +532,10 @@
     "p": 24.99,
     "s": 46
    },
+   "208254589": {
+    "p": 12.99,
+    "s": 63
+   },
    "208269544": {
     "p": 37.99,
     "s": 64
@@ -22843,7 +22847,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -38181,7 +38185,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oporto-green-bandana-u": {
-    "disp": true,
+    "disp": false,
     "nome": "Oporto green bandana",
     "prezzo": 35.0,
     "saldo": false,
@@ -42537,5 +42541,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 08:31:35"
+ "ultimo_controllo": "2026-12-18 08:41:19"
 }
