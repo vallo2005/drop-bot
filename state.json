@@ -1222,7 +1222,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -10268,7 +10268,7 @@
     "tipo": ""
    },
    "tuff-vest-vulcan-black": {
-    "disp": true,
+    "disp": false,
     "nome": "Tuff Vest",
     "prezzo": 119.0,
     "saldo": false,
@@ -14156,7 +14156,7 @@
     "tipo": "Sweatpants woman"
    },
    "curve-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVE ZIP HOODIE BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -37836,7 +37836,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39131,7 +39131,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -39187,7 +39187,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 17:41:20"
+ "ultimo_controllo": "2026-12-18 17:51:20"
 }
