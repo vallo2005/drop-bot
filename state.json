@@ -4256,6 +4256,10 @@
     "p": 52.99,
     "s": 0
    },
+   "211387692": {
+    "p": 19.99,
+    "s": 0
+   },
    "211387737": {
     "p": 19.99,
     "s": 0
@@ -32590,7 +32594,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -37840,7 +37844,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39373,7 +39377,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "rawest-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Rawest Grey Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -42581,5 +42585,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 20:41:20"
+ "ultimo_controllo": "2026-12-18 20:51:15"
 }
