@@ -36821,7 +36821,7 @@
     "tipo": "Man Duffle Suede"
    },
    "monogram-dark-green-duffle-bag": {
-    "disp": true,
+    "disp": false,
     "nome": "Monogram Dark Green Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -39187,7 +39187,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39285,7 +39285,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40363,7 +40363,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "shanghai-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Shanghai Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -41119,7 +41119,7 @@
     "tipo": "Man Sweatshirt Standard"
    },
    "sport-tech-green-tank-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Tech Green Tank Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 17:21:17"
+ "ultimo_controllo": "2026-12-18 17:31:41"
 }
