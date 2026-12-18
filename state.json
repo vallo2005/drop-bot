@@ -1222,7 +1222,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -34077,7 +34077,7 @@
     "tipo": "Man Windbreaker"
    },
    "essex-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 18:21:18"
+ "ultimo_controllo": "2026-12-18 18:31:49"
 }
