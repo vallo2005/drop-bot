@@ -1222,7 +1222,7 @@
    },
    "209358599": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -38172,7 +38172,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42239,7 +42239,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 18:11:21"
+ "ultimo_controllo": "2026-12-18 18:21:18"
 }
