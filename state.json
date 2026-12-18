@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -28670,7 +28671,7 @@
     "tipo": "Pants"
    },
    "manhattan-sweatpants-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Manhattan Sweatpants Grey",
     "prezzo": 99.0,
     "saldo": false,
@@ -29555,7 +29556,7 @@
     "tipo": "T-Shirt"
    },
    "queens-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Queens Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -33841,7 +33842,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -34233,7 +34234,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -34506,7 +34507,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -39175,7 +39176,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40512,7 +40513,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42565,5 +42566,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 14:31:39"
+ "ultimo_controllo": "2026-12-18 14:42:01"
 }
