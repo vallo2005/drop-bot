@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -22844,7 +22843,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -26153,7 +26152,7 @@
     "tipo": ""
    },
    "block-zip-up-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Block Zip-Up Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -42538,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 06:22:45"
+ "ultimo_controllo": "2026-12-18 06:31:29"
 }
