@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -33580,7 +33580,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -36142,7 +36142,7 @@
     "tipo": "Man Pants Denim"
    },
    "loyal-leopard-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Loyal Leopard Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -42239,7 +42239,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 16:41:17"
+ "ultimo_controllo": "2026-12-18 16:51:22"
 }
