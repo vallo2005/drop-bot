@@ -31703,7 +31703,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -34363,7 +34363,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -34692,7 +34692,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35924,7 +35924,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39179,7 +39179,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41202,7 +41202,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "starnova-melange-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Starnova Grey Melange Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42569,5 +42569,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 16:01:44"
+ "ultimo_controllo": "2026-12-18 16:11:19"
 }
