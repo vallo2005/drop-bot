@@ -20024,7 +20024,7 @@
     "tipo": "Camisetas manga larga"
    },
    "raw-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RAW ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -33190,7 +33190,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "condal-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Condal Butter Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -34072,7 +34072,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -36263,7 +36263,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -36809,7 +36809,7 @@
     "tipo": "Man Duffle Suede"
    },
    "monogram-dark-green-duffle-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Monogram Dark Green Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -38209,7 +38209,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "oporto-green-bandana-u": {
-    "disp": false,
+    "disp": true,
     "nome": "Oporto green bandana",
     "prezzo": 35.0,
     "saldo": false,
@@ -39826,7 +39826,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40512,7 +40512,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42565,5 +42565,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 14:51:19"
+ "ultimo_controllo": "2026-12-18 15:01:50"
 }
