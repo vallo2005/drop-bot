@@ -34966,7 +34966,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37836,7 +37836,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39131,7 +39131,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": false,
+    "disp": true,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -39838,7 +39838,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40363,7 +40363,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "shanghai-light-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Shanghai Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -41119,7 +41119,7 @@
     "tipo": "Man Sweatshirt Standard"
    },
    "sport-tech-green-tank-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Green Tank Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 17:31:41"
+ "ultimo_controllo": "2026-12-18 17:41:20"
 }
