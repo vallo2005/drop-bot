@@ -20008,7 +20008,7 @@
     "tipo": "Camisetas manga larga"
    },
    "raw-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "RAW ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -42537,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 07:51:14"
+ "ultimo_controllo": "2026-12-18 08:01:51"
 }
