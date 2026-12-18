@@ -33958,7 +33958,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -35603,7 +35603,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "lace-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Lace Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -35869,7 +35869,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -38172,7 +38172,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -39705,7 +39705,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "rose-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Rose Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -40174,7 +40174,7 @@
     "tipo": "Man Puffer Premium"
    },
    "scff-white-sneaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic White Sneaker",
     "prezzo": 159.0,
     "saldo": false,
@@ -40363,7 +40363,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "shanghai-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Shanghai Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -40909,7 +40909,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42064,7 +42064,7 @@
     "tipo": "Man Belt"
    },
    "trunk-dark-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Trunk Dark T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -42113,7 +42113,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "two-brown-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Two Brown Top",
     "prezzo": 59.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 19:01:49"
+ "ultimo_controllo": "2026-12-18 19:11:17"
 }
