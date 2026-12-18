@@ -4973,8 +4973,8 @@
     "s": 0
    },
    "211575042": {
-    "p": 59.96,
-    "s": 20
+    "p": 74.95,
+    "s": 0
    },
    "211575108": {
     "p": 55.96,
@@ -14520,7 +14520,7 @@
     "tipo": "Shorts"
    },
    "day-to-day-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "DAY TO DAY KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -39147,7 +39147,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39245,7 +39245,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42537,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 08:01:51"
+ "ultimo_controllo": "2026-12-18 08:11:22"
 }
