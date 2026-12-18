@@ -31410,7 +31410,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "barcelona-navy-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Barcelona Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -31711,7 +31711,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33615,7 +33615,7 @@
     "tipo": "Man Work Jacket"
    },
    "denmark-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Denmark Dark Burgundy Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -35869,7 +35869,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -39838,7 +39838,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 16:51:22"
+ "ultimo_controllo": "2026-12-18 17:01:48"
 }
