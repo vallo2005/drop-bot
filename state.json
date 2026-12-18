@@ -29946,7 +29946,7 @@
     "tipo": "Knitwear"
    },
    "soho-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "Soho Tee Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -42537,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 03:21:22"
+ "ultimo_controllo": "2026-12-18 03:31:27"
 }
