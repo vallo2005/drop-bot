@@ -27549,7 +27549,7 @@
     "saldo": true
    },
    "greene-tee-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Greene Tee Grey",
     "prezzo": 54.0,
     "saldo": false,
@@ -28083,7 +28083,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -39147,7 +39147,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39224,7 +39224,7 @@
     "tipo": "Man Sneaker Raw"
    },
    "raw-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42537,5 +42537,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 06:01:44"
+ "ultimo_controllo": "2026-12-18 06:11:19"
 }
