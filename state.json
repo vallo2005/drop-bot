@@ -35640,7 +35640,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "latte-zipper-light-blue-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Latte Zipper Light Blue Knit",
     "prezzo": 109.0,
     "saldo": false,
@@ -39826,7 +39826,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40869,7 +40869,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -42565,5 +42565,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 15:01:50"
+ "ultimo_controllo": "2026-12-18 15:11:19"
 }
