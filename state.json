@@ -12744,7 +12744,7 @@
     "tipo": "Knitwear"
    },
    "call-ur-mom-zip-knit-blue": {
-    "disp": false,
+    "disp": true,
     "nome": "CALL UR MOM ZIP KNIT BLUE",
     "prezzo": 95.0,
     "saldo": false,
@@ -34233,7 +34233,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39273,7 +39273,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42565,5 +42565,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 15:11:19"
+ "ultimo_controllo": "2026-12-18 15:21:19"
 }
