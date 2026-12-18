@@ -28825,7 +28825,7 @@
    "mon-amour-cap-brown": {
     "disp": true,
     "nome": "Mon Amour Cap Brown",
-    "prezzo": 53.9,
+    "prezzo": 54.0,
     "saldo": false,
     "tipo": "Headwear"
    },
@@ -29531,7 +29531,7 @@
     "tipo": "T-Shirt"
    },
    "queens-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Queens Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -42541,5 +42541,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 11:31:34"
+ "ultimo_controllo": "2026-12-18 11:41:16"
 }
