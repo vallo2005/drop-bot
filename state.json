@@ -31711,7 +31711,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33615,7 +33615,7 @@
     "tipo": "Man Work Jacket"
    },
    "denmark-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Denmark Dark Burgundy Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -34371,7 +34371,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -34700,7 +34700,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35932,7 +35932,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38774,7 +38774,7 @@
     "tipo": "Man Trunks"
    },
    "pinstripe-blue-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Pinstripe Dark Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -39362,7 +39362,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -41000,7 +41000,7 @@
     "tipo": "Man Belt Standard"
    },
    "speck-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -41210,7 +41210,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "starnova-melange-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Starnova Grey Melange Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42577,5 +42577,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-18 17:01:48"
+ "ultimo_controllo": "2026-12-18 17:11:21"
 }
