@@ -31446,7 +31446,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "barcelona-navy-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Barcelona Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42613,5 +42613,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-19 22:31:34"
+ "ultimo_controllo": "2026-12-19 22:41:13"
 }
