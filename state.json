@@ -28134,7 +28134,7 @@
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -34550,7 +34550,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -42609,5 +42609,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-19 17:21:23"
+ "ultimo_controllo": "2026-12-19 17:31:37"
 }
