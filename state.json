@@ -1849,8 +1849,8 @@
     "s": 0
    },
    "210398774": {
-    "p": 29.99,
-    "s": 0
+    "p": 30.99,
+    "s": 24
    },
    "210398846": {
     "p": 29.99,
@@ -6911,8 +6911,8 @@
     "s": 0
    },
    "212040294": {
-    "p": 32.99,
-    "s": 28
+    "p": 45.99,
+    "s": 0
    },
    "212040426": {
     "p": 39.99,
@@ -41120,7 +41120,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "romantico-grey-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Romantico Grey Knit Zipper",
     "prezzo": 89.0,
     "saldo": false,
@@ -44090,5 +44090,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-20 23:11:14"
+ "ultimo_controllo": "2026-12-20 23:21:19"
 }
