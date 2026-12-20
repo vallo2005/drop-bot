@@ -33448,7 +33448,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": true,
+    "disp": false,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -44090,5 +44090,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-20 17:21:17"
+ "ultimo_controllo": "2026-12-20 17:30:58"
 }
