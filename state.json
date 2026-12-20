@@ -14258,7 +14258,7 @@
     "tipo": "Hoodies"
    },
    "curved-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CURVED HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -44090,5 +44090,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-20 19:41:15"
+ "ultimo_controllo": "2026-12-20 19:51:14"
 }
