@@ -24925,6 +24925,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "lolita-black-zipper-knit": {
+    "disp": true,
+    "nome": "Lolita Black Zipper Knit",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "lolita-forest-zipper-knit": {
     "disp": true,
     "nome": "Lolita Forest Zipper Knit",
@@ -44084,5 +44090,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-20 16:21:19"
+ "ultimo_controllo": "2026-12-20 16:26:59"
 }
