@@ -5363,6 +5363,10 @@
     "p": 39.99,
     "s": 0
    },
+   "211634056": {
+    "p": 108.99,
+    "s": 0
+   },
    "211634477": {
     "p": 90.0,
     "s": 0
@@ -41392,7 +41396,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44131,5 +44135,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 07:31:35"
+ "ultimo_controllo": "2026-12-21 07:41:17"
 }
