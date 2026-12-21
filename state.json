@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -16471,7 +16472,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -36478,7 +36479,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -38417,7 +38418,7 @@
     "tipo": "Man Duffle Suede"
    },
    "monogram-dark-green-duffle-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Monogram Dark Green Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -44173,5 +44174,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 11:41:19"
+ "ultimo_controllo": "2026-12-21 11:52:46"
 }
