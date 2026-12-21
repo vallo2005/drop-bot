@@ -199,7 +199,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -301,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "207524539": {
@@ -930,8 +930,8 @@
     "s": 24
    },
    "208949689": {
-    "p": 59.99,
-    "s": 0
+    "p": 39.99,
+    "s": 26
    },
    "208949691": {
     "p": 31.99,
@@ -3090,8 +3090,8 @@
     "s": 20
    },
    "211018147": {
-    "p": 39.99,
-    "s": 0
+    "p": 31.95,
+    "s": 20
    },
    "211018187": {
     "p": 49.99,
@@ -35145,7 +35145,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -35222,7 +35222,7 @@
     "tipo": "Man Puffer Premium"
    },
    "donatello-light-grey-puffer": {
-    "disp": true,
+    "disp": false,
     "nome": "Donatello Light Grey Puffer",
     "prezzo": 169.0,
     "saldo": false,
@@ -35642,7 +35642,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "essex-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42082,7 +42082,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44135,5 +44135,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 09:01:46"
+ "ultimo_controllo": "2026-12-21 09:11:20"
 }
