@@ -894,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -1950,8 +1950,9 @@
     "s": 20
    },
    "210399360": {
-    "p": 59.99,
-    "s": 0
+    "a": 30.0,
+    "p": 30.0,
+    "s": 50
    },
    "210405548": {
     "p": 19.99,
@@ -34518,7 +34519,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "cindy-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35491,7 +35492,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38067,7 +38068,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -44215,5 +44216,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 17:21:21"
+ "ultimo_controllo": "2026-12-21 17:31:43"
 }
