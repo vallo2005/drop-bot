@@ -22989,7 +22989,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -44187,5 +44187,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 14:31:45"
+ "ultimo_controllo": "2026-12-21 14:41:20"
 }
