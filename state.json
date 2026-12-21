@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -159,12 +158,12 @@
     "s": 0
    },
    "205815942": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "205816000": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "206124263": {
     "p": 59.99,
@@ -200,7 +199,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 30.99,
@@ -302,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
-    "p": 59.99,
+    "p": 64.99,
     "s": 0
    },
    "207524539": {
@@ -26600,7 +26599,7 @@
     "tipo": "Knitwear"
    },
    "caixota-half-zip-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Ridgmount Quarter-Zip Knit Sweater Navy",
     "prezzo": 149.0,
     "saldo": false,
@@ -27247,7 +27246,7 @@
     "tipo": "T-Shirt"
    },
    "crosby-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Crosby Long-Sleeve Tee Navy",
     "prezzo": 69.0,
     "saldo": false,
@@ -28632,7 +28631,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -30906,7 +30905,7 @@
     "tipo": "Puffer Jacket"
    },
    "rider-iconic-ultralight-jacket-navy-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Puffer Jacket Navy",
     "prezzo": 199.0,
     "saldo": false,
@@ -30961,7 +30960,7 @@
     "tipo": "T-Shirt"
    },
    "romantic-double-face-jk-beige-houndstooth": {
-    "disp": false,
+    "disp": true,
     "nome": "Fleetwood Double Face Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -32197,7 +32196,7 @@
     "saldo": true
    },
    "windbreaker-dakota-blue-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Windbreaker Jacket Navy",
     "prezzo": 199.0,
     "saldo": false,
@@ -32661,7 +32660,7 @@
     "tipo": "Man Hoodie Fantasy"
    },
    "animal-line-blue-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Animal Line Blue Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -33200,7 +33199,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -35160,7 +35159,7 @@
     "tipo": "Man Crewneck Premium"
    },
    "denim-blue-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Denim Blue Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -44136,5 +44135,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 09:32:12"
+ "ultimo_controllo": "2026-12-21 09:41:21"
 }
