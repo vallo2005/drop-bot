@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -200,7 +199,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 30.99,
@@ -302,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
-    "p": 59.99,
+    "p": 64.99,
     "s": 0
    },
    "207524539": {
@@ -2157,8 +2156,8 @@
     "s": 0
    },
    "210618203": {
-    "p": 23.99,
-    "s": 0
+    "p": 17.99,
+    "s": 25
    },
    "210618216": {
     "p": 26.99,
@@ -32969,7 +32968,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "barcelona-navy-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Barcelona Navy Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37162,7 +37161,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "lace-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Lace Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -40921,7 +40920,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "rawest-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Rawest Dark Navy Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -43987,7 +43986,7 @@
     "tipo": "Man Beanie"
    },
    "withlove-leopard-mesh-shorts": {
-    "disp": false,
+    "disp": true,
     "nome": "Withlove Leopard Mesh Shorts",
     "prezzo": 69.0,
     "saldo": false,
@@ -44136,5 +44135,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 08:03:16"
+ "ultimo_controllo": "2026-12-21 08:11:19"
 }
