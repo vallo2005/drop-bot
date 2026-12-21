@@ -158,12 +158,12 @@
     "s": 0
    },
    "205815942": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "205816000": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "206124263": {
     "p": 59.99,
@@ -199,7 +199,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -301,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "207524539": {
@@ -5056,16 +5056,16 @@
     "s": 0
    },
    "211575042": {
-    "p": 74.95,
-    "s": 0
+    "p": 56.21,
+    "s": 25
    },
    "211575108": {
-    "p": 69.95,
-    "s": 0
+    "p": 52.46,
+    "s": 25
    },
    "211575268": {
-    "p": 74.95,
-    "s": 0
+    "p": 56.21,
+    "s": 25
    },
    "211579589": {
     "p": 49.99,
@@ -17291,6 +17291,20 @@
     "saldo": false,
     "tipo": "Sneakers"
    },
+   "horizon-zip-hoodie-black": {
+    "disp": true,
+    "nome": "HORIZON ZIP HOODIE BLACK",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies"
+   },
+   "horizon-zip-hoodie-heather-grey": {
+    "disp": true,
+    "nome": "HORIZON ZIP HOODIE HEATHER GREY",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies"
+   },
    "horse-necklace": {
     "disp": true,
     "nome": "HORSE NECKLACE",
@@ -19838,6 +19852,13 @@
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Knitwear"
+   },
+   "posh-zip-hoodie-black": {
+    "disp": true,
+    "nome": "POSH ZIP HOODIE BLACK",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Zip Hoodies"
    },
    "posh-zip-hoodie-burgundy": {
     "disp": true,
@@ -37490,7 +37511,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41844,7 +41865,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44135,5 +44156,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 09:41:21"
+ "ultimo_controllo": "2026-12-21 09:51:17"
 }
