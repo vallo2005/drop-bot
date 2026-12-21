@@ -2677,8 +2677,8 @@
     "s": 0
    },
    "210910168": {
-    "p": 49.99,
-    "s": 0
+    "p": 36.99,
+    "s": 26
    },
    "210910195": {
     "p": 24.99,
@@ -36260,7 +36260,7 @@
     "tipo": "Man Trunks 2"
    },
    "gvs-dark-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Dark Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -44179,5 +44179,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 12:21:20"
+ "ultimo_controllo": "2026-12-21 12:31:34"
 }
