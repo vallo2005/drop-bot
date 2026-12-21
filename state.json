@@ -202,8 +202,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 47.69,
@@ -2905,8 +2905,8 @@
     "s": 0
    },
    "210976216": {
-    "p": 27.99,
-    "s": 0
+    "p": 20.99,
+    "s": 25
    },
    "210976245": {
     "p": 29.99,
@@ -5831,6 +5831,10 @@
    },
    "211806342": {
     "p": 35.99,
+    "s": 0
+   },
+   "211806442": {
+    "p": 54.0,
     "s": 0
    },
    "211809821": {
@@ -35103,7 +35107,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -36069,7 +36073,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "garden-black-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Garden Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44191,5 +44195,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 15:41:20"
+ "ultimo_controllo": "2026-12-21 15:51:18"
 }
