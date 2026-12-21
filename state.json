@@ -899,8 +899,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -34146,7 +34146,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42196,7 +42196,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44249,5 +44249,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 22:21:23"
+ "ultimo_controllo": "2026-12-21 22:31:38"
 }
