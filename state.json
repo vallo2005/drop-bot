@@ -894,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948835": {
     "p": 29.99,
@@ -33329,7 +33329,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -35359,7 +35359,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36584,7 +36584,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40644,14 +40644,14 @@
     "tipo": "Man Jacket Basic"
    },
    "posser-blue-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "Posser Blue Swimpants",
     "prezzo": 65.0,
     "saldo": false,
     "tipo": "Man Trunks 2"
    },
    "posser-brown-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "Posser Brown Swimpants",
     "prezzo": 65.0,
     "saldo": false,
@@ -42100,7 +42100,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-brown-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Brown Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -44195,5 +44195,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 16:11:25"
+ "ultimo_controllo": "2026-12-21 16:21:20"
 }
