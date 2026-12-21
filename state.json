@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -200,11 +199,11 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
-    "p": 39.99,
-    "s": 0
+    "p": 30.99,
+    "s": 24
    },
    "206530672": {
     "p": 47.69,
@@ -302,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
-    "p": 59.99,
+    "p": 64.99,
     "s": 0
    },
    "207524539": {
@@ -895,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 39.95,
-    "s": 20
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -931,8 +930,8 @@
     "s": 24
    },
    "208949689": {
-    "p": 59.99,
-    "s": 0
+    "p": 39.99,
+    "s": 26
    },
    "208949691": {
     "p": 31.99,
@@ -29645,7 +29644,7 @@
     "tipo": "Shirts & Polos"
    },
    "macro-dakota-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OG Puffer Jacket Black",
     "prezzo": 249.0,
     "saldo": false,
@@ -41549,7 +41548,7 @@
     "tipo": "Man Socks"
    },
    "scff-baby-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "SCFF Baby Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44162,5 +44161,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 11:11:58"
+ "ultimo_controllo": "2026-12-21 11:21:18"
 }
