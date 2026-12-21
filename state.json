@@ -895,8 +895,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -35385,7 +35385,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36022,7 +36022,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "fourfive-purple-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Purple Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36526,7 +36526,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -37296,7 +37296,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "latte-zipper-light-blue-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Latte Zipper Light Blue Knit",
     "prezzo": 109.0,
     "saldo": false,
@@ -40173,7 +40173,7 @@
     "tipo": "Man Jewelry Necklace"
    },
    "peach-blue-underwear": {
-    "disp": true,
+    "disp": false,
     "nome": "Peach Blue Underwear",
     "prezzo": 29.0,
     "saldo": false,
@@ -44221,5 +44221,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 18:21:23"
+ "ultimo_controllo": "2026-12-21 18:31:40"
 }
