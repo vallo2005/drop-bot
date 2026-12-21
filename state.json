@@ -35479,7 +35479,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -36557,7 +36557,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "iconic-dark-grey-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Dark Grey T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44098,5 +44098,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 05:51:15"
+ "ultimo_controllo": "2026-12-21 06:01:44"
 }
