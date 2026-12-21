@@ -20643,7 +20643,7 @@
     "tipo": "Camisetas manga larga"
    },
    "roller-longsleeve-tee-green": {
-    "disp": false,
+    "disp": true,
     "nome": "ROLLER LONGSLEEVE TEE GREEN",
     "prezzo": 59.0,
     "saldo": false,
@@ -24735,6 +24735,12 @@
    "duster-off-sand-balloon-pants": {
     "disp": true,
     "nome": "Duster Off Sand Balloon Pants",
+    "prezzo": 69.0,
+    "saldo": true
+   },
+   "echellor-forest-zipper-knit": {
+    "disp": true,
+    "nome": "Echellor Forest Zipper Knit",
     "prezzo": 69.0,
     "saldo": true
    },
@@ -33531,7 +33537,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": false,
+    "disp": true,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -34329,7 +34335,7 @@
     "tipo": "Man Shorts Denim"
    },
    "checkered-ecru-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Checkered Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -38004,7 +38010,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "marti-black-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Marti Black Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -39432,7 +39438,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44173,5 +44179,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 12:01:48"
+ "ultimo_controllo": "2026-12-21 12:11:20"
 }
