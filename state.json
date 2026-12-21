@@ -33375,7 +33375,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -35496,7 +35496,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -39472,7 +39472,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "north-dark-quarter-zip-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "North Dark Quarter Zip Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -44241,5 +44241,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 21:01:50"
+ "ultimo_controllo": "2026-12-21 21:11:20"
 }
