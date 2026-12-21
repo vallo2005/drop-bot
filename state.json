@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": true,
+   "disp": false,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -895,8 +895,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -35232,7 +35232,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -37927,7 +37927,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39488,7 +39488,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44229,5 +44229,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 19:01:50"
+ "ultimo_controllo": "2026-12-21 19:11:27"
 }
