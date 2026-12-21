@@ -1386,8 +1386,8 @@
     "s": 19
    },
    "209489423": {
-    "p": 84.99,
-    "s": 0
+    "p": 69.99,
+    "s": 18
    },
    "209491749": {
     "p": 69.99,
@@ -7174,6 +7174,10 @@
    },
    "212125926": {
     "p": 45.99,
+    "s": 0
+   },
+   "212135598": {
+    "p": 59.99,
     "s": 0
    },
    "212137141": {
@@ -34519,7 +34523,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "cindy-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Cindy Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -38068,7 +38072,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42163,7 +42167,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42548,7 +42552,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44216,5 +44220,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 17:31:43"
+ "ultimo_controllo": "2026-12-21 17:41:23"
 }
