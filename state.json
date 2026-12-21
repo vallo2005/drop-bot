@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -23282,7 +23282,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -24738,6 +24738,12 @@
     "prezzo": 69.0,
     "saldo": true
    },
+   "echellor-navy-zipper-knit": {
+    "disp": true,
+    "nome": "Echellor Navy Zipper Knit",
+    "prezzo": 69.0,
+    "saldo": true
+   },
    "edc-distressed-denim-cap": {
     "disp": true,
     "nome": "EDC Distressed Denim Cap",
@@ -25071,6 +25077,12 @@
    "master-off-sand-knit-sweater": {
     "disp": true,
     "nome": "Master Off Sand Knit Sweater",
+    "prezzo": 99.0,
+    "saldo": false
+   },
+   "master-shadow-knit-sweater": {
+    "disp": true,
+    "nome": "Master Shadow Knit Sweater",
     "prezzo": 99.0,
     "saldo": false
    },
@@ -25503,7 +25515,7 @@
    "sweet-navy-knit-polo": {
     "disp": true,
     "nome": "Sweet Navy Knit Polo",
-    "prezzo": 44.5,
+    "prezzo": 59.0,
     "saldo": true
    },
    "taaf-au-ring": {
@@ -35164,7 +35176,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -44157,9 +44169,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 1,
+  "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 11:21:18"
+ "ultimo_controllo": "2026-12-21 11:31:36"
 }
