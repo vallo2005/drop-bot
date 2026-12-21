@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -894,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948835": {
     "p": 29.99,
@@ -2633,8 +2633,8 @@
     "s": 0
    },
    "210903705": {
-    "p": 70.0,
-    "s": 0
+    "p": 59.99,
+    "s": 14
    },
    "210909716": {
     "p": 24.99,
@@ -21309,7 +21309,7 @@
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SHADOWCROSS KNIT DARK GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -34112,7 +34112,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35218,7 +35218,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -44215,5 +44215,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 17:01:49"
+ "ultimo_controllo": "2026-12-21 17:11:28"
 }
