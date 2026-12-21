@@ -33243,7 +33243,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -33537,7 +33537,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": true,
+    "disp": false,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -35091,7 +35091,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44179,5 +44179,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 12:11:20"
+ "ultimo_controllo": "2026-12-21 12:21:20"
 }
