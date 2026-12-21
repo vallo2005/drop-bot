@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -931,8 +930,8 @@
     "s": 24
    },
    "208949689": {
-    "p": 39.99,
-    "s": 26
+    "p": 59.99,
+    "s": 0
    },
    "208949691": {
     "p": 31.99,
@@ -1947,8 +1946,8 @@
     "s": 0
    },
    "210405569": {
-    "p": 19.99,
-    "s": 0
+    "p": 15.99,
+    "s": 20
    },
    "210405576": {
     "p": 19.99,
@@ -2938,8 +2937,8 @@
     "s": 0
    },
    "210976509": {
-    "p": 27.99,
-    "s": 0
+    "p": 20.99,
+    "s": 25
    },
    "210976533": {
     "p": 21.99,
@@ -3087,8 +3086,8 @@
     "s": 0
    },
    "211018141": {
-    "p": 59.99,
-    "s": 0
+    "p": 47.99,
+    "s": 20
    },
    "211018147": {
     "p": 39.99,
@@ -4219,6 +4218,18 @@
     "p": 35.95,
     "s": 10
    },
+   "211365358": {
+    "p": 23.95,
+    "s": 40
+   },
+   "211365619": {
+    "p": 19.99,
+    "s": 0
+   },
+   "211366028": {
+    "p": 19.99,
+    "s": 0
+   },
    "211366260": {
     "p": 19.99,
     "s": 0
@@ -4230,6 +4241,14 @@
    "211366379": {
     "p": 19.99,
     "s": 0
+   },
+   "211366404": {
+    "p": 26.95,
+    "s": 10
+   },
+   "211366484": {
+    "p": 23.95,
+    "s": 20
    },
    "211366495": {
     "p": 23.95,
@@ -5970,7 +5989,7 @@
     "s": 0
    },
    "211852924": {
-    "p": 49.99,
+    "p": 32.99,
     "s": 0
    },
    "211852940": {
@@ -6124,6 +6143,10 @@
    "211874965": {
     "p": 24.45,
     "s": 30
+   },
+   "211875213": {
+    "p": 39.99,
+    "s": 0
    },
    "211875892": {
     "p": 39.99,
@@ -35607,7 +35630,7 @@
     "tipo": "Man Windbreaker"
    },
    "essex-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Essex Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35908,7 +35931,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "fourfive-purple-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Purple Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36496,7 +36519,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37805,7 +37828,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44107,5 +44130,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 06:52:41"
+ "ultimo_controllo": "2026-12-21 07:01:48"
 }
