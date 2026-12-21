@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": true,
+   "disp": false,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -199,7 +199,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -301,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "207524539": {
@@ -894,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948835": {
     "p": 29.99,
@@ -35194,7 +35194,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -35355,7 +35355,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -35467,7 +35467,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36580,7 +36580,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40913,7 +40913,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41732,7 +41732,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -44191,5 +44191,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 14:51:21"
+ "ultimo_controllo": "2026-12-21 15:01:53"
 }
