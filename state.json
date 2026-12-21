@@ -35955,7 +35955,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37859,7 +37859,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42584,7 +42584,7 @@
     "tipo": "Man Belt Standard"
    },
    "speck-dark-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -43634,7 +43634,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "truelove-brown-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Truelove Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -44161,5 +44161,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 10:31:34"
+ "ultimo_controllo": "2026-12-21 10:41:17"
 }
