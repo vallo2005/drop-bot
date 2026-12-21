@@ -31117,7 +31117,7 @@
     "saldo": true
    },
    "roustic-cotton-check-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "CEO Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -38485,7 +38485,7 @@
     "tipo": "Man Duffle Suede"
    },
    "monogram-dark-green-duffle-bag": {
-    "disp": true,
+    "disp": false,
     "nome": "Monogram Dark Green Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -44237,9 +44237,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 1,
+  "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 21:11:20"
+ "ultimo_controllo": "2026-12-21 21:21:23"
 }
