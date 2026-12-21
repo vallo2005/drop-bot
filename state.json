@@ -199,11 +199,11 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206530672": {
     "p": 47.69,
@@ -301,11 +301,11 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
-    "p": 64.99,
+    "p": 59.99,
     "s": 0
    },
    "207524539": {
@@ -894,8 +894,8 @@
     "s": 0
    },
    "208948832": {
-    "p": 48.0,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "208948835": {
     "p": 29.99,
@@ -34317,7 +34317,7 @@
     "tipo": "Man Shorts Denim"
    },
    "checkered-ecru-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Checkered Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -37187,7 +37187,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "lace-dark-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Lace Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -37292,7 +37292,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "lavender-grey-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Lavender Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -44161,5 +44161,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-21 10:51:17"
+ "ultimo_controllo": "2026-12-21 11:01:48"
 }
