@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -36415,7 +36415,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Navy Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -41028,7 +41028,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44320,5 +44320,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 13:31:40"
+ "ultimo_controllo": "2026-12-22 13:41:22"
 }
