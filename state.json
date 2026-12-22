@@ -24122,7 +24122,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -33334,7 +33334,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -34573,7 +34573,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "cindy-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 09:11:23"
+ "ultimo_controllo": "2026-12-22 09:21:23"
 }
