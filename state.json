@@ -1063,6 +1063,10 @@
     "p": 16.99,
     "s": 75
    },
+   "209058771": {
+    "p": 24.99,
+    "s": 50
+   },
    "209065850": {
     "p": 21.99,
     "s": 37
@@ -35556,7 +35560,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -36165,7 +36169,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42689,7 +42693,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44371,5 +44375,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 19:01:49"
+ "ultimo_controllo": "2026-12-22 19:11:22"
 }
