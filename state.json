@@ -32725,7 +32725,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "amore-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Amore Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -33628,7 +33628,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": false,
+    "disp": true,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -34279,7 +34279,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -38304,7 +38304,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -40740,7 +40740,7 @@
     "tipo": "Man Trunks 2"
    },
    "private-navy-blue-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Private Navy Blue Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 11:31:40"
+ "ultimo_controllo": "2026-12-22 11:33:58"
 }
