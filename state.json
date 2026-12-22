@@ -203,8 +203,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 47.69,
@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -7134,6 +7134,10 @@
    },
    "212086088": {
     "p": 35.99,
+    "s": 0
+   },
+   "212087255": {
+    "p": 37.99,
     "s": 0
    },
    "212090438": {
@@ -34452,7 +34456,7 @@
     "tipo": "Woman Top Standard"
    },
    "check-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Check Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -44320,9 +44324,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 1,
+  "https://emestudios.com/it/it": 2,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 14:01:55"
+ "ultimo_controllo": "2026-12-22 14:11:21"
 }
