@@ -3146,12 +3146,12 @@
     "s": 26
    },
    "211018189": {
-    "p": 32.0,
-    "s": 20
+    "p": 33.99,
+    "s": 15
    },
    "211018225": {
-    "p": 35.95,
-    "s": 10
+    "p": 39.99,
+    "s": 0
    },
    "211018226": {
     "p": 39.99,
@@ -3238,8 +3238,8 @@
     "s": 20
    },
    "211018859": {
-    "p": 32.0,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018884": {
     "p": 49.99,
@@ -10106,7 +10106,7 @@
     "tipo": ""
    },
    "straight-cut-aged-denim-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -35526,7 +35526,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44250,5 +44250,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 06:21:20"
+ "ultimo_controllo": "2026-12-22 06:31:40"
 }
