@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -7212,6 +7212,10 @@
    },
    "212135598": {
     "p": 59.99,
+    "s": 0
+   },
+   "212135604": {
+    "p": 45.99,
     "s": 0
    },
    "212135665": {
@@ -33322,7 +33326,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -35422,7 +35426,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36052,7 +36056,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39139,7 +39143,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -40980,7 +40984,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44258,5 +44262,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 08:01:50"
+ "ultimo_controllo": "2026-12-22 08:11:22"
 }
