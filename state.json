@@ -32725,7 +32725,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "amore-green-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Amore Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42903,7 +42903,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "starnova-melange-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Starnova Grey Melange Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 09:31:42"
+ "ultimo_controllo": "2026-12-22 09:41:21"
 }
