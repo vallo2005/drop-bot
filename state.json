@@ -33198,7 +33198,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "barcelona-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Barcelona Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44351,5 +44351,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 15:51:24"
+ "ultimo_controllo": "2026-12-22 16:01:57"
 }
