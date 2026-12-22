@@ -26308,7 +26308,7 @@
     "tipo": "Jeans"
    },
    "barrel-jeans-special-wash": {
-    "disp": true,
+    "disp": false,
     "nome": "Barrel Jeans Dirty Stone Wash",
     "prezzo": 139.0,
     "saldo": false,
@@ -34225,7 +34225,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42009,7 +42009,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44328,5 +44328,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 14:21:22"
+ "ultimo_controllo": "2026-12-22 14:31:42"
 }
