@@ -31054,7 +31054,7 @@
     "tipo": "Puffer Jacket"
    },
    "rider-iconic-ultralight-jacket-olive-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Puffer Jacket Khaki",
     "prezzo": 199.0,
     "saldo": false,
@@ -37401,7 +37401,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "lavender-grey-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Lavender Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -41951,7 +41951,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 09:41:21"
+ "ultimo_controllo": "2026-12-22 09:51:20"
 }
