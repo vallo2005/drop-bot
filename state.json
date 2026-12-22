@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -37689,7 +37689,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39579,7 +39579,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41028,7 +41028,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41042,7 +41042,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44316,9 +44316,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 1,
+  "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 12:51:23"
+ "ultimo_controllo": "2026-12-22 13:01:53"
 }
