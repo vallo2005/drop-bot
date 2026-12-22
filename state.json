@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -901,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -3388,8 +3387,8 @@
     "s": 0
    },
    "211092405": {
-    "p": 159.99,
-    "s": 16
+    "p": 189.9,
+    "s": 0
    },
    "211092443": {
     "p": 139.9,
@@ -7619,6 +7618,10 @@
    "212427078": {
     "p": 25.0,
     "s": 50
+   },
+   "212427149": {
+    "p": 18.0,
+    "s": 10
    },
    "212427191": {
     "p": 24.0,
@@ -41019,7 +41022,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Dark Puffer Jacket",
     "prezzo": 199.0,
     "saldo": false,
@@ -41068,7 +41071,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42692,7 +42695,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44360,5 +44363,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 16:32:18"
+ "ultimo_controllo": "2026-12-22 16:41:23"
 }
