@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -950,6 +950,10 @@
    "208951837": {
     "p": 74.33,
     "s": 38
+   },
+   "208952238": {
+    "p": 80.33,
+    "s": 33
    },
    "208952695": {
     "p": 69.99,
@@ -7006,6 +7010,10 @@
    "212027489": {
     "p": 44.99,
     "s": 25
+   },
+   "212035591": {
+    "p": 59.99,
+    "s": 0
    },
    "212035648": {
     "p": 59.99,
@@ -20475,7 +20483,7 @@
     "tipo": "Hoodies"
    },
    "riding-club-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "RIDING CLUB LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -35560,7 +35568,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -36680,7 +36688,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42693,7 +42701,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44375,5 +44383,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 19:41:21"
+ "ultimo_controllo": "2026-12-22 19:51:24"
 }
