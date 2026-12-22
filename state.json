@@ -3307,8 +3307,8 @@
     "s": 0
    },
    "211060318": {
-    "p": 59.99,
-    "s": 12
+    "p": 67.99,
+    "s": 0
    },
    "211060325": {
     "p": 67.99,
@@ -7224,6 +7224,10 @@
    },
    "212135604": {
     "p": 45.99,
+    "s": 0
+   },
+   "212135618": {
+    "p": 59.99,
     "s": 0
    },
    "212135665": {
@@ -27014,7 +27018,7 @@
     "tipo": "T-Shirt"
    },
    "chanel-tee-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Scotch Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -28276,7 +28280,7 @@
     "tipo": "T-Shirt"
    },
    "haze-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Script Cap Camo",
     "prezzo": 54.0,
     "saldo": false,
@@ -28473,7 +28477,7 @@
     "saldo": true
    },
    "jagi-beats-hoodie-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "Monster Hoodie Brown",
     "prezzo": 119.0,
     "saldo": false,
@@ -30894,7 +30898,7 @@
     "saldo": true
    },
    "prime-condom-beanie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "Prime Condom Beanie Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -36415,7 +36419,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS Navy Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -44320,5 +44324,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 13:41:22"
+ "ultimo_controllo": "2026-12-22 13:51:22"
 }
