@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1045,8 +1044,8 @@
     "s": 17
    },
    "208994465": {
-    "p": 27.99,
-    "s": 0
+    "p": 20.99,
+    "s": 25
    },
    "209019072": {
     "p": 31.95,
@@ -7207,8 +7206,16 @@
     "p": 45.99,
     "s": 0
    },
+   "212135594": {
+    "p": 55.99,
+    "s": 0
+   },
    "212135598": {
     "p": 59.99,
+    "s": 0
+   },
+   "212135665": {
+    "p": 69.99,
     "s": 0
    },
    "212137141": {
@@ -40973,7 +40980,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44251,5 +44258,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 06:42:30"
+ "ultimo_controllo": "2026-12-22 06:51:21"
 }
