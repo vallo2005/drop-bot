@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -21372,7 +21373,7 @@
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SHADOWCROSS KNIT DARK GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -24912,6 +24913,12 @@
    "flappy-grey-bag": {
     "disp": true,
     "nome": "Flappy Grey Bag",
+    "prezzo": 159.0,
+    "saldo": false
+   },
+   "flappy-red-bag": {
+    "disp": true,
+    "nome": "Flappy Red Bag",
     "prezzo": 159.0,
     "saldo": false
    },
@@ -33161,7 +33168,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "barcelona-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Barcelona Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -33749,7 +33756,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "broke-white-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Broke White Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -36108,7 +36115,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44314,5 +44321,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 12:31:41"
+ "ultimo_controllo": "2026-12-22 12:42:49"
 }
