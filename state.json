@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -4281,6 +4281,10 @@
    },
    "211366028": {
     "p": 19.99,
+    "s": 0
+   },
+   "211366108": {
+    "p": 14.99,
     "s": 0
    },
    "211366260": {
@@ -33418,6 +33422,13 @@
     "saldo": false,
     "tipo": "Man Belt (piel)"
    },
+   "bellic-green-camo-hat": {
+    "disp": true,
+    "nome": "Bellic Camo Hat",
+    "prezzo": 62.0,
+    "saldo": false,
+    "tipo": "Man Hat"
+   },
    "bellic-green-cap": {
     "disp": false,
     "nome": "Bellic Green Cap",
@@ -35000,6 +35011,20 @@
     "saldo": false,
     "tipo": "Man Polo Longsleeved"
    },
+   "commander-green-camo-gloves": {
+    "disp": true,
+    "nome": "Commander Camo Gloves",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Gloves"
+   },
+   "commander-green-camo-wallet": {
+    "disp": true,
+    "nome": "Commander Camo Wallet",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Wallet 3"
+   },
    "condal-light-blue-longsleeve": {
     "disp": false,
     "nome": "Condal Light Blue Longsleeve",
@@ -35357,6 +35382,13 @@
     "saldo": false,
     "tipo": "Man Tech Sporty/pijamero"
    },
+   "deira-camo-wallet": {
+    "disp": true,
+    "nome": "Deira Camo Wallet",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Wallet 3"
+   },
    "deira-camo-zipper": {
     "disp": true,
     "nome": "Deira Camo Zipper",
@@ -35468,6 +35500,13 @@
     "prezzo": 209.0,
     "saldo": false,
     "tipo": "Man Puffer Premium"
+   },
+   "dincy-red-knit": {
+    "disp": true,
+    "nome": "Dincy Red Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
    },
    "donatello-light-grey-puffer": {
     "disp": false,
@@ -35755,6 +35794,13 @@
     "prezzo": 69.0,
     "saldo": false,
     "tipo": "Woman Shirt Basic"
+   },
+   "enlist-camel-jacket": {
+    "disp": true,
+    "nome": "Enlist Camel Jacket",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Man Jacket Premium 2"
    },
    "essence-black-pants": {
     "disp": true,
@@ -36184,7 +36230,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "fourfive-purple-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Purple Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36330,6 +36376,20 @@
     "saldo": false,
     "tipo": "Man Tech Sporty/pijamero"
    },
+   "granada-ag-bracelet": {
+    "disp": true,
+    "nome": "Granada AG Bracelet",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Man Jewelry Bracelet"
+   },
+   "granada-ag-necklace": {
+    "disp": true,
+    "nome": "Granada AG Necklace",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Jewelry Necklace"
+   },
    "grand-slam-green-jacket": {
     "disp": true,
     "nome": "Grand Slam Green Jacket",
@@ -36420,6 +36480,13 @@
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Woman Hoodie Zipped"
+   },
+   "guapo-camo-cap": {
+    "disp": true,
+    "nome": "Guapo Camo Cap",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Cap"
    },
    "gummy-black-t-shirt": {
     "disp": false,
@@ -37051,6 +37118,20 @@
     "saldo": false,
     "tipo": "Man Hoodie Zipped"
    },
+   "ivory-blue-pants": {
+    "disp": true,
+    "nome": "Ivory Blue Pants",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Pants Denim"
+   },
+   "ivory-green-pants": {
+    "disp": true,
+    "nome": "Ivory Green Pants",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Pants Denim"
+   },
    "jam-dark-zipper": {
     "disp": false,
     "nome": "Jam Dark Zipper",
@@ -37162,6 +37243,13 @@
     "prezzo": 169.0,
     "saldo": false,
     "tipo": "Man Jacket Standard 2"
+   },
+   "jolie-navy-zipper": {
+    "disp": true,
+    "nome": "Jolie Navy Zipper",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Zipped"
    },
    "jonesy-dark-top": {
     "disp": false,
@@ -39642,7 +39730,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39892,6 +39980,13 @@
     "prezzo": 55.0,
     "saldo": false,
     "tipo": "Man T-Shirt Standard"
+   },
+   "ocelote-brown-cap": {
+    "disp": true,
+    "nome": "Ocelote Brown Cap",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Cap"
    },
    "office-brown-bag": {
     "disp": false,
@@ -40250,12 +40345,26 @@
     "saldo": false,
     "tipo": "Man Longsleeve Standard"
    },
+   "palermo-dark-hoodie": {
+    "disp": true,
+    "nome": "Palermo Dark Hoodie",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Standard"
+   },
    "palermo-grey-knit": {
     "disp": true,
     "nome": "Palermo Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
+   },
+   "palermo-grey-melange-hoodie": {
+    "disp": true,
+    "nome": "Palermo Grey Melange Hoodie",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Standard"
    },
    "palermo-pink-beanie": {
     "disp": false,
@@ -40537,12 +40646,26 @@
     "saldo": false,
     "tipo": "Man Knitwear Standard"
    },
+   "pinel-camo-beanie": {
+    "disp": true,
+    "nome": "Pinel Camo Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Beanie"
+   },
    "pinel-camo-knit": {
     "disp": true,
     "nome": "Pinel Camo Knit",
     "prezzo": 99.0,
     "saldo": false,
     "tipo": "Man Knitwear Standard"
+   },
+   "pinel-dark-beanie": {
+    "disp": true,
+    "nome": "Pinel Dark Beanie",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Man Beanie"
    },
    "pinel-dark-green-knit": {
     "disp": true,
@@ -40739,6 +40862,20 @@
     "prezzo": 65.0,
     "saldo": false,
     "tipo": "Woman Skirt Standard"
+   },
+   "plushie-dark-green-knit": {
+    "disp": true,
+    "nome": "Plushie Navy Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
+   },
+   "plushie-dark-knit": {
+    "disp": true,
+    "nome": "Plushie Green Knit",
+    "prezzo": 99.0,
+    "saldo": false,
+    "tipo": "Man Knitwear Standard"
    },
    "podium-black-t-shirt": {
     "disp": true,
@@ -41475,6 +41612,13 @@
     "saldo": false,
     "tipo": "Man Knitwear Zipped"
    },
+   "rope-navy-zipper": {
+    "disp": true,
+    "nome": "Rope Navy Zipper",
+    "prezzo": 95.0,
+    "saldo": false,
+    "tipo": "Man Hoodie Zipped"
+   },
    "rose-black-knit-hoodie": {
     "disp": true,
     "nome": "Rose Black Knit Hoodie",
@@ -41516,6 +41660,20 @@
     "prezzo": 109.0,
     "saldo": false,
     "tipo": "Woman Pants Premium"
+   },
+   "rossa-navy-t-shirt": {
+    "disp": true,
+    "nome": "Rossa Navy T-Shirt",
+    "prezzo": 55.0,
+    "saldo": false,
+    "tipo": "Man T-Shirt Standard"
+   },
+   "rossa-white-t-shirt-1": {
+    "disp": true,
+    "nome": "Rossa White T-Shirt",
+    "prezzo": 55.0,
+    "saldo": false,
+    "tipo": "Man T-Shirt Standard"
    },
    "roster-black-jorts": {
     "disp": true,
@@ -42687,7 +42845,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -43078,12 +43236,26 @@
     "saldo": false,
     "tipo": "Man Hoodie Zipped"
    },
+   "stone-camo-bag": {
+    "disp": true,
+    "nome": "Stone Camo Bag",
+    "prezzo": 149.0,
+    "saldo": false,
+    "tipo": "Man Stone Bag"
+   },
    "stone-dark-puffer": {
     "disp": true,
     "nome": "Stone Dark Puffer",
     "prezzo": 199.0,
     "saldo": false,
     "tipo": "Man Puffer Standard"
+   },
+   "stone-ecru-bag": {
+    "disp": true,
+    "nome": "Stone Ecru Bag",
+    "prezzo": 149.0,
+    "saldo": false,
+    "tipo": "Man Stone Bag"
    },
    "stone-orange-puffer": {
     "disp": true,
@@ -44227,7 +44399,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -44383,5 +44555,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 20:01:52"
+ "ultimo_controllo": "2026-12-22 20:11:22"
 }
