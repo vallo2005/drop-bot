@@ -27126,7 +27126,7 @@
     "tipo": "Hoodie"
    },
    "check-blue-white-double-sleeve-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Palier Double Sleeve Shirt Navy",
     "prezzo": 119.0,
     "saldo": false,
@@ -31161,7 +31161,7 @@
     "saldo": true
    },
    "rive-hairy-beret-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "The Clash Beannie Brown",
     "prezzo": 54.0,
     "saldo": false,
@@ -32339,7 +32339,7 @@
     "saldo": true
    },
    "versalles-tee-khaki": {
-    "disp": false,
+    "disp": true,
     "nome": "Hotel Tee Khaki",
     "prezzo": 54.0,
     "saldo": false,
@@ -35689,7 +35689,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39091,7 +39091,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "new-age-navy-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "New Age Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -41093,7 +41093,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43046,7 +43046,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -44371,5 +44371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 17:41:21"
+ "ultimo_controllo": "2026-12-22 17:51:22"
 }
