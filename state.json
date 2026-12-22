@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -901,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -5696,8 +5695,8 @@
     "s": 0
    },
    "211752899": {
-    "p": 42.0,
-    "s": 0
+    "p": 37.8,
+    "s": 10
    },
    "211753972": {
     "p": 42.0,
@@ -6527,8 +6526,8 @@
     "s": 0
    },
    "211938987": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211939514": {
     "p": 42.0,
@@ -6540,24 +6539,24 @@
     "s": 30
    },
    "211939641": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211939821": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211939830": {
     "p": 33.0,
     "s": 0
    },
    "211940128": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211940226": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211940527": {
     "p": 37.5,
@@ -6577,12 +6576,12 @@
     "s": 30
    },
    "211942144": {
-    "p": 42.0,
-    "s": 0
+    "p": 37.8,
+    "s": 10
    },
    "211942249": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211942658": {
     "p": 36.0,
@@ -6602,24 +6601,24 @@
     "s": 0
    },
    "211943096": {
-    "p": 37.5,
-    "s": 0
+    "p": 33.75,
+    "s": 10
    },
    "211943114": {
     "p": 36.0,
     "s": 0
    },
    "211943419": {
-    "p": 36.0,
-    "s": 0
+    "p": 32.4,
+    "s": 10
    },
    "211944350": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211944561": {
-    "p": 39.0,
-    "s": 0
+    "p": 35.1,
+    "s": 10
    },
    "211945955": {
     "p": 45.99,
@@ -7012,6 +7011,10 @@
     "p": 39.99,
     "s": 0
    },
+   "212035827": {
+    "p": 59.99,
+    "s": 0
+   },
    "212035840": {
     "p": 39.99,
     "s": 0
@@ -7237,6 +7240,10 @@
    },
    "212135604": {
     "p": 45.99,
+    "s": 0
+   },
+   "212135617": {
+    "p": 69.99,
     "s": 0
    },
    "212135618": {
@@ -16924,7 +16931,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -17295,7 +17302,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -26501,7 +26508,7 @@
     "tipo": "Hoodie"
    },
    "beast-zipper-grey-melange-fw25": {
-    "disp": false,
+    "disp": true,
     "nome": "Beast Zip-up Hoodie Grey Melange",
     "prezzo": 129.0,
     "saldo": false,
@@ -44348,9 +44355,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 1,
+  "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 16:12:48"
+ "ultimo_controllo": "2026-12-22 16:21:22"
 }
