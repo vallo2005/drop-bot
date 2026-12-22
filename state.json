@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -34405,7 +34405,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "chamise-checkered-burgundy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Chamise Checkered Burgundy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -34468,7 +34468,7 @@
     "tipo": "Woman Top Standard"
    },
    "check-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -44340,5 +44340,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 14:51:23"
+ "ultimo_controllo": "2026-12-22 15:01:54"
 }
