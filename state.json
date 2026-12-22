@@ -35526,7 +35526,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36331,7 +36331,7 @@
     "tipo": "Man Trunks 2"
    },
    "gvs-dark-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Dark Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -41511,7 +41511,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44250,5 +44250,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 05:51:25"
+ "ultimo_controllo": "2026-12-22 06:01:51"
 }
