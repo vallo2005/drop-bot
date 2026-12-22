@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -3601,8 +3600,8 @@
     "s": 25
    },
    "211151262": {
-    "p": 27.99,
-    "s": 26
+    "p": 37.99,
+    "s": 0
    },
    "211151269": {
     "p": 27.99,
@@ -35220,7 +35219,7 @@
     "tipo": "Man Pants Denim"
    },
    "deira-camo-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Deira Camo Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -38111,7 +38110,7 @@
     "tipo": "Woman Knitwear Premium"
    },
    "martine-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Martine Black Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39854,7 +39853,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44259,5 +44258,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 07:22:26"
+ "ultimo_controllo": "2026-12-22 07:31:37"
 }
