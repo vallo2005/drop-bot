@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 34.95,
-    "s": 30
+    "p": 48.0,
+    "s": 0
    },
    "208948835": {
     "p": 29.99,
@@ -28766,7 +28766,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-knit-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "Le Marais Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -35525,7 +35525,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -37401,7 +37401,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "lavender-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Lavender Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42217,7 +42217,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 11:21:21"
+ "ultimo_controllo": "2026-12-22 11:31:40"
 }
