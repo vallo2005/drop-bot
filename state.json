@@ -33404,7 +33404,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -35938,7 +35938,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -36351,7 +36351,7 @@
     "tipo": "Man Trunks 2"
    },
    "gvs-dark-swimpants": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS Dark Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 12:01:55"
+ "ultimo_controllo": "2026-12-22 12:11:22"
 }
