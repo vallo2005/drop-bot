@@ -203,8 +203,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 39.99,
-    "s": 0
+    "p": 30.99,
+    "s": 24
    },
    "206530672": {
     "p": 47.69,
@@ -7606,6 +7606,10 @@
    "212354384": {
     "p": 35.99,
     "s": 0
+   },
+   "212427078": {
+    "p": 25.0,
+    "s": 50
    },
    "212427191": {
     "p": 24.0,
@@ -31991,7 +31995,7 @@
     "tipo": "Knitwear"
    },
    "the-promotion-knit-sweater-khaki": {
-    "disp": false,
+    "disp": true,
     "nome": "The Promotion Knit Sweater Beige",
     "prezzo": 139.0,
     "saldo": false,
@@ -38122,7 +38126,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "marlen-washed-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Marlen Washed Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -44343,9 +44347,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 3,
+  "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 15:41:24"
+ "ultimo_controllo": "2026-12-22 15:51:24"
 }
