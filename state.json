@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -19581,7 +19580,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -21373,7 +21372,7 @@
     "tipo": "Outwear"
    },
    "shadowcross-knit-dark-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "SHADOWCROSS KNIT DARK GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -33679,7 +33678,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": false,
+    "disp": true,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -40791,7 +40790,7 @@
     "tipo": "Man Trunks 2"
    },
    "private-navy-blue-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Private Navy Blue Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -41043,7 +41042,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42723,7 +42722,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "special-red-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Special Red Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -44317,9 +44316,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 3,
+  "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 12:42:49"
+ "ultimo_controllo": "2026-12-22 12:51:23"
 }
