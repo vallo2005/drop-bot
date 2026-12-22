@@ -7011,7 +7011,15 @@
     "p": 39.99,
     "s": 0
    },
+   "212035779": {
+    "p": 39.99,
+    "s": 0
+   },
    "212035827": {
+    "p": 59.99,
+    "s": 0
+   },
+   "212035839": {
     "p": 59.99,
     "s": 0
    },
@@ -15859,7 +15867,7 @@
    "empire-polo-regular-navy": {
     "disp": true,
     "nome": "EMPIRE POLO REGULAR NAVY",
-    "prezzo": 59.49,
+    "prezzo": 65.0,
     "saldo": false,
     "tipo": "Polo manga corta"
    },
@@ -31167,7 +31175,7 @@
     "tipo": "T-Shirt"
    },
    "riverdale-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Navy",
     "prezzo": 79.0,
     "saldo": false,
@@ -36633,7 +36641,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "hot-as-ff-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Hot As FF Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44363,5 +44371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 17:11:27"
+ "ultimo_controllo": "2026-12-22 17:21:22"
 }
