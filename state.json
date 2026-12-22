@@ -17326,7 +17326,7 @@
     "tipo": "Hoodies"
    },
    "home-team-knit-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "HOME TEAM KNIT NAVY",
     "prezzo": 89.0,
     "saldo": false,
@@ -36184,7 +36184,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "fourfive-purple-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Purple Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44383,5 +44383,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 19:51:24"
+ "ultimo_controllo": "2026-12-22 20:01:52"
 }
