@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -2932,8 +2932,8 @@
     "s": 0
    },
    "210976074": {
-    "p": 18.99,
-    "s": 24
+    "p": 24.99,
+    "s": 0
    },
    "210976126": {
     "p": 29.99,
@@ -34989,7 +34989,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "condal-light-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Condal Light Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35647,7 +35647,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42570,7 +42570,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "smart-grey-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Smart Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -43683,7 +43683,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "tokiet-camo-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Tokiet Camo Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44371,5 +44371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 18:41:26"
+ "ultimo_controllo": "2026-12-22 18:51:25"
 }
