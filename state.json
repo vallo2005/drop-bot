@@ -900,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -7136,7 +7136,15 @@
     "p": 35.99,
     "s": 0
    },
+   "212087239": {
+    "p": 39.99,
+    "s": 0
+   },
    "212087255": {
+    "p": 37.99,
+    "s": 0
+   },
+   "212087256": {
     "p": 37.99,
     "s": 0
    },
@@ -7598,6 +7606,10 @@
    "212354384": {
     "p": 35.99,
     "s": 0
+   },
+   "212427191": {
+    "p": 24.0,
+    "s": 40
    },
    "212427658": {
     "p": 39.95,
@@ -37991,7 +38003,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -44046,7 +44058,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44324,9 +44336,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 2,
+  "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 14:41:22"
+ "ultimo_controllo": "2026-12-22 14:51:23"
 }
