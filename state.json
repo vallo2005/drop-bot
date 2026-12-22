@@ -32826,7 +32826,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "amore-green-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Amore Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -35556,7 +35556,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39630,7 +39630,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40568,7 +40568,7 @@
     "tipo": "Man Trunks"
    },
    "pinstripe-blue-work-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Pinstripe Dark Work Jacket",
     "prezzo": 129.0,
     "saldo": false,
@@ -44371,5 +44371,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 18:51:25"
+ "ultimo_controllo": "2026-12-22 19:01:49"
 }
