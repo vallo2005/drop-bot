@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -901,8 +900,8 @@
    },
    "208948832": {
     "a": 34.95,
-    "p": 48.0,
-    "s": 0
+    "p": 34.95,
+    "s": 30
    },
    "208948835": {
     "p": 29.99,
@@ -7582,6 +7581,14 @@
    },
    "212323778": {
     "p": 29.99,
+    "s": 0
+   },
+   "212354258": {
+    "p": 39.99,
+    "s": 0
+   },
+   "212354384": {
+    "p": 35.99,
     "s": 0
    },
    "212427658": {
@@ -24758,6 +24765,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "delta-grey-long-sleeve": {
+    "disp": true,
+    "nome": "Delta Grey Long Sleeve",
+    "prezzo": 65.0,
+    "saldo": false
+   },
    "delta-navy-long-sleeve": {
     "disp": true,
     "nome": "Delta Navy Long Sleeve",
@@ -24809,6 +24822,12 @@
    "drift-forest-polo": {
     "disp": true,
     "nome": "Drift Forest Polo",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "drift-navy-polo": {
+    "disp": true,
+    "nome": "Drift Navy Polo",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -25376,6 +25395,12 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "ridge-cherry-half-zip": {
+    "disp": true,
+    "nome": "Ridge Cherry Half Zip",
+    "prezzo": 99.0,
+    "saldo": false
+   },
    "ridge-fawn-half-zip": {
     "disp": true,
     "nome": "Ridge Fawn Half Zip",
@@ -25453,6 +25478,12 @@
     "nome": "Selection Pearl Oversized Tee",
     "prezzo": 41.0,
     "saldo": true
+   },
+   "selma-double-denim-pants": {
+    "disp": true,
+    "nome": "Selma Double Denim Pants",
+    "prezzo": 105.0,
+    "saldo": false
    },
    "selong-black-long-sleeve": {
     "disp": true,
@@ -25715,6 +25746,18 @@
    "trace-navy-hoodie": {
     "disp": true,
     "nome": "Trace Navy Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "trace-red-hoodie": {
+    "disp": true,
+    "nome": "Trace Red Hoodie",
+    "prezzo": 89.0,
+    "saldo": false
+   },
+   "twofold-forest-oversized-hoodie": {
+    "disp": true,
+    "nome": "Twofold Forest Oversized Hoodie",
     "prezzo": 89.0,
     "saldo": false
    },
@@ -33405,7 +33448,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -33706,7 +33749,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "broke-white-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Broke White Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -34168,7 +34211,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -36065,7 +36108,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44271,5 +44314,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 12:22:46"
+ "ultimo_controllo": "2026-12-22 12:31:41"
 }
