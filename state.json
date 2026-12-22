@@ -3824,8 +3824,8 @@
     "s": 0
    },
    "211226021": {
-    "p": 15.99,
-    "s": 20
+    "p": 19.99,
+    "s": 0
    },
    "211226100": {
     "p": 24.99,
@@ -42287,7 +42287,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42742,7 +42742,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "special-red-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Special Red Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -44058,7 +44058,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44340,5 +44340,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 15:21:31"
+ "ultimo_controllo": "2026-12-22 15:31:44"
 }
