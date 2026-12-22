@@ -3162,8 +3162,8 @@
     "s": 0
    },
    "211018228": {
-    "p": 39.99,
-    "s": 0
+    "p": 32.0,
+    "s": 20
    },
    "211018229": {
     "p": 49.99,
@@ -33628,7 +33628,7 @@
     "tipo": "Man Crewneck Standard"
    },
    "bow-quarter-green-zip": {
-    "disp": true,
+    "disp": false,
     "nome": "Bow Quarter Green Zip",
     "prezzo": 79.0,
     "saldo": false,
@@ -35203,7 +35203,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "decoy-navy-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Decoy Navy Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -35938,7 +35938,7 @@
     "tipo": "Man Belt"
    },
    "flag-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Flag Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -40978,7 +40978,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44270,5 +44270,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-22 10:51:19"
+ "ultimo_controllo": "2026-12-22 11:01:53"
 }
