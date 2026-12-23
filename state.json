@@ -35834,7 +35834,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -42407,7 +42407,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "second-ecru-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Second Ecru Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44712,5 +44712,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 04:11:24"
+ "ultimo_controllo": "2026-12-23 04:21:22"
 }
