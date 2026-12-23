@@ -23080,7 +23080,7 @@
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -28717,7 +28717,7 @@
     "saldo": true
    },
    "jagi-beats-hoodie-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Monster Hoodie Brown",
     "prezzo": 119.0,
     "saldo": false,
@@ -29067,7 +29067,7 @@
     "tipo": "Knitwear"
    },
    "le-marais-purple-melange": {
-    "disp": false,
+    "disp": true,
     "nome": "Le Marais Knit Sweater Pink",
     "prezzo": 139.0,
     "saldo": false,
@@ -30040,7 +30040,7 @@
     "tipo": "Hoodie"
    },
    "macarroni-knit-polo-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Candem Knit Sweater Green",
     "prezzo": 149.0,
     "saldo": false,
@@ -31375,7 +31375,7 @@
     "tipo": "T-Shirt"
    },
    "riverdale-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Riverdale Long-Sleeve Tee Navy",
     "prezzo": 79.0,
     "saldo": false,
@@ -35525,7 +35525,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "decoy-navy-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Decoy Navy Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -35924,7 +35924,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41426,7 +41426,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44739,5 +44739,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 09:01:50"
+ "ultimo_controllo": "2026-12-23 09:11:29"
 }
