@@ -23080,7 +23080,7 @@
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -44733,5 +44733,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 08:11:23"
+ "ultimo_controllo": "2026-12-23 08:21:23"
 }
