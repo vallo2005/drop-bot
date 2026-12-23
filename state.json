@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -204,8 +203,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 45.99,
@@ -1734,6 +1733,10 @@
    },
    "209880009": {
     "p": 52.99,
+    "s": 0
+   },
+   "209924106": {
+    "p": 54.0,
     "s": 0
    },
    "209946349": {
@@ -7455,6 +7458,14 @@
    },
    "212135618": {
     "p": 59.99,
+    "s": 0
+   },
+   "212135629": {
+    "p": 55.99,
+    "s": 0
+   },
+   "212135643": {
+    "p": 49.99,
     "s": 0
    },
    "212135665": {
@@ -13188,7 +13199,7 @@
     "tipo": "Pantalones"
    },
    "call-ur-mom-zip-knit-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CALL UR MOM ZIP KNIT BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -21315,7 +21326,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -43070,7 +43081,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43371,7 +43382,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "starnova-melange-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Starnova Grey Melange Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44752,5 +44763,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 10:42:02"
+ "ultimo_controllo": "2026-12-23 10:51:24"
 }
