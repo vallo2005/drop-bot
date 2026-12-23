@@ -23314,7 +23314,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -36404,7 +36404,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "fourfive-purple-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fourfive Purple Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44729,5 +44729,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 07:11:26"
+ "ultimo_controllo": "2026-12-23 07:13:51"
 }
