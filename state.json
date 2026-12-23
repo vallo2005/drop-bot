@@ -33418,7 +33418,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "barcelona-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Barcelona Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35924,7 +35924,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41426,7 +41426,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44739,5 +44739,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 08:51:21"
+ "ultimo_controllo": "2026-12-23 09:01:50"
 }
