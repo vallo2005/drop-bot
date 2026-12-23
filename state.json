@@ -5719,6 +5719,10 @@
     "p": 35.99,
     "s": 0
    },
+   "211679690": {
+    "p": 45.99,
+    "s": 0
+   },
    "211679752": {
     "p": 74.99,
     "s": 0
@@ -7824,6 +7828,10 @@
    "212427191": {
     "p": 24.0,
     "s": 40
+   },
+   "212427366": {
+    "p": 15.95,
+    "s": 20
    },
    "212427658": {
     "p": 39.95,
@@ -19818,7 +19826,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -26166,7 +26174,7 @@
     "tipo": "Accessories"
    },
    "2x-essential-boxer-grey-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Boxer Briefs Brown 2xPack",
     "prezzo": 34.0,
     "saldo": false,
@@ -27258,7 +27266,7 @@
     "tipo": "T-Shirt"
    },
    "chanel-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "Scotch Tee White",
     "prezzo": 54.0,
     "saldo": false,
@@ -30047,7 +30055,7 @@
     "tipo": "Shirts & Polos"
    },
    "macro-dakota-puffer-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OG Puffer Jacket Black",
     "prezzo": 249.0,
     "saldo": false,
@@ -30873,7 +30881,7 @@
     "tipo": "Jeans"
    },
    "paxi-hoodie-ash": {
-    "disp": false,
+    "disp": true,
     "nome": "Solid Hoodie Ash",
     "prezzo": 119.0,
     "saldo": false,
@@ -40068,7 +40076,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -41426,7 +41434,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44739,5 +44747,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 09:41:24"
+ "ultimo_controllo": "2026-12-23 09:51:25"
 }
