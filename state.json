@@ -159,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "205816000": {
@@ -200,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 30.99,
@@ -291,8 +291,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 30.99,
-    "s": 14
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -304,7 +304,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -2658,8 +2658,8 @@
    },
    "210885564": {
     "a": 27.99,
-    "p": 69.99,
-    "s": 0
+    "p": 27.99,
+    "s": 60
    },
    "210885643": {
     "p": 69.99,
@@ -4253,8 +4253,8 @@
     "s": 25
    },
    "211316693": {
-    "p": 45.99,
-    "s": 0
+    "p": 33.99,
+    "s": 26
    },
    "211320406": {
     "p": 96.99,
@@ -6249,7 +6249,7 @@
     "s": 0
    },
    "211852916": {
-    "p": 52.99,
+    "p": 59.99,
     "s": 0
    },
    "211852924": {
@@ -16182,8 +16182,8 @@
    "essential-hoodie-moonless-night-grey": {
     "disp": false,
     "nome": "ESSENTIAL HOODIE MOONLESS NIGHT GREY",
-    "prezzo": 49.0,
-    "saldo": true,
+    "prezzo": 89.0,
+    "saldo": false,
     "tipo": "Hoodies"
    },
    "essential-hoodie-ultimate-grey": {
@@ -17188,7 +17188,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -42435,7 +42435,7 @@
     "tipo": "Man Small Pieces"
    },
    "sea-ag-bracelet": {
-    "disp": false,
+    "disp": true,
     "nome": "Sea AG Bracelet",
     "prezzo": 59.0,
     "saldo": false,
@@ -42729,7 +42729,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44791,10 +44791,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 4,
+  "https://coldcultureworldwide.com": 3,
   "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 15:01:58"
+ "ultimo_controllo": "2026-12-23 15:11:27"
 }
