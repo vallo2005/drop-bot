@@ -159,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "205816000": {
@@ -200,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 30.99,
@@ -291,8 +291,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 30.99,
-    "s": 14
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -304,7 +304,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -21336,7 +21336,7 @@
     "tipo": "Bolsos"
    },
    "script-beanie-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -36818,7 +36818,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "gvs-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40129,7 +40129,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "nova-dark-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Nova Dark Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42467,7 +42467,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": false,
+    "disp": true,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44800,5 +44800,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 17:31:40"
+ "ultimo_controllo": "2026-12-23 17:41:29"
 }
