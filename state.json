@@ -8583,7 +8583,7 @@
     "tipo": ""
    },
    "cloud-white-cloudstepper-sweatpants": {
-    "disp": true,
+    "disp": false,
     "nome": "Cloud Stepper Sweatpants",
     "prezzo": 94.0,
     "saldo": false,
@@ -19873,7 +19873,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -20083,7 +20083,7 @@
     "tipo": "Keychain"
    },
    "pintuck-v2-pants-blue-denim": {
-    "disp": false,
+    "disp": true,
     "nome": "PINTUCK V2 PANTS BLUE DENIM",
     "prezzo": 89.0,
     "saldo": false,
@@ -23674,7 +23674,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -34564,7 +34564,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "carrera-blue-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Carrera Blue Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -40451,7 +40451,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "original-pink-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Pink Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41319,7 +41319,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -44800,5 +44800,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 16:51:21"
+ "ultimo_controllo": "2026-12-23 17:01:57"
 }
