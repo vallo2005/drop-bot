@@ -19850,7 +19850,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -28755,7 +28755,7 @@
     "saldo": true
    },
    "jagi-beats-hoodie-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "Monster Hoodie Brown",
     "prezzo": 119.0,
     "saldo": false,
@@ -35248,7 +35248,7 @@
     "tipo": "Man Wallet 3"
    },
    "condal-light-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Condal Light Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38727,7 +38727,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -44777,5 +44777,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 12:11:24"
+ "ultimo_controllo": "2026-12-23 12:21:26"
 }
