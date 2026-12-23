@@ -159,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "205816000": {
@@ -1591,6 +1591,10 @@
    },
    "209649974": {
     "p": 520.99,
+    "s": 0
+   },
+   "209657434": {
+    "p": 197.99,
     "s": 0
    },
    "209657441": {
@@ -23611,7 +23615,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -44725,5 +44729,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 06:41:25"
+ "ultimo_controllo": "2026-12-23 06:51:26"
 }
