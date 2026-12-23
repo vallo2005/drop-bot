@@ -775,8 +775,8 @@
     "s": 65
    },
    "208877294": {
-    "p": 39.99,
-    "s": 0
+    "p": 33.99,
+    "s": 15
    },
    "208877490": {
     "p": 29.99,
@@ -1278,8 +1278,8 @@
    },
    "209358599": {
     "a": 23.99,
-    "p": 23.99,
-    "s": 55
+    "p": 49.99,
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -38689,7 +38689,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -42322,7 +42322,7 @@
     "tipo": "Man Puffer Premium"
    },
    "scff-white-sneaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic White Sneaker",
     "prezzo": 159.0,
     "saldo": false,
@@ -44739,5 +44739,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 09:21:25"
+ "ultimo_controllo": "2026-12-23 09:31:39"
 }
