@@ -35914,7 +35914,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40548,7 +40548,7 @@
     "tipo": "Man Beanie"
    },
    "palermo-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Palermo Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -42662,7 +42662,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44013,7 +44013,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "tobacco-duffle-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Tobacco Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -44729,5 +44729,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 06:51:26"
+ "ultimo_controllo": "2026-12-23 07:01:57"
 }
