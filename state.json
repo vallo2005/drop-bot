@@ -256,6 +256,10 @@
     "p": 61.62,
     "s": 22
    },
+   "207175777": {
+    "p": 40.0,
+    "s": 9
+   },
    "207198546": {
     "p": 58.5,
     "s": 10
@@ -33703,7 +33707,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -39317,7 +39321,7 @@
     "tipo": "Man Pants Denim"
    },
    "nautica-black-pinstripe-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Nautica Black Pinstripe Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -39597,7 +39601,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -39940,7 +39944,7 @@
     "tipo": "Man Beanie"
    },
    "nohole-ecru-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Nohole Ecru Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -39975,7 +39979,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42733,7 +42737,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44800,5 +44804,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 19:11:25"
+ "ultimo_controllo": "2026-12-23 19:21:26"
 }
