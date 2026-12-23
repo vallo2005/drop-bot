@@ -19873,7 +19873,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -31409,7 +31409,7 @@
     "tipo": "Puffer Jacket"
    },
    "rider-iconic-ultralight-jacket-olive-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Puffer Jacket Khaki",
     "prezzo": 199.0,
     "saldo": false,
@@ -44800,5 +44800,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 18:01:55"
+ "ultimo_controllo": "2026-12-23 18:11:26"
 }
