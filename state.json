@@ -7205,6 +7205,10 @@
     "p": 59.99,
     "s": 0
    },
+   "212035627": {
+    "p": 69.99,
+    "s": 0
+   },
    "212035648": {
     "p": 59.99,
     "s": 0
@@ -7848,6 +7852,10 @@
    "212427366": {
     "p": 15.95,
     "s": 20
+   },
+   "212427603": {
+    "p": 59.99,
+    "s": 0
    },
    "212427658": {
     "p": 39.95,
@@ -10256,7 +10264,7 @@
     "tipo": ""
    },
    "signature-work-jacket-memories-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Signature Work Jacket",
     "prezzo": 169.0,
     "saldo": false,
@@ -10396,7 +10404,7 @@
     "tipo": ""
    },
    "straight-cut-aged-denim-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -19842,7 +19850,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -24967,6 +24975,12 @@
     "prezzo": 89.0,
     "saldo": false
    },
+   "capri-off-sand-full-zip": {
+    "disp": true,
+    "nome": "Capri Off Sand Full Zip",
+    "prezzo": 89.0,
+    "saldo": false
+   },
    "capri-polaris-full-zip": {
     "disp": true,
     "nome": "Capri Polaris Full Zip",
@@ -30064,7 +30078,7 @@
     "tipo": "Hoodie"
    },
    "macarroni-knit-polo-green": {
-    "disp": true,
+    "disp": false,
     "nome": "Candem Knit Sweater Green",
     "prezzo": 149.0,
     "saldo": false,
@@ -44763,5 +44777,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 11:11:29"
+ "ultimo_controllo": "2026-12-23 11:21:28"
 }
