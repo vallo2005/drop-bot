@@ -11392,7 +11392,7 @@
     "tipo": "KNITWEAR"
    },
    "jacquard-knit-black": {
-    "disp": false,
+    "disp": true,
     "nome": "JACQUARD KNIT BLACK",
     "prezzo": 58.0,
     "saldo": false,
@@ -44805,5 +44805,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 21:41:20"
+ "ultimo_controllo": "2026-12-23 21:51:21"
 }
