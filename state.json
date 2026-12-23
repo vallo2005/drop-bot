@@ -159,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 52.99,
+    "p": 49.99,
     "s": 0
    },
    "205816000": {
@@ -200,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -291,8 +291,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 30.99,
+    "s": 14
    },
    "207277459": {
     "p": 49.99,
@@ -304,7 +304,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -4449,6 +4449,10 @@
    "211366495": {
     "p": 23.95,
     "s": 20
+   },
+   "211376183": {
+    "p": 89.95,
+    "s": 0
    },
    "211377367": {
     "p": 25.99,
@@ -10416,7 +10420,7 @@
     "tipo": ""
    },
    "straight-cut-aged-denim-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -26777,7 +26781,7 @@
     "tipo": "Hoodie"
    },
    "beast-zipper-grey-melange-fw25": {
-    "disp": true,
+    "disp": false,
     "nome": "Beast Zip-up Hoodie Grey Melange",
     "prezzo": 129.0,
     "saldo": false,
@@ -34532,7 +34536,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35561,7 +35565,7 @@
     "tipo": "Man Tailoring"
    },
    "cuir-black-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Cuir Black Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42435,7 +42439,7 @@
     "tipo": "Man Small Pieces"
    },
    "sea-ag-bracelet": {
-    "disp": true,
+    "disp": false,
     "nome": "Sea AG Bracelet",
     "prezzo": 59.0,
     "saldo": false,
@@ -44796,5 +44800,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 16:21:28"
+ "ultimo_controllo": "2026-12-23 16:31:40"
 }
