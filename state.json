@@ -4074,7 +4074,7 @@
    "211271279": {
     "a": 64.99,
     "p": 64.99,
-    "s": 40
+    "s": 22
    },
    "211295270": {
     "p": 45.99,
@@ -36515,7 +36515,7 @@
     "tipo": "Man Shorts Denim"
    },
    "furby-camo-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Furby Camo Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44805,5 +44805,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 20:01:54"
+ "ultimo_controllo": "2026-12-23 20:11:25"
 }
