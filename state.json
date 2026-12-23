@@ -40384,7 +40384,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "ops-black-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "OPS Black Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -41315,7 +41315,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": false,
+    "disp": true,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -43877,7 +43877,7 @@
     "tipo": "Woman Longsleeve Basic"
    },
    "tap-brown-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Tap Brown Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -44796,5 +44796,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 15:21:22"
+ "ultimo_controllo": "2026-12-23 15:31:42"
 }
