@@ -1282,8 +1282,8 @@
    },
    "209358599": {
     "a": 23.99,
-    "p": 49.99,
-    "s": 0
+    "p": 23.99,
+    "s": 55
    },
    "209358700": {
     "p": 30.99,
@@ -12354,7 +12354,7 @@
     "tipo": "Knitwear"
    },
    "balance-longsleeve-tee-woman-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "BALANCE LONGSLEEVE TEE WOMAN HEATHER GREY",
     "prezzo": 49.0,
     "saldo": false,
@@ -24597,7 +24597,7 @@
     "tipo": "Socks"
    },
    "world-stars-socks-white": {
-    "disp": true,
+    "disp": false,
     "nome": "WORLD STARS SOCKS WHITE",
     "prezzo": 9.0,
     "saldo": false,
@@ -36419,7 +36419,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44747,9 +44747,9 @@
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
   "https://coldcultureworldwide.com": 4,
-  "https://emestudios.com/it/it": 2,
+  "https://emestudios.com/it/it": 3,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 10:21:27"
+ "ultimo_controllo": "2026-12-23 10:31:45"
 }
