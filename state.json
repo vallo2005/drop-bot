@@ -12759,7 +12759,7 @@
     "tipo": "Sweatpants woman"
    },
    "bling-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "BLING SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
@@ -19479,7 +19479,7 @@
     "tipo": "Sweatpants"
    },
    "noise-scribe-zip-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "NOISE SCRIBE ZIP HOODIE HEATHER GREY",
     "prezzo": 99.0,
     "saldo": false,
@@ -23651,7 +23651,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -35962,7 +35962,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38391,7 +38391,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -40225,7 +40225,7 @@
     "tipo": "Man Shopper"
    },
    "office-ecru-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Office Ecru Bag",
     "prezzo": 109.0,
     "saldo": false,
@@ -44777,5 +44777,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 12:31:44"
+ "ultimo_controllo": "2026-12-23 12:41:25"
 }
