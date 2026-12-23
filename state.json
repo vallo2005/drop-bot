@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -776,8 +775,8 @@
     "s": 65
    },
    "208877294": {
-    "p": 39.99,
-    "s": 0
+    "p": 33.99,
+    "s": 15
    },
    "208877490": {
     "p": 29.99,
@@ -23675,7 +23674,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -32920,7 +32919,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "aby-grey-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Aby Grey Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -32976,7 +32975,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -33053,7 +33052,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "amor-brown-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Amor Brown T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -33704,7 +33703,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -35167,7 +35166,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "climax-pink-camo-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Climax Pink Camo Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -36511,7 +36510,7 @@
     "tipo": "Man Shorts Denim"
    },
    "furby-camo-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Furby Camo Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44463,7 +44462,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -44801,5 +44800,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 18:42:23"
+ "ultimo_controllo": "2026-12-23 18:51:25"
 }
