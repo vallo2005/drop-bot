@@ -3447,8 +3447,8 @@
     "s": 0
    },
    "211064236": {
-    "p": 99.99,
-    "s": 16
+    "p": 119.0,
+    "s": 0
    },
    "211064308": {
     "p": 79.99,
@@ -4782,6 +4782,10 @@
    "211463359": {
     "p": 29.99,
     "s": 25
+   },
+   "211463408": {
+    "p": 45.99,
+    "s": 0
    },
    "211463416": {
     "p": 33.99,
@@ -33684,7 +33688,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -42714,7 +42718,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44781,5 +44785,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 13:31:46"
+ "ultimo_controllo": "2026-12-23 13:41:26"
 }
