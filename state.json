@@ -34568,7 +34568,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "carrera-blue-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Carrera Blue Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -38012,7 +38012,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -43885,7 +43885,7 @@
     "tipo": "Woman Longsleeve Basic"
    },
    "tap-brown-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Tap Brown Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -44804,5 +44804,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 19:31:38"
+ "ultimo_controllo": "2026-12-23 19:41:24"
 }
