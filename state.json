@@ -26814,7 +26814,7 @@
     "tipo": ""
    },
    "block-zip-up-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Block Zip-Up Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -30735,7 +30735,7 @@
     "saldo": true
    },
    "orti-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Groucho Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -31440,7 +31440,7 @@
     "saldo": true
    },
    "roustic-cotton-check-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "CEO Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -31777,7 +31777,7 @@
     "tipo": "Knitwear"
    },
    "soho-tee-black": {
-    "disp": false,
+    "disp": true,
     "nome": "Soho Tee Black",
     "prezzo": 54.0,
     "saldo": false,
@@ -42406,7 +42406,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "seas-blue-longlseeve-1": {
-    "disp": true,
+    "disp": false,
     "nome": "SEAS Blue Longlseeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -44739,5 +44739,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 09:11:29"
+ "ultimo_controllo": "2026-12-23 09:21:25"
 }
