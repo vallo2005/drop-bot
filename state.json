@@ -159,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "205816000": {
@@ -200,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 30.99,
@@ -291,8 +291,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 30.99,
-    "s": 14
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -304,7 +304,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -5946,8 +5946,8 @@
     "s": 45
    },
    "211777114": {
-    "p": 59.99,
-    "s": 0
+    "p": 44.99,
+    "s": 25
    },
    "211777128": {
     "a": 39.99,
@@ -35981,7 +35981,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38004,7 +38004,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -38151,7 +38151,7 @@
     "tipo": "Man Belt Standard"
    },
    "locker-burgundy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Locker Burgundy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39971,7 +39971,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43086,7 +43086,7 @@
     "tipo": "Man Belt"
    },
    "sour-black-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -44796,5 +44796,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 16:01:53"
+ "ultimo_controllo": "2026-12-23 16:11:22"
 }
