@@ -775,8 +775,8 @@
     "s": 65
    },
    "208877294": {
-    "p": 39.99,
-    "s": 0
+    "p": 33.99,
+    "s": 15
    },
    "208877490": {
     "p": 29.99,
@@ -1219,6 +1219,10 @@
    "209243945": {
     "p": 74.95,
     "s": 0
+   },
+   "209262211": {
+    "p": 136.0,
+    "s": 15
    },
    "209320364": {
     "p": 14.99,
@@ -21277,7 +21281,7 @@
     "tipo": "Bolsos"
    },
    "script-beanie-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -24364,7 +24368,7 @@
     "tipo": "Pantalones"
    },
    "wibble-script-v3-pants-brown-wash": {
-    "disp": false,
+    "disp": true,
     "nome": "WIBBLE SCRIPT V2 PANTS BROWN WASH",
     "prezzo": 89.0,
     "saldo": false,
@@ -44729,5 +44733,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 08:01:53"
+ "ultimo_controllo": "2026-12-23 08:11:23"
 }
