@@ -7646,6 +7646,10 @@
     "p": 29.99,
     "s": 0
    },
+   "212184326": {
+    "p": 23.99,
+    "s": 0
+   },
    "212198380": {
     "a": 22.99,
     "p": 22.99,
@@ -33720,7 +33724,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37017,7 +37021,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -43345,7 +43349,7 @@
     "tipo": "Man Sweatshirt Standard"
    },
    "sport-tech-green-tank-top": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Green Tank Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -44304,7 +44308,7 @@
     "tipo": "Man Belt"
    },
    "trunk-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Trunk Dark T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44817,5 +44821,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 08:51:24"
+ "ultimo_controllo": "2026-12-24 09:01:57"
 }
