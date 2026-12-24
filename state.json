@@ -26731,7 +26731,7 @@
     "tipo": "Knitwear"
    },
    "aspen-knit-sweater": {
-    "disp": false,
+    "disp": true,
     "nome": "Aspen Knit Sweater",
     "prezzo": 159.0,
     "saldo": false,
@@ -27801,7 +27801,7 @@
     "tipo": "Hoodie"
    },
    "compo-back-shirt-roustic-cotton": {
-    "disp": true,
+    "disp": false,
     "nome": "Bryant Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -31759,7 +31759,7 @@
     "tipo": "T-Shirt"
    },
    "ryuk-long-sleeve-tee-navy": {
-    "disp": false,
+    "disp": true,
     "nome": "Ryuk Long-Sleeve Tee Navy",
     "prezzo": 79.0,
     "saldo": false,
@@ -45017,5 +45017,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 17:21:22"
+ "ultimo_controllo": "2026-12-24 17:31:40"
 }
