@@ -200,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -295,8 +295,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 30.99,
+    "s": 14
    },
    "207277459": {
     "p": 49.99,
@@ -308,7 +308,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -21036,6 +21036,13 @@
     "prezzo": 49.0,
     "saldo": true,
     "tipo": "Knitwear"
+   },
+   "roller-longsleeve-camo": {
+    "disp": true,
+    "nome": "ROLLER LONGSLEEVE CAMO",
+    "prezzo": 59.0,
+    "saldo": false,
+    "tipo": "Camisetas manga larga"
    },
    "roller-longsleeve-tee-black": {
     "disp": true,
@@ -44810,5 +44817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 07:51:22"
+ "ultimo_controllo": "2026-12-24 08:01:53"
 }
