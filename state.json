@@ -16921,7 +16921,7 @@
     "tipo": "Camisetas manga corta"
    },
    "frozen-longsleeve-tee-white": {
-    "disp": false,
+    "disp": true,
     "nome": "FROZEN LONGSLEEVE TEE WHITE",
     "prezzo": 59.0,
     "saldo": false,
@@ -39753,7 +39753,7 @@
     "tipo": "Woman Top Standard"
    },
    "new-laurent-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "New Laurent Grey Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -40159,7 +40159,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "not-ibiza-again-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Ibiza Again Dark T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44963,5 +44963,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 10:41:24"
+ "ultimo_controllo": "2026-12-24 10:51:23"
 }
