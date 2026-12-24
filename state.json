@@ -2662,8 +2662,8 @@
    },
    "210885564": {
     "a": 27.99,
-    "p": 69.99,
-    "s": 0
+    "p": 27.99,
+    "s": 60
    },
    "210885643": {
     "p": 69.99,
@@ -41329,7 +41329,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": false,
+    "disp": true,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -44810,5 +44810,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 07:11:24"
+ "ultimo_controllo": "2026-12-24 07:21:21"
 }
