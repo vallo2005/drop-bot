@@ -880,8 +880,8 @@
     "s": 29
    },
    "208948531": {
-    "p": 49.99,
-    "s": 0
+    "p": 33.99,
+    "s": 29
    },
    "208948560": {
     "p": 49.99,
@@ -2662,8 +2662,8 @@
    },
    "210885564": {
     "a": 27.99,
-    "p": 69.99,
-    "s": 0
+    "p": 27.99,
+    "s": 60
    },
    "210885643": {
     "p": 69.99,
@@ -7898,6 +7898,10 @@
    "212428454": {
     "p": 34.95,
     "s": 30
+   },
+   "212455188": {
+    "p": 29.99,
+    "s": 0
    },
    "212455246": {
     "p": 34.99,
@@ -13774,7 +13778,7 @@
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD BEANIE RED",
     "prezzo": 35.0,
     "saldo": false,
@@ -15965,7 +15969,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -34828,7 +34832,7 @@
     "tipo": "Man Shorts Denim"
    },
    "checkered-ecru-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Checkered Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -34975,7 +34979,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "cindy-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42766,7 +42770,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44833,5 +44837,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 10:11:22"
+ "ultimo_controllo": "2026-12-24 10:21:25"
 }
