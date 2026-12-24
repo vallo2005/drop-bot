@@ -2662,8 +2662,8 @@
    },
    "210885564": {
     "a": 27.99,
-    "p": 27.99,
-    "s": 60
+    "p": 69.99,
+    "s": 0
    },
    "210885643": {
     "p": 69.99,
@@ -10849,7 +10849,7 @@
     "tipo": ""
    },
    "vintage-woven-shirt-vintage-red": {
-    "disp": false,
+    "disp": true,
     "nome": "Vintage Woven Shirt",
     "prezzo": 92.0,
     "saldo": false,
@@ -36169,7 +36169,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -36239,7 +36239,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -36799,7 +36799,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38255,7 +38255,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44984,5 +44984,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 11:21:23"
+ "ultimo_controllo": "2026-12-24 11:31:40"
 }
