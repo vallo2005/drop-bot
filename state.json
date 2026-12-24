@@ -19642,7 +19642,7 @@
     "tipo": "Sweatpants"
    },
    "noise-scribe-zip-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "NOISE SCRIBE ZIP HOODIE HEATHER GREY",
     "prezzo": 99.0,
     "saldo": false,
@@ -45017,5 +45017,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 17:51:21"
+ "ultimo_controllo": "2026-12-24 18:01:55"
 }
