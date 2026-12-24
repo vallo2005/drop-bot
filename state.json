@@ -43538,7 +43538,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -45017,5 +45017,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 20:31:42"
+ "ultimo_controllo": "2026-12-24 20:41:23"
 }
