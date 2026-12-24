@@ -241,8 +241,8 @@
    },
    "207040974": {
     "a": 30.99,
-    "p": 30.99,
-    "s": 51
+    "p": 62.99,
+    "s": 0
    },
    "207086899": {
     "p": 69.99,
@@ -17197,7 +17197,7 @@
     "tipo": "Camisetas manga corta"
    },
    "grrr-fur-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "GRRR! FUR CAP",
     "prezzo": 45.0,
     "saldo": false,
@@ -44805,5 +44805,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-23 23:51:22"
+ "ultimo_controllo": "2026-12-24 00:01:53"
 }
