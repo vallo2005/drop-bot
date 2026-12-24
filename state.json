@@ -4395,6 +4395,10 @@
     "p": 29.99,
     "s": 0
    },
+   "211365197": {
+    "p": 29.99,
+    "s": 0
+   },
    "211365280": {
     "p": 35.95,
     "s": 10
@@ -41856,7 +41860,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "roots-ecru-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Roots Ecru Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -44805,5 +44809,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 03:21:22"
+ "ultimo_controllo": "2026-12-24 03:31:40"
 }
