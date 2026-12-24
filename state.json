@@ -18334,6 +18334,20 @@
     "saldo": false,
     "tipo": "Camisetas manga corta woman"
    },
+   "lady-c-mesh-top-camo": {
+    "disp": true,
+    "nome": "LADY C MESH TOP CAMO",
+    "prezzo": 35.0,
+    "saldo": false,
+    "tipo": "Camisetas manga corta woman"
+   },
+   "lady-c-mesh-top-dark-grey": {
+    "disp": true,
+    "nome": "LADY C MESH TOP DARK GREY",
+    "prezzo": 35.0,
+    "saldo": false,
+    "tipo": "Camisetas manga corta woman"
+   },
    "lady-c-mesh-top-white": {
     "disp": true,
     "nome": "LADY C MESH TOP WHITE",
@@ -18431,6 +18445,13 @@
     "prezzo": 35.0,
     "saldo": false,
     "tipo": "Camisetas manga corta woman"
+   },
+   "leopard-thong-2-pack-animal-print": {
+    "disp": true,
+    "nome": "LEOPARD THONG 2 PACK ANIMAL PRINT",
+    "prezzo": 45.0,
+    "saldo": false,
+    "tipo": "Underwear"
    },
    "leopard-thong-2-pack-leopard": {
     "disp": true,
@@ -33866,7 +33887,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -44963,5 +44984,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 11:11:20"
+ "ultimo_controllo": "2026-12-24 11:21:23"
 }
