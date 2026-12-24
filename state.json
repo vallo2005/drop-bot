@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -17042,7 +17041,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "gleenwood-plaid-tartan-shirt-black-white": {
-    "disp": false,
+    "disp": true,
     "nome": "GLEENWOOD PLAID TARTAN SHIRT BLACK & WHITE",
     "prezzo": 85.0,
     "saldo": false,
@@ -33105,7 +33104,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "amore-green-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Amore Green Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -36465,7 +36464,7 @@
     "tipo": "Man Beanie"
    },
    "formula-dark-camo-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Formula Dark & Camo Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -38397,7 +38396,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -44818,5 +44817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 08:42:17"
+ "ultimo_controllo": "2026-12-24 08:50:46"
 }
