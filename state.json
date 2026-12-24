@@ -38288,7 +38288,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43258,7 +43258,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "social-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Social Navy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -45017,5 +45017,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 19:21:22"
+ "ultimo_controllo": "2026-12-24 19:31:43"
 }
