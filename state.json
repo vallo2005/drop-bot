@@ -33720,7 +33720,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -36450,7 +36450,7 @@
     "tipo": "Man Cap"
    },
    "fog-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fog Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -41336,7 +41336,7 @@
     "tipo": "Man Belt"
    },
    "rattler-brown-gloves": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Gloves",
     "prezzo": 65.0,
     "saldo": false,
@@ -44817,5 +44817,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 08:21:17"
+ "ultimo_controllo": "2026-12-24 08:31:39"
 }
