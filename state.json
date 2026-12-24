@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -26544,7 +26545,7 @@
     "tipo": "Knitwear"
    },
    "aspen-knit-sweater": {
-    "disp": false,
+    "disp": true,
     "nome": "Aspen Knit Sweater",
     "prezzo": 159.0,
     "saldo": false,
@@ -27139,7 +27140,7 @@
     "tipo": "Knitwear"
    },
    "candem-knit-sweater-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "Candem Knit Sweater Brown",
     "prezzo": 149.0,
     "saldo": false,
@@ -27614,7 +27615,7 @@
     "tipo": "Hoodie"
    },
    "compo-back-shirt-roustic-cotton": {
-    "disp": false,
+    "disp": true,
     "nome": "Bryant Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -28829,7 +28830,7 @@
     "tipo": "Pants"
    },
    "jones-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Jones Shirt",
     "prezzo": 119.0,
     "saldo": false,
@@ -29088,7 +29089,7 @@
     "tipo": "Knitwear"
    },
    "lafayette-knit-sweater-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "Lafayette Knit Sweater Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -30117,7 +30118,7 @@
     "tipo": "Shirts & Polos"
    },
    "macro-dakota-puffer-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OG Puffer Jacket Black",
     "prezzo": 249.0,
     "saldo": false,
@@ -30698,7 +30699,7 @@
     "tipo": ""
    },
    "og-puffer-jacket-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "OG Puffer Jacket Brown",
     "prezzo": 249.0,
     "saldo": false,
@@ -31418,7 +31419,7 @@
     "tipo": "Puffer Jacket"
    },
    "rider-iconic-ultralight-jacket-olive-green": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Puffer Jacket Khaki",
     "prezzo": 199.0,
     "saldo": false,
@@ -31623,7 +31624,7 @@
     "tipo": "Headwear"
    },
    "script-half-zip-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "The Consultant Quarter-Zip Knit Brown",
     "prezzo": 149.0,
     "saldo": false,
@@ -32616,7 +32617,7 @@
     "tipo": "T-Shirt"
    },
    "versalles-tee-marshmallow": {
-    "disp": false,
+    "disp": true,
     "nome": "Hotel Tee Ivory",
     "prezzo": 54.0,
     "saldo": false,
@@ -44809,5 +44810,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 06:21:23"
+ "ultimo_controllo": "2026-12-24 06:32:49"
 }
