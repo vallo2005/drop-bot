@@ -203,8 +203,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 45.99,
@@ -10462,7 +10462,7 @@
     "tipo": ""
    },
    "straight-cut-aged-denim-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Straight Cut Denim Pants",
     "prezzo": 129.0,
     "saldo": false,
@@ -28355,6 +28355,13 @@
     "prezzo": 64.0,
     "saldo": true
    },
+   "farniente-long-sleeve-tee": {
+    "disp": true,
+    "nome": "Farniente Long-Sleeve Tee",
+    "prezzo": 79.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "federico-wool-full-zip-blue-black": {
     "disp": true,
     "nome": "Wembley Wool Jacket Navy",
@@ -44996,5 +45003,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 15:11:21"
+ "ultimo_controllo": "2026-12-24 15:21:22"
 }
