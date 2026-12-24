@@ -7915,6 +7915,10 @@
     "p": 29.99,
     "s": 0
    },
+   "212455484": {
+    "p": 59.99,
+    "s": 0
+   },
    "21253070": {
     "p": 59.99,
     "s": 0
@@ -15966,21 +15970,21 @@
     "tipo": "Hoodies"
    },
    "draco-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DRACO HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Hoodies"
    },
    "dragon-script-sweatpants-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DRAGON SCRIPT SWEATPANTS BLACK",
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "Sweatpants"
    },
    "dragon-script-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "DRAGON SCRIPT ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -19242,14 +19246,14 @@
     "tipo": "Outwear"
    },
    "neon-belt-pink": {
-    "disp": false,
+    "disp": true,
     "nome": "NEON BELT PINK",
     "prezzo": 65.0,
     "saldo": false,
     "tipo": "Cinturones"
    },
    "neon-belt-yellow": {
-    "disp": false,
+    "disp": true,
     "nome": "NEON BELT YELLOW",
     "prezzo": 65.0,
     "saldo": false,
@@ -19543,7 +19547,7 @@
     "tipo": "Knitwear"
    },
    "no-trace-longsleeve-white": {
-    "disp": false,
+    "disp": true,
     "nome": "NO-TRACE LONGSLEEVE WHITE",
     "prezzo": 65.0,
     "saldo": false,
@@ -35025,7 +35029,7 @@
     "tipo": "Man Work Jacket"
    },
    "checks-blue-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Checks Blue Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -40163,7 +40167,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41423,7 +41427,7 @@
     "tipo": "Man Trunks 2"
    },
    "private-navy-blue-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Private Navy Blue Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -41479,7 +41483,7 @@
     "tipo": "Man Pants Denim"
    },
    "rarri-brown-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Rarri Brown Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -44988,5 +44992,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 12:21:21"
+ "ultimo_controllo": "2026-12-24 12:31:43"
 }
