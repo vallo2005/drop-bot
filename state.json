@@ -3226,8 +3226,8 @@
     "s": 20
    },
    "211018147": {
-    "p": 31.95,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018187": {
     "a": 29.99,
@@ -13757,7 +13757,7 @@
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD BEANIE RED",
     "prezzo": 35.0,
     "saldo": false,
@@ -38388,7 +38388,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -44809,5 +44809,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 06:41:21"
+ "ultimo_controllo": "2026-12-24 06:51:22"
 }
