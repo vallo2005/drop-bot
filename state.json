@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -160,7 +159,7 @@
     "s": 0
    },
    "205815942": {
-    "p": 49.99,
+    "p": 52.99,
     "s": 0
    },
    "205816000": {
@@ -13758,7 +13757,7 @@
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
-    "disp": false,
+    "disp": true,
     "nome": "COLD BEANIE RED",
     "prezzo": 35.0,
     "saldo": false,
@@ -21346,7 +21345,7 @@
     "tipo": "Bolsos"
    },
    "script-beanie-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -30989,7 +30988,7 @@
     "saldo": true
    },
    "penthouse-double-face-bomber-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Penthouse Double-Face Bomber Jacket",
     "prezzo": 219.0,
     "saldo": false,
@@ -31432,7 +31431,7 @@
     "saldo": true
    },
    "rive-hairy-beret-brown": {
-    "disp": false,
+    "disp": true,
     "nome": "The Clash Beannie Brown",
     "prezzo": 54.0,
     "saldo": false,
@@ -35673,7 +35672,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -38389,7 +38388,7 @@
     "tipo": "Man Tailoring"
    },
    "marble-black-puffer-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Marble Dark Grey Puffer Jacket",
     "prezzo": 209.0,
     "saldo": false,
@@ -44810,5 +44809,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 06:32:49"
+ "ultimo_controllo": "2026-12-24 06:41:21"
 }
