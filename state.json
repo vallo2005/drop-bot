@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -881,8 +880,8 @@
     "s": 29
    },
    "208948531": {
-    "p": 33.99,
-    "s": 29
+    "p": 49.99,
+    "s": 0
    },
    "208948560": {
     "p": 49.99,
@@ -2663,8 +2662,8 @@
    },
    "210885564": {
     "a": 27.99,
-    "p": 27.99,
-    "s": 60
+    "p": 69.99,
+    "s": 0
    },
    "210885643": {
     "p": 69.99,
@@ -6498,7 +6497,7 @@
     "s": 26
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -7860,8 +7859,9 @@
     "s": 0
    },
    "212367443": {
-    "p": 39.99,
-    "s": 0
+    "a": 27.99,
+    "p": 27.99,
+    "s": 30
    },
    "212427078": {
     "p": 25.0,
@@ -35995,7 +35995,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44810,5 +44810,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 07:02:01"
+ "ultimo_controllo": "2026-12-24 07:11:24"
 }
