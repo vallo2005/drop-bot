@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -7903,6 +7902,10 @@
    "212428454": {
     "p": 34.95,
     "s": 30
+   },
+   "212455144": {
+    "p": 49.99,
+    "s": 0
    },
    "212455188": {
     "p": 29.99,
@@ -35793,7 +35796,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "deer-trucker-blue-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Deer Trucker Blue Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -39272,7 +39275,7 @@
     "tipo": "Man Wallet"
    },
    "monreal-black-cap": {
-    "disp": false,
+    "disp": true,
     "nome": "Monreal Black Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -40140,7 +40143,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "north-dark-quarter-zip-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "North Dark Quarter Zip Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42926,7 +42929,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44993,5 +44996,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 13:52:49"
+ "ultimo_controllo": "2026-12-24 14:02:00"
 }
