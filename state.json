@@ -79,7 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -22429,14 +22429,14 @@
     "tipo": "Hoodies"
    },
    "starlight-beanie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT BEANIE BLACK",
     "prezzo": 35.0,
     "saldo": false,
     "tipo": "Beanie"
    },
    "starlight-beanie-white": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT BEANIE WHITE",
     "prezzo": 35.0,
     "saldo": false,
@@ -26978,7 +26978,7 @@
     "tipo": "Hoodie"
    },
    "beast-zipper-grey-melange-fw25": {
-    "disp": false,
+    "disp": true,
     "nome": "Beast Zip-up Hoodie Grey Melange",
     "prezzo": 129.0,
     "saldo": false,
@@ -45018,5 +45018,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 16:03:17"
+ "ultimo_controllo": "2026-12-24 16:11:33"
 }
