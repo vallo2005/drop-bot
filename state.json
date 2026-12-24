@@ -27293,7 +27293,7 @@
     "tipo": "Knitwear"
    },
    "candem-knit-sweater-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "Candem Knit Sweater Brown",
     "prezzo": 149.0,
     "saldo": false,
@@ -36596,7 +36596,7 @@
     "tipo": "Man Cap"
    },
    "fog-black-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Fog Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -37562,7 +37562,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "jazmin-dark-red-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Jazmin Dark Red Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -44963,5 +44963,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 11:01:59"
+ "ultimo_controllo": "2026-12-24 11:11:20"
 }
