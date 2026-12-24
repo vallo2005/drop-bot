@@ -44861,7 +44861,7 @@
     "tipo": "Man Jewelry Ring"
    },
    "with-love-black-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "With Love Black Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -45017,5 +45017,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-24 17:41:22"
+ "ultimo_controllo": "2026-12-24 17:51:21"
 }
