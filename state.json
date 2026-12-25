@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -33370,7 +33371,7 @@
     "tipo": ""
    },
    "teddy-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "Winner Hoodie Black",
     "prezzo": 119.0,
     "saldo": false,
@@ -38110,7 +38111,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "gvs-navy-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "GVS Navy Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -46120,5 +46121,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 11:21:20"
+ "ultimo_controllo": "2026-12-25 11:33:02"
 }
