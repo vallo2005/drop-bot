@@ -1286,8 +1286,8 @@
    },
    "209358599": {
     "a": 23.99,
-    "p": 49.99,
-    "s": 0
+    "p": 23.99,
+    "s": 55
    },
    "209358700": {
     "p": 30.99,
@@ -37592,7 +37592,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "exit-grey-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Exit Grey Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 23:21:22"
+ "ultimo_controllo": "2026-12-25 23:31:37"
 }
