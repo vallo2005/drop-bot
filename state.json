@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -2115,8 +2114,8 @@
    },
    "210528504": {
     "a": 30.99,
-    "p": 50.95,
-    "s": 15
+    "p": 30.99,
+    "s": 48
    },
    "210528600": {
     "a": 23.99,
@@ -13798,7 +13797,7 @@
     "tipo": "Beanie"
    },
    "cold-beanie-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLD BEANIE RED",
     "prezzo": 35.0,
     "saldo": false,
@@ -46142,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 13:52:13"
+ "ultimo_controllo": "2026-12-25 14:01:48"
 }
