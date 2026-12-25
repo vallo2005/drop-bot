@@ -29497,7 +29497,7 @@
     "tipo": "Bags & Leather Gods"
    },
    "jave-tee-white-v2": {
-    "disp": true,
+    "disp": false,
     "nome": "Jave Tee White/Lilac",
     "prezzo": 54.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 16:31:39"
+ "ultimo_controllo": "2026-12-25 16:41:19"
 }
