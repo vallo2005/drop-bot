@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -27098,7 +27097,7 @@
     "tipo": "Knitwear"
    },
    "beast-quarter-zip-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Beast Quarter-Zip Knit Blue Grey",
     "prezzo": 139.0,
     "saldo": false,
@@ -41296,7 +41295,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "north-ecru-quarter-zip-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "North Ecru Quarter Zip Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -46142,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 21:52:20"
+ "ultimo_controllo": "2026-12-25 22:01:59"
 }
