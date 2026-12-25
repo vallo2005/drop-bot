@@ -13671,7 +13671,7 @@
     "tipo": "Outwear"
    },
    "cloudy-knit-black": {
-    "disp": true,
+    "disp": false,
     "nome": "CLOUDY KNIT BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 20:11:21"
+ "ultimo_controllo": "2026-12-25 20:21:23"
 }
