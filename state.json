@@ -35856,7 +35856,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -41638,7 +41638,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "omega-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Omega Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -46120,5 +46120,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 10:41:22"
+ "ultimo_controllo": "2026-12-25 10:51:18"
 }
