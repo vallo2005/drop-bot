@@ -37872,7 +37872,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "garden-black-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Garden Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46120,5 +46120,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 10:01:53"
+ "ultimo_controllo": "2026-12-25 10:11:24"
 }
