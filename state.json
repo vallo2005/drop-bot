@@ -26691,7 +26691,7 @@
     "saldo": true
    },
    "amor-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Amor Cap",
     "prezzo": 54.0,
     "saldo": false,
@@ -38425,7 +38425,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39755,7 +39755,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "marco-polo-white-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Marco Polo White Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-25 17:51:25"
+ "ultimo_controllo": "2026-12-25 18:01:54"
 }
