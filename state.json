@@ -39776,7 +39776,7 @@
     "tipo": "Woman Pants Premium"
    },
    "marea-navy-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Marea Navy T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -41337,7 +41337,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "not-ibiza-again-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Ibiza Again Dark T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-26 00:11:19"
+ "ultimo_controllo": "2026-12-26 00:21:15"
 }
