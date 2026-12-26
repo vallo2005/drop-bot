@@ -43724,7 +43724,7 @@
     "tipo": "Man Puffer Premium"
    },
    "scff-white-sneaker": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic White Sneaker",
     "prezzo": 159.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-26 14:31:37"
+ "ultimo_controllo": "2026-12-26 14:41:23"
 }
