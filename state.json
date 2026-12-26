@@ -27700,7 +27700,7 @@
     "tipo": "Accessories"
    },
    "chakras-tee-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "Balance Tee Marshmallow",
     "prezzo": 54.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-26 12:21:20"
+ "ultimo_controllo": "2026-12-26 12:31:38"
 }
