@@ -200,11 +200,11 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206502494": {
     "p": 39.99,
-    "s": 0
+    "s": 2
    },
    "206530672": {
     "p": 45.99,
@@ -295,8 +295,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 30.99,
-    "s": 14
+    "p": 35.99,
+    "s": 0
    },
    "207277459": {
     "p": 49.99,
@@ -308,7 +308,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "207524510": {
     "a": 44.99,
@@ -22467,7 +22467,7 @@
     "tipo": "Sweatpants"
    },
    "starlight-sweatpants-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT SWEATPANTS HEATHER GREY",
     "prezzo": 79.0,
     "saldo": false,
@@ -29718,7 +29718,7 @@
     "tipo": "Shirt"
    },
    "kimchi-mansion-shirt-off-white": {
-    "disp": true,
+    "disp": false,
     "nome": "Kimchi Shirt Off-White",
     "prezzo": 119.0,
     "saldo": false,
@@ -46145,5 +46145,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-27 16:21:20"
+ "ultimo_controllo": "2026-12-27 16:31:36"
 }
