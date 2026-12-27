@@ -35989,7 +35989,7 @@
     "tipo": "Man Jacket Standard 2"
    },
    "casona-burgundy-polo": {
-    "disp": true,
+    "disp": false,
     "nome": "Casona Burgundy Polo",
     "prezzo": 79.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-27 00:11:23"
+ "ultimo_controllo": "2026-12-27 00:21:21"
 }
