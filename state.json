@@ -41036,7 +41036,7 @@
     "tipo": "Man Jacket Premium"
    },
    "new-rookie-burgundy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "New Rookie Burgundy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -46141,5 +46141,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-27 07:51:14"
+ "ultimo_controllo": "2026-12-27 08:01:51"
 }
