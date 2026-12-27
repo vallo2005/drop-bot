@@ -3188,8 +3188,8 @@
     "s": 9
    },
    "211018065": {
-    "p": 32.0,
-    "s": 20
+    "p": 39.99,
+    "s": 0
    },
    "211018066": {
     "a": 29.99,
@@ -3328,8 +3328,8 @@
     "s": 36
    },
    "211018793": {
-    "p": 39.95,
-    "s": 20
+    "p": 49.99,
+    "s": 0
    },
    "211018818": {
     "p": 36.99,
@@ -27024,7 +27024,7 @@
     "tipo": "Shirt"
    },
    "basika-sweater-offwhite": {
-    "disp": true,
+    "disp": false,
     "nome": "Cherry Logo Knit Sweater Marshmallow",
     "prezzo": 119.0,
     "saldo": false,
@@ -46145,5 +46145,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-27 21:21:20"
+ "ultimo_controllo": "2026-12-27 21:31:38"
 }
