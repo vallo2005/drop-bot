@@ -44806,7 +44806,7 @@
     "tipo": "Woman Longsleeve Standard"
    },
    "steel-brown-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Steel Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46145,5 +46145,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-27 18:31:41"
+ "ultimo_controllo": "2026-12-27 18:41:21"
 }
