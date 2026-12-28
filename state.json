@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -201,7 +200,7 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 30.99,
@@ -296,8 +295,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 30.99,
+    "s": 14
    },
    "207277459": {
     "p": 49.99,
@@ -309,7 +308,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -1289,7 +1288,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -1938,8 +1937,8 @@
     "s": 0
    },
    "210398668": {
-    "p": 36.99,
-    "s": 26
+    "p": 49.99,
+    "s": 0
    },
    "210398670": {
     "p": 39.99,
@@ -27240,7 +27239,7 @@
     "tipo": "Hoodie"
    },
    "big-heavy-collar-red": {
-    "disp": true,
+    "disp": false,
     "nome": "Gunner Knit Sweater",
     "prezzo": 159.0,
     "saldo": false,
@@ -39394,7 +39393,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "lili-red-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Lili Red Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -43433,7 +43432,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46186,5 +46185,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 17:02:27"
+ "ultimo_controllo": "2026-12-28 17:11:26"
 }
