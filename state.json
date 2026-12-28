@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -37311,7 +37312,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44430,7 +44431,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "social-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Social Navy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -45935,7 +45936,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46189,5 +46190,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 20:31:41"
+ "ultimo_controllo": "2026-12-28 20:42:51"
 }
