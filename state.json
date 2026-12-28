@@ -15432,6 +15432,13 @@
     "saldo": false,
     "tipo": "Hoodies"
    },
+   "distress-curved-hoodie-light-blue": {
+    "disp": false,
+    "nome": "DISTRESS CURVED HOODIE LIGHT BLUE",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
    "distress-curved-hoodie-military-green": {
     "disp": true,
     "nome": "DISTRESS CURVED HOODIE MILITARY GREEN",
@@ -46146,5 +46153,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 13:01:53"
+ "ultimo_controllo": "2026-12-28 13:11:25"
 }
