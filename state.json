@@ -36323,7 +36323,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "cindy-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Cindy Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -38465,7 +38465,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -40131,7 +40131,7 @@
     "tipo": "Man Jacket Basic"
    },
    "mini-black-sweatshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Mini Black Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -41832,7 +41832,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "original-pink-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Original Pink Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43953,7 +43953,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "shanghai-light-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Shanghai Light Blue Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -46181,5 +46181,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 16:21:25"
+ "ultimo_controllo": "2026-12-28 16:31:42"
 }
