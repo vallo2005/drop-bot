@@ -37927,7 +37927,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "garage-black-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Garage Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46189,5 +46189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 19:21:22"
+ "ultimo_controllo": "2026-12-28 19:31:38"
 }
