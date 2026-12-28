@@ -200,11 +200,11 @@
    },
    "206502356": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206502494": {
     "p": 39.99,
-    "s": 2
+    "s": 0
    },
    "206530672": {
     "p": 45.99,
@@ -295,8 +295,8 @@
     "s": 0
    },
    "207277401": {
-    "p": 35.99,
-    "s": 0
+    "p": 30.99,
+    "s": 14
    },
    "207277459": {
     "p": 49.99,
@@ -308,7 +308,7 @@
    },
    "207524369": {
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "207524510": {
     "a": 44.99,
@@ -18393,6 +18393,13 @@
     "saldo": false,
     "tipo": "Shorts"
    },
+   "last-supper-cap-green": {
+    "disp": true,
+    "nome": "LAST SUPPER CAP GREEN",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Cap"
+   },
    "late-tee-grey": {
     "disp": false,
     "nome": "LATE TEE GREY",
@@ -18497,6 +18504,13 @@
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Jewelry"
+   },
+   "lineage-knit-dark-grey": {
+    "disp": true,
+    "nome": "LINEAGE KNIT DARK GREY",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Knitwear"
    },
    "lines-fusion-knit-pink-purple": {
     "disp": false,
@@ -22628,6 +22642,13 @@
     "saldo": false,
     "tipo": "Cap"
    },
+   "stars-circle-hoodie-europe": {
+    "disp": true,
+    "nome": "STARS CIRCLE HOODIE EUROPE",
+    "prezzo": 89.0,
+    "saldo": false,
+    "tipo": "Hoodies"
+   },
    "stars-crewneck-dust-grey": {
     "disp": false,
     "nome": "STARS CREWNECK DUST GREY",
@@ -23558,6 +23579,13 @@
     "prezzo": 45.0,
     "saldo": false,
     "tipo": "Jewelry"
+   },
+   "tek-cap-light-grey": {
+    "disp": true,
+    "nome": "TEK CAP LIGHT GREY",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Cap"
    },
    "terra-shirt-caper-green": {
     "disp": true,
@@ -37961,7 +37989,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "globe-black-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Black Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -46153,5 +46181,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 13:41:27"
+ "ultimo_controllo": "2026-12-28 13:51:24"
 }
