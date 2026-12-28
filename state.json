@@ -31972,7 +31972,7 @@
     "tipo": "Outerwear"
    },
    "pera-tee-navy": {
-    "disp": true,
+    "disp": false,
     "nome": "Leisure Club Tee Navy",
     "prezzo": 54.0,
     "saldo": false,
@@ -46146,5 +46146,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 01:41:24"
+ "ultimo_controllo": "2026-12-28 01:51:18"
 }
