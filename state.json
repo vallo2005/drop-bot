@@ -45931,7 +45931,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46185,5 +46185,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 18:51:24"
+ "ultimo_controllo": "2026-12-28 19:01:51"
 }
