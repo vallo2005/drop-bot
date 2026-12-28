@@ -35953,7 +35953,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "carrera-blue-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Carrera Blue Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -46189,5 +46189,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 23:11:19"
+ "ultimo_controllo": "2026-12-28 23:21:20"
 }
