@@ -1287,8 +1287,8 @@
    },
    "209358599": {
     "a": 23.99,
-    "p": 49.99,
-    "s": 0
+    "p": 23.99,
+    "s": 55
    },
    "209358700": {
     "p": 30.99,
@@ -34360,7 +34360,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -35088,7 +35088,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -35949,7 +35949,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "carrera-blue-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Carrera Blue Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -46185,5 +46185,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 17:11:26"
+ "ultimo_controllo": "2026-12-28 17:21:26"
 }
