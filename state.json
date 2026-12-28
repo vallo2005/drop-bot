@@ -19175,7 +19175,7 @@
     "nome": "MYSTERY BOX HOODIE",
     "prezzo": 65.0,
     "saldo": true,
-    "tipo": ""
+    "tipo": "Hoodies"
    },
    "mystery-longsleeve": {
     "disp": true,
@@ -41426,7 +41426,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "not-la-yet-dark-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Not LA Yet Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46146,5 +46146,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 10:21:29"
+ "ultimo_controllo": "2026-12-28 10:31:41"
 }
