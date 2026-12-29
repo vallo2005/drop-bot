@@ -3914,8 +3914,8 @@
     "s": 0
    },
    "211223361": {
-    "p": 39.99,
-    "s": 0
+    "p": 33.95,
+    "s": 15
    },
    "211223463": {
     "a": 19.99,
@@ -37399,7 +37399,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41494,7 +41494,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "not-la-yet-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Not LA Yet Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46214,5 +46214,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 09:51:27"
+ "ultimo_controllo": "2026-12-29 10:01:53"
 }
