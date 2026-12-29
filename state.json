@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -208,8 +207,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 45.99,
@@ -35515,7 +35514,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "broke-white-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Broke White Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -37384,7 +37383,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37426,7 +37425,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38840,7 +38839,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "jazmin-dark-red-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Jazmin Dark Red Jacket",
     "prezzo": 119.0,
     "saldo": false,
@@ -42914,7 +42913,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -45903,7 +45902,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -46241,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 15:52:04"
+ "ultimo_controllo": "2026-12-29 16:01:58"
 }
