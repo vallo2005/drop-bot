@@ -36202,7 +36202,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -38582,7 +38582,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "iconic-dark-grey-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Dark Grey T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -41403,7 +41403,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42901,7 +42901,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -46228,5 +46228,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 13:31:44"
+ "ultimo_controllo": "2026-12-29 13:41:24"
 }
