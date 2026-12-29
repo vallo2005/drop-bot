@@ -31658,6 +31658,13 @@
     "saldo": false,
     "tipo": "Headwear"
    },
+   "nude-varsity-cap-ss27-olive": {
+    "disp": true,
+    "nome": "Varsity Cap Green",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "Headwear"
+   },
    "offline-tee-brown": {
     "disp": false,
     "nome": "Nusa Tee Brown",
@@ -46189,5 +46196,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-28 23:51:29"
+ "ultimo_controllo": "2026-12-29 00:01:55"
 }
