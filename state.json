@@ -14067,7 +14067,7 @@
     "tipo": "Sweatpants woman"
    },
    "college-love-sweatpants-red": {
-    "disp": false,
+    "disp": true,
     "nome": "COLLEGE LOVE SWEATPANTS RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -32527,6 +32527,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "ranger-woman-sebago-pink-x-nude-project": {
+    "disp": true,
+    "nome": "Women's Ranger Nude Project x Sebago",
+    "prezzo": 269.0,
+    "saldo": false,
+    "tipo": "Footwear"
+   },
    "rari-knit-polo-brown": {
     "disp": true,
     "nome": "Es Vedra Knit Sweater Brown",
@@ -42584,7 +42591,7 @@
     "tipo": "Man T-Shirt Football"
    },
    "polar-brown-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Polar Brown Scarf",
     "prezzo": 69.0,
     "saldo": false,
@@ -46254,5 +46261,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 17:31:43"
+ "ultimo_controllo": "2026-12-29 17:41:28"
 }
