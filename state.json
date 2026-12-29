@@ -844,8 +844,8 @@
     "s": 20
    },
    "208895951": {
-    "p": 39.99,
-    "s": 48
+    "p": 69.99,
+    "s": 9
    },
    "208948264": {
     "p": 36.99,
@@ -42901,7 +42901,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -46228,5 +46228,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 13:01:53"
+ "ultimo_controllo": "2026-12-29 13:11:25"
 }
