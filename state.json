@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -35542,7 +35542,7 @@
     "tipo": "Man Shirt Longsleeved"
    },
    "broke-white-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Broke White Shirt",
     "prezzo": 95.0,
     "saldo": false,
@@ -37299,7 +37299,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37453,7 +37453,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38769,7 +38769,7 @@
     "tipo": "Man Sneaker Iconic"
    },
    "iconic-white-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic White T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46268,5 +46268,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 18:51:21"
+ "ultimo_controllo": "2026-12-29 19:01:53"
 }
