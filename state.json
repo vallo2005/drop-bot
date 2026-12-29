@@ -845,7 +845,7 @@
    },
    "208895951": {
     "p": 69.99,
-    "s": 0
+    "s": 9
    },
    "208948264": {
     "p": 36.99,
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -4291,8 +4291,8 @@
     "s": 0
    },
    "211320510": {
-    "p": 64.99,
-    "s": 24
+    "p": 85.99,
+    "s": 0
    },
    "211328754": {
     "p": 150.0,
@@ -26657,7 +26657,7 @@
     "tipo": "Knitwear"
    },
    "agneli-knitwear-bomber": {
-    "disp": true,
+    "disp": false,
     "nome": "Agneli Knit Bomber Jacket",
     "prezzo": 159.0,
     "saldo": false,
@@ -28154,7 +28154,7 @@
     "tipo": "Accessories"
    },
    "combo-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Art & Business Hoodie",
     "prezzo": 119.0,
     "saldo": false,
@@ -44635,7 +44635,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 16:21:23"
+ "ultimo_controllo": "2026-12-29 16:31:49"
 }
