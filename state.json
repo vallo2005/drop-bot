@@ -3203,8 +3203,8 @@
    },
    "211018068": {
     "a": 25.0,
-    "p": 49.99,
-    "s": 0
+    "p": 25.0,
+    "s": 50
    },
    "211018069": {
     "p": 49.99,
@@ -33143,7 +33143,7 @@
     "saldo": true
    },
    "spiritually-tee": {
-    "disp": true,
+    "disp": false,
     "nome": "Capital Tee",
     "prezzo": 54.0,
     "saldo": false,
@@ -46196,5 +46196,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 00:11:20"
+ "ultimo_controllo": "2026-12-29 00:21:21"
 }
