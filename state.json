@@ -34415,7 +34415,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -45958,7 +45958,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 16:51:22"
+ "ultimo_controllo": "2026-12-29 17:01:52"
 }
