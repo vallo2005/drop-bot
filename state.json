@@ -23944,7 +23944,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -37110,7 +37110,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-grey-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Grey Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41415,7 +41415,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43487,7 +43487,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -45524,7 +45524,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "tobacco-duffle-bag": {
-    "disp": false,
+    "disp": true,
     "nome": "Tobacco Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -45958,7 +45958,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 17:01:52"
+ "ultimo_controllo": "2026-12-29 17:11:22"
 }
