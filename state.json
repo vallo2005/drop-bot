@@ -20087,7 +20087,7 @@
     "tipo": "Zip Hoodies"
    },
    "overcut-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "OVERCUT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -34443,7 +34443,7 @@
     "tipo": "Woman Jacket Basic 2"
    },
    "alana-blue-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Alana Blue Pants",
     "prezzo": 109.0,
     "saldo": false,
@@ -36165,7 +36165,7 @@
     "tipo": "Woman Skirt Standard"
    },
    "chameleon-dark-red-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Chameleon Dark Red T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -40413,6 +40413,13 @@
     "saldo": false,
     "tipo": "Man Duffle"
    },
+   "monogram-brown-laptop-case": {
+    "disp": true,
+    "nome": "Monogram Brown Laptop Case",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Laptop Case"
+   },
    "monogram-brown-sneaker": {
     "disp": true,
     "nome": "Monogram Brown Sneaker",
@@ -40511,12 +40518,47 @@
     "saldo": false,
     "tipo": "Man Beanie"
    },
+   "monogram-pink-duffle-bag": {
+    "disp": true,
+    "nome": "Monogram Pink Duffle Bag",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Man Duffle"
+   },
+   "monogram-pink-laptop-case": {
+    "disp": true,
+    "nome": "Monogram Pink Laptop Case",
+    "prezzo": 65.0,
+    "saldo": false,
+    "tipo": "Man Laptop Case"
+   },
    "monogram-pink-sneaker": {
     "disp": true,
     "nome": "Monogram Pink Sneaker",
     "prezzo": 139.0,
     "saldo": false,
     "tipo": "Man Sneaker Raw"
+   },
+   "monogram-pink-wallet": {
+    "disp": true,
+    "nome": "Monogram Pink Wallet",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Wallet 3"
+   },
+   "monogram-red-duffle-bag": {
+    "disp": true,
+    "nome": "Monogram Red Duffle Bag",
+    "prezzo": 159.0,
+    "saldo": false,
+    "tipo": "Man Duffle"
+   },
+   "monogram-red-wallet": {
+    "disp": true,
+    "nome": "Monogram Red Wallet",
+    "prezzo": 49.0,
+    "saldo": false,
+    "tipo": "Man Wallet 3"
    },
    "monogram-shell-beige-pants": {
     "disp": true,
@@ -42948,7 +42990,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-pop-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44572,7 +44614,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46268,5 +46310,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 19:51:21"
+ "ultimo_controllo": "2026-12-29 20:01:55"
 }
