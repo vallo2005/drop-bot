@@ -3654,8 +3654,8 @@
     "s": 37
    },
    "211133299": {
-    "p": 74.99,
-    "s": 0
+    "p": 54.99,
+    "s": 27
    },
    "211133395": {
     "p": 49.99,
@@ -42901,7 +42901,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43202,7 +43202,7 @@
     "tipo": "Man T-Shirt Fitted"
    },
    "romantico-ecru-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Romantico Ecru Knit Zipper",
     "prezzo": 89.0,
     "saldo": false,
@@ -46214,5 +46214,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 09:11:24"
+ "ultimo_controllo": "2026-12-29 09:21:26"
 }
