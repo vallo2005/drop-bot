@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 76.99,
+    "p": 69.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -36172,7 +36172,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "chamise-checkered-burgundy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Chamise Checkered Burgundy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -39553,7 +39553,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41919,7 +41919,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "original-pink-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Original Pink Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43795,7 +43795,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -45552,7 +45552,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "tobacco-duffle-bag": {
-    "disp": true,
+    "disp": false,
     "nome": "Tobacco Duffle Bag",
     "prezzo": 159.0,
     "saldo": false,
@@ -46268,5 +46268,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 19:41:22"
+ "ultimo_controllo": "2026-12-29 19:51:21"
 }
