@@ -41429,7 +41429,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "nohole-burgundy-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Nohole Burgundy Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -43837,7 +43837,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46310,5 +46310,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 20:51:21"
+ "ultimo_controllo": "2026-12-29 21:02:00"
 }
