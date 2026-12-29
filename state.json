@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -37091,7 +37091,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41508,7 +41508,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "not-la-yet-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Not LA Yet Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -43475,7 +43475,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46228,5 +46228,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 13:41:24"
+ "ultimo_controllo": "2026-12-29 13:51:30"
 }
