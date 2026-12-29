@@ -29424,7 +29424,7 @@
     "saldo": true
    },
    "ibiza-mansion-cap-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "Mansion Cap Brown",
     "prezzo": 54.0,
     "saldo": false,
@@ -46268,5 +46268,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 18:11:26"
+ "ultimo_controllo": "2026-12-29 18:21:22"
 }
