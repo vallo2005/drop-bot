@@ -845,7 +845,7 @@
    },
    "208895951": {
     "p": 69.99,
-    "s": 0
+    "s": 9
    },
    "208948264": {
     "p": 36.99,
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -38671,7 +38671,7 @@
     "tipo": "Man Socks Pack"
    },
    "iconic-pink-and-brown-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Pink and Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -42927,7 +42927,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44558,7 +44558,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -45986,7 +45986,7 @@
     "tipo": "Man Denim Jumbo"
    },
    "weeb-blue-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Weeb Blue Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 15:11:22"
+ "ultimo_controllo": "2026-12-29 15:21:27"
 }
