@@ -2348,8 +2348,8 @@
     "s": 0
    },
    "210686244": {
-    "p": 96.0,
-    "s": 20
+    "p": 120.0,
+    "s": 0
    },
    "210694324": {
     "p": 54.99,
@@ -3337,8 +3337,8 @@
     "s": 36
    },
    "211018793": {
-    "p": 39.95,
-    "s": 20
+    "p": 49.99,
+    "s": 0
    },
    "211018818": {
     "p": 36.99,
@@ -3809,8 +3809,8 @@
     "s": 0
    },
    "211157994": {
-    "p": 59.99,
-    "s": 25
+    "p": 69.99,
+    "s": 13
    },
    "211158120": {
     "p": 119.99,
@@ -23368,7 +23368,7 @@
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -44447,7 +44447,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "social-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Social Navy Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46206,5 +46206,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 06:31:38"
+ "ultimo_controllo": "2026-12-29 06:41:28"
 }
