@@ -845,7 +845,7 @@
    },
    "208895951": {
     "p": 69.99,
-    "s": 9
+    "s": 0
    },
    "208948264": {
     "p": 36.99,
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -13978,6 +13978,20 @@
    "coldcult-cap-green-1": {
     "disp": true,
     "nome": "COLDCULT CAP GREEN",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Cap"
+   },
+   "coldcult-cap-leopard": {
+    "disp": true,
+    "nome": "COLDCULT CAP LEOPARD",
+    "prezzo": 39.0,
+    "saldo": false,
+    "tipo": "Cap"
+   },
+   "coldcult-cap-red-tartan": {
+    "disp": true,
+    "nome": "COLDCULT CAP RED TARTAN",
     "prezzo": 39.0,
     "saldo": false,
     "tipo": "Cap"
@@ -46240,5 +46254,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 17:21:23"
+ "ultimo_controllo": "2026-12-29 17:31:43"
 }
