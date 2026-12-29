@@ -37271,7 +37271,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37425,7 +37425,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38209,7 +38209,7 @@
     "tipo": "Man Sandals"
    },
    "gvs-burgundy-swimpants": {
-    "disp": false,
+    "disp": true,
     "nome": "GVS Burgundy Swimpants",
     "prezzo": 75.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 14:21:27"
+ "ultimo_controllo": "2026-12-29 14:31:38"
 }
