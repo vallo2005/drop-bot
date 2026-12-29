@@ -32527,6 +32527,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "ranger-sebago-pink-x-nude-project": {
+    "disp": true,
+    "nome": "Men's Ranger Nude Project x Sebago",
+    "prezzo": 269.0,
+    "saldo": false,
+    "tipo": "Footwear"
+   },
    "ranger-woman-sebago-pink-x-nude-project": {
     "disp": true,
     "nome": "Women's Ranger Nude Project x Sebago",
@@ -35997,7 +36004,7 @@
     "tipo": "Man Duffle"
    },
    "carpet-green-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Carpet Green Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -37292,7 +37299,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44194,7 +44201,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46261,5 +46268,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 17:41:28"
+ "ultimo_controllo": "2026-12-29 17:51:23"
 }
