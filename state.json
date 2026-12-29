@@ -79,6 +79,7 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
+  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -25718,6 +25719,18 @@
     "prezzo": 99.0,
     "saldo": false
    },
+   "lucky-gili-squared-boxers": {
+    "disp": true,
+    "nome": "Lucky Gili Squared Boxers",
+    "prezzo": 49.0,
+    "saldo": false
+   },
+   "lucky-striped-boxers": {
+    "disp": true,
+    "nome": "Lucky Striped Boxers",
+    "prezzo": 49.0,
+    "saldo": false
+   },
    "luk-forest-long-sleeve": {
     "disp": true,
     "nome": "Luk Forest Long Sleeve",
@@ -37259,7 +37272,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42915,7 +42928,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44749,7 +44762,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -46228,5 +46241,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 14:01:56"
+ "ultimo_controllo": "2026-12-29 14:12:01"
 }
