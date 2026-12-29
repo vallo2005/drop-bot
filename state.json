@@ -23944,7 +23944,7 @@
     "tipo": "Hoodies"
    },
    "trtn-distress-curved-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TARTAN CURVED LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -37271,7 +37271,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41415,7 +41415,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -42920,14 +42920,14 @@
     "tipo": "Man Longsleeve Standard"
    },
    "raw-pop-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -43487,7 +43487,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 15:31:39"
+ "ultimo_controllo": "2026-12-29 15:41:26"
 }
