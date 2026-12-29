@@ -42838,7 +42838,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-dark-puffer-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Dark Puffer Jacket",
     "prezzo": 199.0,
     "saldo": false,
@@ -45932,7 +45932,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46214,5 +46214,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 08:21:21"
+ "ultimo_controllo": "2026-12-29 08:31:40"
 }
