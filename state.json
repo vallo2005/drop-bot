@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -38699,7 +38699,7 @@
     "tipo": "Man Socks Pack"
    },
    "iconic-pink-and-brown-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Pink and Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -41107,7 +41107,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -43557,7 +43557,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46310,5 +46310,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 23:02:00"
+ "ultimo_controllo": "2026-12-29 23:11:22"
 }
