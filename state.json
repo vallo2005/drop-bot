@@ -845,7 +845,7 @@
    },
    "208895951": {
     "p": 69.99,
-    "s": 9
+    "s": 0
    },
    "208948264": {
     "p": 36.99,
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -40876,7 +40876,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "new-age-navy-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "New Age Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -44635,7 +44635,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -44768,7 +44768,7 @@
     "tipo": "Man Sweatshirt Standard"
    },
    "sport-tech-green-tank-top": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Tech Green Tank Top",
     "prezzo": 55.0,
     "saldo": false,
@@ -45727,7 +45727,7 @@
     "tipo": "Man Belt"
    },
    "trunk-dark-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Trunk Dark T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46240,5 +46240,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 16:31:49"
+ "ultimo_controllo": "2026-12-29 16:41:25"
 }
