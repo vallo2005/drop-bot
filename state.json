@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -23643,7 +23643,7 @@
     "tipo": "Camisas manga corta"
    },
    "thermal-longsleeve-tee-black": {
-    "disp": true,
+    "disp": false,
     "nome": "THERMAL LONGSLEEVE TEE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -34947,7 +34947,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "barcelona-pink-longsleeve": {
-    "disp": true,
+    "disp": false,
     "nome": "Barcelona Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -35171,7 +35171,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -37453,7 +37453,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -39259,7 +39259,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "latte-zipper-light-blue-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "Latte Zipper Light Blue Knit",
     "prezzo": 109.0,
     "saldo": false,
@@ -39553,7 +39553,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "lizzie-ecru-camo-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Lizzie Ecru Camo Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46310,5 +46310,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-29 20:11:27"
+ "ultimo_controllo": "2026-12-29 20:21:27"
 }
