@@ -3247,7 +3247,7 @@
     "s": 0
    },
    "211018141": {
-    "p": 47.99,
+    "p": 47.95,
     "s": 20
    },
    "211018147": {
@@ -3390,8 +3390,8 @@
    },
    "211019049": {
     "a": 28.0,
-    "p": 33.99,
-    "s": 15
+    "p": 28.0,
+    "s": 30
    },
    "211019057": {
     "p": 49.99,
@@ -6550,7 +6550,7 @@
     "s": 26
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -38688,7 +38688,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "iconic-dark-grey-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic Dark Grey T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46376,5 +46376,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 21:01:57"
+ "ultimo_controllo": "2026-12-30 21:11:22"
 }
