@@ -14075,7 +14075,7 @@
     "tipo": "Sweatpants woman"
    },
    "college-love-sweatpants-red": {
-    "disp": true,
+    "disp": false,
     "nome": "COLLEGE LOVE SWEATPANTS RED",
     "prezzo": 79.0,
     "saldo": false,
@@ -16077,7 +16077,7 @@
     "tipo": "Camisetas manga larga"
    },
    "dream-hoodie-light-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "DREAM HOODIE LIGHT GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -22531,7 +22531,7 @@
     "tipo": "Hoodies"
    },
    "starlight-hoodie-heather-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -23406,7 +23406,7 @@
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -35249,7 +35249,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": true,
+    "disp": false,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -37944,7 +37944,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "fourfive-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Fourfive Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38091,7 +38091,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": false,
+    "disp": true,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -38777,7 +38777,7 @@
     "tipo": "Man Sneaker Iconic"
    },
    "iconic-white-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Iconic White T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -41115,7 +41115,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -41598,7 +41598,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "not-la-yet-dark-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Not LA Yet Black T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -42648,7 +42648,7 @@
     "tipo": "Man T-Shirt Football"
    },
    "polar-brown-scarf": {
-    "disp": true,
+    "disp": false,
     "nome": "Polar Brown Scarf",
     "prezzo": 69.0,
     "saldo": false,
@@ -44251,7 +44251,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "sign-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sign Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44713,7 +44713,7 @@
     "tipo": "Man Scarf"
    },
    "speck-dark-beanie": {
-    "disp": true,
+    "disp": false,
     "nome": "Speck Dark Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -45798,7 +45798,7 @@
     "tipo": "Man Belt"
    },
    "truelove-pink-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Truelove Pink Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 09:51:21"
+ "ultimo_controllo": "2026-12-30 10:01:53"
 }
