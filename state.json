@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -22528,7 +22528,7 @@
     "tipo": "Beanie"
    },
    "starlight-hoodie-black": {
-    "disp": false,
+    "disp": true,
     "nome": "STARLIGHT HOODIE BLACK",
     "prezzo": 89.0,
     "saldo": false,
@@ -28523,6 +28523,20 @@
     "saldo": false,
     "tipo": "Outdoor"
    },
+   "dakar-tee-ash": {
+    "disp": true,
+    "nome": "Dakar Tee Ash",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
+   "dakar-tee-grey-melange": {
+    "disp": true,
+    "nome": "Dakar Tee Grey Melange",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "dakota-windbreaker-blue": {
     "disp": false,
     "nome": "Milestones Windbreaker Jacket Lilac",
@@ -31031,6 +31045,13 @@
     "saldo": false,
     "tipo": "T-Shirt"
    },
+   "lucas-tee-navy": {
+    "disp": true,
+    "nome": "Lucas Tee Navy",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "lucas-tee-pink": {
     "disp": true,
     "nome": "Lucas Tee Pink",
@@ -33008,6 +33029,13 @@
     "saldo": false,
     "tipo": ""
    },
+   "shift-tee-black": {
+    "disp": true,
+    "nome": "Shift Tee Black",
+    "prezzo": 54.0,
+    "saldo": false,
+    "tipo": "T-Shirt"
+   },
    "shift-tee-white": {
     "disp": true,
     "nome": "Shift Tee White",
@@ -33642,6 +33670,13 @@
     "prezzo": 79.0,
     "saldo": false,
     "tipo": "T-Shirt"
+   },
+   "the-associate-hoodie": {
+    "disp": true,
+    "nome": "The Associate Hoodie Grey",
+    "prezzo": 119.0,
+    "saldo": false,
+    "tipo": "Hoodie"
    },
    "the-director-cap-green": {
     "disp": true,
@@ -37339,7 +37374,7 @@
     "tipo": "Woman Pants Basic"
    },
    "double-navy-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Navy Blue Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -38102,7 +38137,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -46329,5 +46364,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 13:41:26"
+ "ultimo_controllo": "2026-12-30 13:51:23"
 }
