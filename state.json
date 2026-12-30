@@ -23410,7 +23410,7 @@
     "tipo": "Sweatpants"
    },
    "take-a-peak-zip-hoodie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "TAKE A PEAK ZIP HOODIE BLACK",
     "prezzo": 95.0,
     "saldo": false,
@@ -36051,7 +36051,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "carrera-blue-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Carrera Blue Jacket",
     "prezzo": 139.0,
     "saldo": false,
@@ -37542,7 +37542,7 @@
     "tipo": "Man Tailoring"
    },
    "essence-black-windbreaker": {
-    "disp": false,
+    "disp": true,
     "nome": "Essence Black Windbreaker",
     "prezzo": 129.0,
     "saldo": false,
@@ -43856,7 +43856,7 @@
     "tipo": "Man Hoodie Zipped"
    },
    "scff-navy-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Scff Navy Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46329,5 +46329,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 13:31:44"
+ "ultimo_controllo": "2026-12-30 13:41:26"
 }
