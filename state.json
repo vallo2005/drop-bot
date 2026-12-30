@@ -41115,7 +41115,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -43866,7 +43866,7 @@
     "tipo": "Man Sandals"
    },
    "scff-red-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Scff Red Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46036,7 +46036,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 10:51:20"
+ "ultimo_controllo": "2026-12-30 11:01:59"
 }
