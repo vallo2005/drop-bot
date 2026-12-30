@@ -35190,7 +35190,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -43016,7 +43016,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44647,7 +44647,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Sour Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44850,7 +44850,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "sport-tech-ecru-swearshirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Sport Tech Ecru Sweatshirt",
     "prezzo": 79.0,
     "saldo": false,
@@ -46329,5 +46329,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 12:01:56"
+ "ultimo_controllo": "2026-12-30 12:11:18"
 }
