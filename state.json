@@ -45976,7 +45976,7 @@
     "tipo": "Man Trench"
    },
    "ving-blue-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Ving Navy Longsleeve",
     "prezzo": 59.0,
     "saldo": false,
@@ -46314,5 +46314,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 05:51:22"
+ "ultimo_controllo": "2026-12-30 06:01:54"
 }
