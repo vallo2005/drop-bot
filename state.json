@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 2,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -3403,8 +3402,8 @@
     "s": 30
    },
    "211035709": {
-    "p": 62.99,
-    "s": 0
+    "p": 54.99,
+    "s": 13
    },
    "211035728": {
     "a": 16.99,
@@ -6300,7 +6299,7 @@
     "s": 0
    },
    "211852916": {
-    "p": 59.99,
+    "p": 52.99,
     "s": 0
    },
    "211852924": {
@@ -34956,7 +34955,7 @@
     "tipo": "Man Polo Shortsleeved"
    },
    "barcelona-pink-longsleeve": {
-    "disp": false,
+    "disp": true,
     "nome": "Barcelona Pink Longsleeve",
     "prezzo": 65.0,
     "saldo": false,
@@ -39268,7 +39267,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "latte-zipper-light-blue-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Latte Zipper Light Blue Knit",
     "prezzo": 109.0,
     "saldo": false,
@@ -41109,7 +41108,7 @@
     "tipo": "Woman Top Standard"
    },
    "new-laurent-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "New Laurent Grey Knit",
     "prezzo": 69.0,
     "saldo": false,
@@ -44623,7 +44622,7 @@
     "tipo": "Man Pants Denim"
    },
    "sour-dark-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Sour Dark Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46037,7 +46036,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46319,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 08:11:58"
+ "ultimo_controllo": "2026-12-30 08:21:27"
 }
