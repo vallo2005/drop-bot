@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 76.99,
+    "p": 69.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -20954,7 +20954,7 @@
     "tipo": "Hoodies"
    },
    "riding-club-longsleeve-black": {
-    "disp": false,
+    "disp": true,
     "nome": "RIDING CLUB LONGSLEEVE BLACK",
     "prezzo": 59.0,
     "saldo": false,
@@ -36304,7 +36304,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": false,
+    "disp": true,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -46372,5 +46372,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 20:01:55"
+ "ultimo_controllo": "2026-12-30 20:11:23"
 }
