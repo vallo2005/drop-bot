@@ -37357,7 +37357,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37469,7 +37469,7 @@
     "tipo": "Woman Underwear Top"
    },
    "effortless-black-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Effortless Black Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -37511,7 +37511,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "effortless-navy-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Effortless Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -41368,7 +41368,7 @@
     "tipo": "Man Cap"
    },
    "night-black-wallet": {
-    "disp": true,
+    "disp": false,
     "nome": "Night Black Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -46368,5 +46368,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 17:11:22"
+ "ultimo_controllo": "2026-12-30 17:21:28"
 }
