@@ -1,7 +1,7 @@
 {
  "capi": {
   "54102612214088": {
-   "disp": false,
+   "disp": true,
    "prezzo": 109.0,
    "sotto_max": false
   },
@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -208,8 +207,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 39.99,
-    "s": 0
+    "p": 30.99,
+    "s": 24
    },
    "206530672": {
     "p": 45.99,
@@ -3188,6 +3187,10 @@
    "211009225": {
     "p": 129.99,
     "s": 25
+   },
+   "211009253": {
+    "p": 119.99,
+    "s": 17
    },
    "211009287": {
     "p": 144.0,
@@ -6535,7 +6538,7 @@
     "s": 26
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -37136,7 +37139,7 @@
     "tipo": "Man Knitwear Zipped"
    },
    "delorette-brown-knit-zipper": {
-    "disp": false,
+    "disp": true,
     "nome": "Delorette Brown Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -43002,7 +43005,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46315,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 07:12:14"
+ "ultimo_controllo": "2026-12-30 07:21:20"
 }
