@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 76.99,
+    "p": 69.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 6
+    "s": 0
    },
    "209358700": {
     "p": 30.99,
@@ -3247,7 +3247,7 @@
     "s": 0
    },
    "211018141": {
-    "p": 47.99,
+    "p": 47.95,
     "s": 20
    },
    "211018147": {
@@ -3390,8 +3390,8 @@
    },
    "211019049": {
     "a": 28.0,
-    "p": 33.99,
-    "s": 15
+    "p": 28.0,
+    "s": 30
    },
    "211019057": {
     "p": 49.99,
@@ -6550,7 +6550,7 @@
     "s": 26
    },
    "211887721": {
-    "p": 108.99,
+    "p": 79.99,
     "s": 0
    },
    "211887833": {
@@ -15960,7 +15960,7 @@
     "tipo": "Zip Hoodies woman"
    },
    "double-check-zip-hoodie-pink": {
-    "disp": true,
+    "disp": false,
     "nome": "DOUBLE CHECK ZIP HOODIE PINK",
     "prezzo": 79.0,
     "saldo": false,
@@ -41173,7 +41173,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46376,5 +46376,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 21:41:24"
+ "ultimo_controllo": "2026-12-30 21:51:22"
 }
