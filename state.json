@@ -35190,7 +35190,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "bentley-navy-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Bentley Navy Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -36149,7 +36149,7 @@
     "tipo": "Man Polo Longsleeved"
    },
    "casona-green-beanie": {
-    "disp": false,
+    "disp": true,
     "nome": "Casona Green Beanie",
     "prezzo": 39.0,
     "saldo": false,
@@ -46324,10 +46324,10 @@
  "quota_saldi": {
   "https://5mc2.com": 2,
   "https://8rb4.com": 24,
-  "https://coldcultureworldwide.com": 3,
+  "https://coldcultureworldwide.com": 4,
   "https://emestudios.com/it/it": 1,
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 12:11:18"
+ "ultimo_controllo": "2026-12-30 12:21:24"
 }
