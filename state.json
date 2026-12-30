@@ -10159,7 +10159,7 @@
     "tipo": ""
    },
    "red-velvet-college-zip-up-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "College Zip-Up Knit",
     "prezzo": 129.0,
     "saldo": false,
@@ -21586,7 +21586,7 @@
     "tipo": "Beanie"
    },
    "script-beanie-grey": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE GREY",
     "prezzo": 35.0,
     "saldo": false,
@@ -39435,7 +39435,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "leo-yellow-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Leo Yellow Polo",
     "prezzo": 69.0,
     "saldo": false,
@@ -41353,7 +41353,7 @@
     "tipo": "Woman Shirt Standard"
    },
    "night-white-wallet": {
-    "disp": false,
+    "disp": true,
     "nome": "Night White Wallet",
     "prezzo": 55.0,
     "saldo": false,
@@ -42228,7 +42228,7 @@
     "tipo": "Man Jewelry Necklace"
    },
    "peach-red-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Peach Red Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 09:31:44"
+ "ultimo_controllo": "2026-12-30 09:41:23"
 }
