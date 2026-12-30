@@ -35249,7 +35249,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -46036,7 +46036,7 @@
     "tipo": "Man Tank Top"
    },
    "warm-grey-melange-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Warm Grey Melange Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 09:41:23"
+ "ultimo_controllo": "2026-12-30 09:51:21"
 }
