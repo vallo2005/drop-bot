@@ -3219,8 +3219,8 @@
    },
    "211018068": {
     "a": 25.0,
-    "p": 25.0,
-    "s": 50
+    "p": 49.99,
+    "s": 0
    },
    "211018069": {
     "p": 49.99,
@@ -3345,8 +3345,8 @@
     "s": 36
    },
    "211018793": {
-    "p": 39.95,
-    "s": 20
+    "p": 49.99,
+    "s": 0
    },
    "211018818": {
     "p": 36.99,
@@ -38472,7 +38472,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -38556,7 +38556,7 @@
     "tipo": "Man Belt"
    },
    "iconic-blue-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Blue Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38626,7 +38626,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "iconic-dark-grey-t-shirt": {
-    "disp": false,
+    "disp": true,
     "nome": "Iconic Dark Grey T-shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46314,5 +46314,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 06:51:22"
+ "ultimo_controllo": "2026-12-30 07:01:57"
 }
