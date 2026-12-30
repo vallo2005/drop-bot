@@ -207,8 +207,8 @@
     "s": 0
    },
    "206502494": {
-    "p": 30.99,
-    "s": 24
+    "p": 39.99,
+    "s": 0
    },
    "206530672": {
     "p": 45.99,
@@ -5224,8 +5224,8 @@
     "s": 0
    },
    "211543204": {
-    "p": 33.99,
-    "s": 0
+    "p": 28.99,
+    "s": 15
    },
    "211546215": {
     "p": 48.99,
@@ -21565,7 +21565,7 @@
     "tipo": "Bolsos"
    },
    "script-beanie-beige": {
-    "disp": true,
+    "disp": false,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -44951,7 +44951,7 @@
     "tipo": "Man Socks"
    },
    "starship-ag-necklace": {
-    "disp": true,
+    "disp": false,
     "nome": "Starship AG Necklace",
     "prezzo": 65.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 09:21:23"
+ "ultimo_controllo": "2026-12-30 09:31:44"
 }
