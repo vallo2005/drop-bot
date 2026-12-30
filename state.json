@@ -21565,7 +21565,7 @@
     "tipo": "Bolsos"
    },
    "script-beanie-beige": {
-    "disp": false,
+    "disp": true,
     "nome": "SCRIPT BEANIE BEIGE",
     "prezzo": 35.0,
     "saldo": false,
@@ -34598,7 +34598,7 @@
     "tipo": "Woman Top Standard"
    },
    "andy-green-polo": {
-    "disp": false,
+    "disp": true,
     "nome": "Andy Green Polo",
     "prezzo": 65.0,
     "saldo": false,
@@ -35249,7 +35249,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -37307,7 +37307,7 @@
     "tipo": "Man Longsleeve Standard"
    },
    "double-light-grey-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Double Light Grey Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -38091,7 +38091,7 @@
     "tipo": "Man Tech Sporty/pijamero"
    },
    "globe-grey-melange-sweatpants-1": {
-    "disp": true,
+    "disp": false,
     "nome": "Globe Grey Melange Sweatpants",
     "prezzo": 89.0,
     "saldo": false,
@@ -46318,5 +46318,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 10:01:53"
+ "ultimo_controllo": "2026-12-30 10:11:21"
 }
