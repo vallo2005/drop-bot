@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -22535,7 +22535,7 @@
     "tipo": "Hoodies"
    },
    "starlight-hoodie-heather-grey": {
-    "disp": true,
+    "disp": false,
     "nome": "STARLIGHT HOODIE HEATHER GREY",
     "prezzo": 89.0,
     "saldo": false,
@@ -41539,7 +41539,7 @@
     "tipo": "Man Shirt Shortsleeved"
    },
    "not-double-leopard-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Not Double Leopard Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44773,7 +44773,7 @@
     "tipo": "Man Belt Standard"
    },
    "speck-dark-scarf": {
-    "disp": false,
+    "disp": true,
     "nome": "Speck Dark Scarf",
     "prezzo": 49.0,
     "saldo": false,
@@ -46364,5 +46364,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 14:51:23"
+ "ultimo_controllo": "2026-12-30 15:01:55"
 }
