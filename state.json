@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -34637,7 +34637,7 @@
     "tipo": "Man Tank Top Premium"
    },
    "animal-green-hoodie": {
-    "disp": true,
+    "disp": false,
     "nome": "Animal Green Hoodie",
     "prezzo": 95.0,
     "saldo": false,
@@ -36261,7 +36261,7 @@
     "tipo": "Man Pants Denim"
    },
    "check-ecru-pants": {
-    "disp": true,
+    "disp": false,
     "nome": "Check Ecru Pants",
     "prezzo": 99.0,
     "saldo": false,
@@ -37066,7 +37066,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "date-grey-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "Date Grey Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -42841,7 +42841,7 @@
     "tipo": "Man Cap"
    },
    "rattler-brown-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -46329,5 +46329,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-30 11:41:22"
+ "ultimo_controllo": "2026-12-30 11:51:28"
 }
