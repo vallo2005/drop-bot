@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 76.99,
+    "p": 69.99,
     "s": 0
    },
    "208948264": {
@@ -1452,8 +1452,8 @@
     "s": 42
    },
    "209492601": {
-    "p": 99.9,
-    "s": 0
+    "p": 74.99,
+    "s": 25
    },
    "209520547": {
     "p": 20.99,
@@ -38053,7 +38053,7 @@
     "tipo": "Man Shorts Denim"
    },
    "furby-camo-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "Furby Camo Zipper",
     "prezzo": 95.0,
     "saldo": false,
@@ -38543,7 +38543,7 @@
     "tipo": "Man Pants Denim"
    },
    "hp-navy-knit": {
-    "disp": false,
+    "disp": true,
     "nome": "HP Navy Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -43072,7 +43072,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "raw-pop-green-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Raw Pop Green Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 08:51:22"
+ "ultimo_controllo": "2026-12-31 09:01:54"
 }
