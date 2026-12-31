@@ -844,7 +844,7 @@
     "s": 20
    },
    "208895951": {
-    "p": 69.99,
+    "p": 76.99,
     "s": 0
    },
    "208948264": {
@@ -1292,7 +1292,7 @@
    "209358599": {
     "a": 23.99,
     "p": 49.99,
-    "s": 0
+    "s": 6
    },
    "209358700": {
     "p": 30.99,
@@ -3362,8 +3362,8 @@
     "s": 36
    },
    "211018793": {
-    "p": 49.99,
-    "s": 0
+    "p": 39.95,
+    "s": 20
    },
    "211018818": {
     "p": 36.99,
@@ -41182,7 +41182,7 @@
     "tipo": "Woman Knitwear Standard"
    },
    "new-light-dark-buzz-knit-zipper": {
-    "disp": true,
+    "disp": false,
     "nome": "New Light Dark Buzz Knit Zipper",
     "prezzo": 109.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 15:41:16"
+ "ultimo_controllo": "2026-12-31 15:51:19"
 }
