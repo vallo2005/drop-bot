@@ -79,7 +79,6 @@
  "chat_id": "6627528923",
  "chiusi": {},
  "errori": {
-  "https://www.asos.com/it/uomo/maglie-e-cardigan/cat/?cid=7617": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p02949759.html": 1,
   "https://www.zara.com/it/it/cappotto-relaxed-fit-misto-lana-p08281615.html": 1,
   "https://www.zara.com/it/it/uomo-maglieria-l681.html": 1
@@ -1444,8 +1443,9 @@
     "s": 18
    },
    "209491749": {
-    "p": 69.99,
-    "s": 22
+    "a": 39.99,
+    "p": 39.99,
+    "s": 56
    },
    "209492221": {
     "p": 69.99,
@@ -3256,7 +3256,7 @@
     "s": 0
    },
    "211018141": {
-    "p": 47.99,
+    "p": 47.95,
     "s": 20
    },
    "211018147": {
@@ -3399,8 +3399,8 @@
    },
    "211019049": {
     "a": 28.0,
-    "p": 33.99,
-    "s": 15
+    "p": 28.0,
+    "s": 30
    },
    "211019057": {
     "p": 49.99,
@@ -43632,7 +43632,7 @@
     "tipo": "Man Hoodie Standard"
    },
    "safari-brown-hoodie": {
-    "disp": false,
+    "disp": true,
     "nome": "Safari Brown Hoodie",
     "prezzo": 89.0,
     "saldo": false,
@@ -44024,7 +44024,7 @@
     "tipo": "Man Small Pieces"
    },
    "sea-ag-bracelet": {
-    "disp": false,
+    "disp": true,
     "nome": "Sea AG Bracelet",
     "prezzo": 59.0,
     "saldo": false,
@@ -45865,7 +45865,7 @@
     "tipo": "Man Belt"
    },
    "truelove-pink-belt": {
-    "disp": false,
+    "disp": true,
     "nome": "Truelove Pink Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 07:32:20"
+ "ultimo_controllo": "2026-12-31 07:41:26"
 }
