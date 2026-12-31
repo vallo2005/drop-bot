@@ -24621,7 +24621,7 @@
     "tipo": "Camisetas manga corta"
    },
    "wave-beanie-black": {
-    "disp": true,
+    "disp": false,
     "nome": "WAVE BEANIE BLACK",
     "prezzo": 35.0,
     "saldo": false,
@@ -35316,7 +35316,7 @@
     "tipo": "Man Jacket Basic"
    },
    "bimbobox-dark-green-jacket": {
-    "disp": false,
+    "disp": true,
     "nome": "Bimbobox Dark Green Jacket",
     "prezzo": 105.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 10:21:22"
+ "ultimo_controllo": "2026-12-31 10:31:42"
 }
