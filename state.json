@@ -15962,7 +15962,7 @@
     "tipo": "Cap"
    },
    "double-check-zip-hoodie-brown": {
-    "disp": true,
+    "disp": false,
     "nome": "DOUBLE CHECK ZIP HOODIE BROWN",
     "prezzo": 79.0,
     "saldo": false,
@@ -41532,7 +41532,7 @@
     "tipo": "Man Knitwear Standard"
    },
    "north-dark-quarter-zip-knit": {
-    "disp": true,
+    "disp": false,
     "nome": "North Dark Quarter Zip Knit",
     "prezzo": 99.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 10:01:52"
+ "ultimo_controllo": "2026-12-31 10:11:19"
 }
