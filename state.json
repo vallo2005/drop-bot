@@ -42897,7 +42897,7 @@
     "tipo": "Man Cap"
    },
    "rattler-brown-belt": {
-    "disp": true,
+    "disp": false,
     "nome": "Rattler Brown Belt",
     "prezzo": 49.0,
     "saldo": false,
@@ -44101,7 +44101,7 @@
     "tipo": "Woman Shirt Basic"
    },
    "semi-burgundy-crewneck": {
-    "disp": true,
+    "disp": false,
     "nome": "Semi Burgundy Crewneck",
     "prezzo": 79.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2026-12-31 14:01:47"
+ "ultimo_controllo": "2026-12-31 14:11:23"
 }
