@@ -2675,8 +2675,8 @@
     "s": 17
    },
    "210885522": {
-    "p": 44.99,
-    "s": 25
+    "p": 59.99,
+    "s": 0
    },
    "210885550": {
     "p": 49.99,
@@ -29581,7 +29581,7 @@
     "tipo": "Shirt"
    },
    "isla-shirt-navy-stripes": {
-    "disp": true,
+    "disp": false,
     "nome": "Menorca Shirt Baby Blue",
     "prezzo": 119.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2027-01-01 21:21:14"
+ "ultimo_controllo": "2027-01-01 21:31:32"
 }
