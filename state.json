@@ -36289,7 +36289,7 @@
     "tipo": "Man Cap"
    },
    "chance-navy-cap": {
-    "disp": true,
+    "disp": false,
     "nome": "Chance Dark Cap",
     "prezzo": 39.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2027-01-01 20:51:16"
+ "ultimo_controllo": "2027-01-01 21:01:44"
 }
