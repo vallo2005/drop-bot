@@ -39369,7 +39369,7 @@
     "tipo": "Man Jewelry Bracelet"
    },
    "lava-ag-ring": {
-    "disp": true,
+    "disp": false,
     "nome": "Lava AG Ring",
     "prezzo": 49.0,
     "saldo": false,
@@ -44031,7 +44031,7 @@
     "tipo": "Man Jewelry Bracelet"
    },
    "sea-ag-ring": {
-    "disp": true,
+    "disp": false,
     "nome": "Sea AG Ring",
     "prezzo": 49.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2027-01-01 06:21:18"
+ "ultimo_controllo": "2027-01-01 06:31:33"
 }
