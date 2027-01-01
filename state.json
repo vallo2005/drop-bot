@@ -37465,7 +37465,7 @@
     "tipo": "Man T-Shirt Standard"
    },
    "earphones-white-t-shirt": {
-    "disp": true,
+    "disp": false,
     "nome": "Earphones White T-Shirt",
     "prezzo": 55.0,
     "saldo": false,
@@ -46385,5 +46385,5 @@
   "https://nude-project.com": 0,
   "https://scuffers.com": 0
  },
- "ultimo_controllo": "2027-01-01 20:21:17"
+ "ultimo_controllo": "2027-01-01 20:31:33"
 }
